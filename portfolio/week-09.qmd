@@ -1,8 +1,8 @@
 ---
 title: "Desire-State Communication"
 week: 9
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "19/20"
 assessor_score: "—"
 description: "Current state, desired state, value, evidence, dan risk."
 categories: [TAIDA, Desire]
@@ -18,8 +18,77 @@ Membangun desired state bersama target dan menghubungkannya dengan solution seca
 - Feature–benefit–value–outcome chain.
 - Risk, evidence threshold, response, dan adaptation.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 9](../examples/week-09.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Konteks performance
 
-{{< include ../includes/evidence-template.md >}}
+**Tanggal dan setting:** Pertengahan Kelas 11 SMA, jam istirahat siang (tanggal kalender persis tidak tercatat), di Ruang Guru / Ruang Pembina Ekskul secara tatap muka.
+
+**Persons dan relationship:** Staf Pengelola Fasilitas Sekolah dan Guru Pembina P5/Ekskul (peran pengambil keputusan dan penjaga aset sekolah; nama asli disamarkan). Relasi bersifat formal antara siswa dan pihak pengelola/pembina sekolah.
+
+**Objective dan initial state:** Membangun *desired state* bersama pihak sekolah agar percaya pada skema peminjaman ruang multimedia dan kamera sekolah. Initial state kedua pihak waspada/khawatir karena riwayat peminjaman sebelumnya sering tumpang tindih dan berisiko terhadap keamanan alat.
+
+## Evidence
+
+**Current state vs Desired state:**
+
+| Aspek | Current state | Desired state bersama |
+|---|---|---|
+| Koordinasi jadwal | Peminjaman ruang multimedia dan kamera sering tumpang tindih antarkelompok dan ekskul; pencatatan masih manual | Jadwal peminjaman ruang dan kamera terkoordinasi satu pintu melalui perwakilan tim |
+| Tata tertib & hasil | Alur izin berbelit dan siswa sering terlambat mengembalikan alat | Pemakaian alat tertib dengan penanggung jawab jelas, ruangan terjaga, dan karya selesai tepat waktu |
+
+**Rantai Feature–Benefit–Value–Outcome:**
+Sistem jadwal terpusat & pembagian peran tim (**Feature**) → Peminjaman alat dan ruang tidak bentrok (**Benefit**) → Efisiensi waktu produksi siswa serta keamanan aset sekolah terjaga (**Value**) → Zero kerusakan alat sekolah dan karya P5 maupun publikasi sekolah selesai sebelum tenggat penilaian (**Outcome**).
+
+**Risiko, ambang bukti (*evidence threshold*), dan adaptasi (rekonstruksi dari ingatan):**
+Staf Pengelola Fasilitas Sekolah dan Guru Pembina menyampaikan kekhawatiran jika alat rusak atau ruangan ditinggal berantakan. Keduanya menetapkan ambang bukti berupa dua syarat:
+1. Tim membuat daftar inventaris alat yang dipinjam lengkap dengan penanggung jawab per barang.
+2. Dilakukan uji coba peminjaman 1 kali sesi terlebih dahulu sebelum diberi izin penuh.
+
+Sebagai respons dan adaptasi, saya menerima kedua syarat tersebut dan menyusun formulir ceklis serah terima alat sebelum dan sesudah pemakaian agar pihak sekolah memiliki kontrol nyata.
+
+**Kontribusi individual:** Memetakan *current vs desired state*, menyusun alur pengajuan satu pintu, serta merancang formulir ceklis serah terima alat.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Menempatkan Staf Pengelola Fasilitas dan Guru Pembina sebagai pihak yang berorientasi pada ketertiban aset dan keselamatan ruangan. |
+| Objective & state | Menyelaraskan tujuan produksi siswa dengan kebutuhan pengamanan aset sekolah sehingga tercipta *desired state* bersama. |
+| Repertoire & language | Menggunakan bahasa formal, ringkas, berfokus pada jaminan operasional (*zero kerusakan*, penanggung jawab per alat) dan bukan jargon abstrak. |
+| Response & adaptation | Tidak menawar syarat uji coba 1 sesi; langsung beradaptasi dengan menambahkan formulir ceklis serah terima pra- dan pasca-pakai. |
+| Agreement/action | Disepakati skema uji coba 1 sesi dengan syarat daftar inventaris dan penanggung jawab per barang sebelum izin penuh diberikan. |
+| Relationship outcome | Terbentuk rasa percaya awal dari pihak sekolah karena siswa bersedia diaudit dan menjaga ketertiban fasilitas. |
+
+## Penggunaan AI
+
+- **Alat dan peran:** Gemini / ChatGPT digunakan untuk membantu memetakan *Value Chain* (*Feature–Benefit–Value–Outcome*) dari proposal peminjaman fasilitas sekolah.
+- **Contoh perubahan nyata:** AI menuliskan *Outcome* sebagai *"Peningkatan indeks literasi digital dan kemandirian siswa."* Output tersebut diubah menjadi *"Zero kerusakan alat sekolah dan karya selesai sebelum tenggat penilaian,"* karena guru dan staf pengelola fasilitas membutuhkan jaminan praktis terkait keamanan barang dan ketepatan waktu.
+- **Pemeriksaan & keputusan manusia:** Memastikan tidak ada data pribadi siswa maupun staf dalam prompt, serta memutuskan sendiri menerima syarat uji coba 1 sesi dari pihak berwenang.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Tidak ada observer eksternal; umpan balik datang langsung dalam bentuk dua syarat dari Staf Pengelola Fasilitas dan Guru Pembina (inventaris per barang + uji coba 1 sesi).
+
+**Adaptation/replay:** Menyediakan formulir ceklis serah terima alat sebelum dan sesudah pemakaian sebagai alat verifikasi bersama.
+
+**Next practice:** Selalu mencantumkan nama cadangan penanggung jawab ruangan apabila koordinator utama berhalangan hadir pada jam peminjaman.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Membaca prioritas keamanan aset dan ketertiban ruang milik staf fasilitas serta guru pembina. |
+| Objective & State | 4 | *Current state* dan *desired state* terhubung langsung lewat rantai fitur hingga outcome konkret. |
+| Repertoire, Language & AI | 4 | Mengganti bahasa abstrak AI dengan jaminan praktis yang relevan bagi pengelola sekolah. |
+| Response & Adaptation | 4 | Langsung mengakomodasi *evidence threshold* uji coba 1 sesi dengan formulir ceklis serah terima. |
+| Agreement, Action & Relationship | 3 | Syarat izin disepakati bersama melalui ceklis serah terima, namun masih memiliki keterbatasan karena belum mencantumkan nama cadangan penanggung jawab ruangan jika koordinator utama berhalangan hadir. |
+
+**Total:** 19 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

@@ -1,8 +1,8 @@
 ---
 title: "Multi-Person Negotiation Challenge"
 week: 11
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "18/20"
 assessor_score: "—"
 description: "Stakeholder map, interests, options, trade-offs, dan agreement."
 categories: [Negotiation, Stakeholder]
@@ -18,8 +18,76 @@ Memfasilitasi beberapa person dengan objective, constraint, authority, dan state
 - Position–interest analysis, common ground, dan options.
 - Negotiation evidence, agreement/dissent, dan relationship review.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 11](../examples/week-11.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Konteks performance
 
-{{< include ../includes/evidence-template.md >}}
+**Tanggal dan setting:** Akhir Kelas 11 SMA, sepulang sekolah (tanggal persis tidak tercatat), di Ruang Diskusi Medkom secara tatap muka.
+
+**Persons dan relationship:** Tiga pihak sejawat lintas peran: Ketua Kelompok Projek P5, Koordinator Teknis Medkom, dan Perwakilan OSIS, dengan saya berperan sebagai penghubung/fasilitator diskusi.
+
+**Objective dan initial state:** Menyatukan kebutuhan spesifikasi hasil video yang saling bertabrakan antara tuntutan penilaian P5, keterbatasan kapasitas tim editing, dan format penayangan acara OSIS. Initial state berada dalam ketegangan/perbedaan posisi di antara ketiga pihak.
+
+## Evidence
+
+**Stakeholder person map (3 pihak), *position vs interest*, dan *multi-state*:**
+
+| Pihak (Peran) | Otoritas / Kendala | Position (Tuntutan awal) | Interest (Kepentingan inti) | State awal → akhir |
+|---|---|---|---|---|
+| Ketua Kelompok Projek P5 | Penanggung jawab konten & nilai kelompok P5 | Durasi trailer panjang (4–5 menit) dan fitur game ditambah | Takut kriteria penilaian guru tidak terpenuhi bila karya terlalu singkat | Defensif/khawatir → Setuju |
+| Koordinator Teknis Medkom | Penjaga teknis editing & jadwal liputan lain | Menolak revisi tambahan karena waktu mepet dan rendering berat | Tidak mau begadang sendirian mengedit video menjelang ujian | Terbebani/menolak → Lega & setuju |
+| Perwakilan OSIS | Penentu standar tayang acara di aula sekolah | Durasi maksimal 90 detik dan ada selipan dokumentasi kegiatan siswa lain | Menjaga perhatian penonton di aula agar tidak bosan | Tegas pada format acara → Setuju |
+
+**Common ground, opsi kompromi, dan dissent (rekonstruksi dari ingatan):**
+- **Common ground:** Ketiga pihak sama-sama ingin karya tampil maksimal tanpa mengorbankan kesehatan tim maupun kualitas acara aula.
+- **Perjalanan negosiasi & dissent:** Di awal diskusi, perdebatan antara Ketua Kelompok P5 dan Koordinator Teknis Medkom sempat berjalan cukup lama sebelum opsi jalan tengah diajukan. Setelah diusulkan pemisahan dua versi *output*, Ketua Kelompok P5 sempat menyatakan ketidaksetujuan awal (*dissent*) karena khawatir pembuatan dua versi akan memecah fokus tim.
+- **Penyelesaian kompromi:** Dijelaskan bahwa materi mentah yang direkam tetap sama dan hanya berbeda pada pemotongan durasi akhir:
+  1. Versi *teaser* **90 detik** (plus selipan dokumentasi kegiatan siswa) untuk ditayangkan di layar aula OSIS.
+  2. Versi lengkap (*full cut* + demo game) untuk dikumpulkan ke guru penilai P5.
+  3. Tugas *editing* dibagi dua bersama anggota junior Medkom agar beban Koordinator Teknis berkurang.
+
+**Kontribusi individual:** Mengidentifikasi kepentingan di balik posisi keras masing-masing pihak dan merumuskan opsi dua versi *output* serta pembagian beban editing dengan anggota junior.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Memetakan tiga peran dengan otoritas dan tekanan kerja yang berbeda (nilai P5, beban editing menjelang ujian, perhatian audiens aula). |
+| Objective & state | Mengubah posisi yang saling mengunci menjadi kesepakatan dua versi tanpa mengorbankan kualitas penilaian maupun acara. |
+| Repertoire & language | Menggeser pembicaraan dari debat panjang soal durasi menuju solusi teknis pragmatis (satu sumber materi mentah untuk dua format pemotongan). |
+| Response & adaptation | Merespons kekhawatiran terpecahnya fokus dengan membuktikan aset mentahnya sama, serta mengurangi beban teknis melalui pembagian kerja ke anggota junior. |
+| Agreement/action | Ketiga pihak menyetujui skema dua versi (*teaser* 90 detik untuk aula dan *full cut* untuk P5) beserta pembagian tugas editing. |
+| Relationship outcome | Hubungan antartim tetap kompak setelah negosiasi; tidak ada pihak yang merasa kepentingannya dikorbankan. |
+
+## Penggunaan AI
+
+- **Alat dan peran:** Gemini / ChatGPT digunakan untuk merancang struktur alur *teaser* 90 detik agar tetap merangkum poin penting dari versi panjang.
+- **Contoh perubahan nyata:** AI menyarankan naskah narasi *voice-over* yang padat dari awal hingga akhir. Saran ini diubah dengan mengurangi teks narasi dan menonjolkan visual *gameplay* serta cuplikan proses kerja tim agar lebih dinamis saat ditayangkan di aula.
+- **Pemeriksaan & keputusan manusia:** Keputusan pemisahan dua versi dan pembagian tugas ke anggota junior dibuat berdasarkan kondisi nyata kapasitas tim di ruang diskusi.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Tidak ada observer eksternal; umpan balik terlihat dari keberatan awal Ketua Kelompok P5 soal fokus tim yang berubah menjadi persetujuan setelah penjelasan kesamaan materi mentah, serta kelegaan Koordinator Teknis Medkom atas pembagian tugas editing.
+
+**Adaptation/replay:** Menghentikan pola perdebatan posisi di tengah sesi dengan mengajukan alternatif dua versi *output* dari satu produksi mentah yang sama.
+
+**Next practice:** Melakukan intervensi dan pemetaan *interest* lebih cepat ketika melihat dua pihak mulai berdebat panjang pada posisi masing-masing, sebelum diskusi melelahkan tim.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Peta tiga pihak membedakan *position*, *interest*, dan beban masing-masing peran dengan jelas. |
+| Objective & State | 4 | Titik temu tercapai di tengah perbedaan tuntutan nilai, kapasitas kerja, dan format acara. |
+| Repertoire, Language & AI | 4 | Penyesuaian alur *teaser* dari AI dan pembuktian materi mentah yang sama efektif meyakinkan tim. |
+| Response & Adaptation | 3 | Solusi dua versi berhasil menyatukan tim, namun di awal sempat membiarkan perdebatan dua pihak berjalan terlalu lama sebelum turun menengahi. |
+| Agreement, Action & Relationship | 3 | Kesepakatan tercapai dan hubungan terjaga, meski memerlukan waktu penengah yang cukup lama di awal untuk meredam *dissent*. |
+
+**Total:** 18 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

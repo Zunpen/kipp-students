@@ -1,8 +1,8 @@
 ---
 title: "Action & Agreement Challenge"
 week: 10
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "19/20"
 assessor_score: "—"
 description: "Barrier, authority, negotiation, agreement, dan action evidence."
 categories: [TAIDA, Action]
@@ -18,8 +18,76 @@ Menemukan desire–action gap dan menghasilkan agreement yang feasible serta eks
 - Options dan trade-off yang dibahas.
 - Agreement dengan owner/deadline serta bukti action atau review.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 10](../examples/week-10.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Konteks performance
 
-{{< include ../includes/evidence-template.md >}}
+**Tanggal dan setting:** Lanjutan Kelas 11 SMA, pagi hari sebelum jam pelajaran (tanggal persis tidak tercatat), di Ruang Sarpras / Ruang Guru secara tatap muka.
+
+**Persons dan relationship:** Guru Pembina P5/Ekskul dan Staf Pengelola Fasilitas Sekolah selaku pihak berwenang pemberi izin ruangan dan peralatan.
+
+**Objective dan initial state:** Menutup *desire–action gap* agar izin penggunaan ruang multimedia di luar jam pelajaran segera disetujui dengan kesepakatan penanggung jawab dan waktu yang jelas. Initial state pihak berwenang sudah memahami kebutuhan proyek, namun tertahan pada kendala operasional gedung di sore hari.
+
+## Evidence
+
+**Peta hambatan (*barrier*) dan otoritas (*authority*):**
+- **Desire–action gap:** Produksi trailer dan perakitan karya P5 terhambat karena izin pemakaian ruang multimedia di luar jam pelajaran belum turun.
+- **Pemegang otoritas:** Persetujuan resmi berada pada Guru Pembina P5/Ekskul dan Staf Pengelola Fasilitas Sekolah.
+
+**Opsi dan *trade-off* yang dibahas:**
+
+| Opsi | Keuntungan | Risiko / Trade-off | Status |
+|---|---|---|---|
+| Opsi A: Pinjam ruangan setiap sore selama seminggu penuh | Jadwal produksi jauh lebih leluasa | Sulit disetujui karena bentrok dengan jadwal piket petugas kebersihan dan penguncian gedung | Ditolak |
+| Opsi B: Pinjam ruangan hanya di hari tertentu dengan sistem piket mandiri | Langsung disetujui karena tidak merepotkan staf sekolah dan petugas kebersihan | Waktu produksi lebih terbatas bagi tim siswa | **Disepakati** |
+
+**Kesepakatan eksplisit (*agreement*), penanggung jawab, dan bukti tindakan:**
+- **Hasil diskusi (rekonstruksi dari ingatan):** Disepakati mengambil **Opsi B**.
+- **Pembagian tanggung jawab & waktu:**
+  - *Saya (perwakilan tim siswa):* Menyerahkan daftar nama tim dan daftar alat yang dipinjam sebelum sesi dimulai (batas waktu pengembalian kunci ruangan ditambahkan secara tulisan tangan saat diskusi berlangsung; jam persisnya tidak tercatat).
+  - *Staf Pengelola Fasilitas:* Menyiapkan kunci ruangan dan unit kamera untuk sesi produksi perdana.
+- **Catatan bukti tindakan:** Berdasarkan keterangan pribadi, telah dibuat draf surat izin peminjaman fasilitas satu lembar, tabel pembagian jadwal penggunaan alat, serta foto dokumentasi persiapan. *(Catatan verifikasi berkas: pemeriksaan pada folder `portfolio/week-10_files` saat penyusunan portofolio ini menunjukkan folder tersebut masih kosong dan belum berisi salinan surat, tabel jadwal, maupun foto, sehingga isi dokumen rinci belum ditampilkan utuh di halaman ini.)*
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Mengakui otoritas penuh Guru Pembina dan Staf Pengelola Fasilitas serta beban kerja petugas kebersihan dan penguncian gedung. |
+| Objective & state | Menjembatani *desire–action gap* menjadi izin operasional yang langsung bisa dieksekusi. |
+| Repertoire & language | Menyajikan ringkasan izin padat dalam format 1 lembar berisi tabel jadwal, daftar alat, dan nama penanggung jawab. |
+| Response & adaptation | Saat draf surat belum mencantumkan batas waktu pasti pengembalian kunci ruangan, langsung menambahkan poin tersebut secara tulisan tangan di tempat bersama pihak berwenang. |
+| Agreement/action | Opsi B disepakati dengan pembagian pemilik aksi yang jelas antara perwakilan siswa dan staf fasilitas sebelum sesi perdana dimulai. |
+| Relationship outcome | Hubungan kerja dengan pihak sekolah tetap lancar dan saling percaya karena tim siswa memilih opsi yang meminimalkan beban staf. |
+
+## Penggunaan AI
+
+- **Alat dan peran:** Gemini / ChatGPT digunakan untuk menyusun draf surat permohonan peminjaman ruangan dan alat sekolah.
+- **Contoh perubahan nyata:** AI membuat surat dengan pembukaan yang sangat panjang dan berbunga-bunga. Saya memangkas seluruh bagian tersebut menjadi **1 lembar padat** berisi tabel jadwal, daftar alat, dan nama penanggung jawab agar pihak berwenang bisa langsung menandatangani tanpa banyak revisi.
+- **Pemeriksaan & keputusan manusia:** Otoritas keputusan tetap di tangan pembina dan staf fasilitas; batas waktu pengembalian kunci ditambahkan secara manual saat diskusi tatap muka.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Tidak ada observer eksternal; masukan langsung berupa kebutuhan pencantuman batas waktu pasti pengembalian kunci serta kesediaan pihak sarpras menandatangani opsi piket mandiri.
+
+**Adaptation/replay:** Mengoreksi kekurangan draf awal di tempat dengan menuliskan batas waktu pengembalian kunci ruangan agar alur penguncian gedung aman.
+
+**Next practice:** Memastikan seluruh parameter waktu krusial (termasuk jam mulai, jam selesai, dan batas pengembalian kunci) tertulis lengkap sebelum draf surat dibawa untuk ditandatangani, serta menyertakan teks/salinan bukti ke dalam halaman portofolio.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Memetakan pemegang otoritas dan mempertimbangkan jadwal petugas gedung. |
+| Objective & State | 4 | Mengatasi *desire–action gap* melalui opsi yang realistis. |
+| Repertoire, Language & AI | 4 | Memangkas surat bertele-tele dari AI menjadi format tabel 1 lembar yang praktis. |
+| Response & Adaptation | 4 | Responsif menambahkan batas waktu pengembalian kunci secara langsung saat diskusi. |
+| Agreement, Action & Relationship | 3 | Opsi B dan pembagian peran disepakati, namun draf awal sempat luput mencantumkan batas waktu pengembalian kunci dan lampiran bukti dokumen belum terunggah sebagai teks/file lengkap. |
+
+**Total:** 19 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

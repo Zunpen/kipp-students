@@ -1,55 +1,88 @@
 ---
-title: "Contoh Minggu 7 — Interest Pitch"
+title: "Problem–Solution Interest Pitch"
 week: 7
-sidebar: examples
+status: "Siap dinilai"
+self_score: "19/20"
+assessor_score: "—"
+description: "Problem–solution fit dan signal Interest."
+categories: [TAIDA, Interest]
 ---
 
-::: {.callout-note title="Status contoh"}
-Prototype dan response berikut fiktif. [Buka template kosong Minggu 7](../portfolio/week-07.qmd).
-:::
+## Kompetensi target
 
-## Attention evidence dan solution hypothesis
+Menghubungkan solution mechanism dengan problem, benefit, dan value yang relevan.
 
-Data agregat dua minggu menunjukkan 11 pertanyaan status ruang dan 5 reservasi yang tidak digunakan. Target telah mengakui bahwa visibilitas dan no-show layak diperiksa.
+## Evidence wajib
 
-**Solution hypothesis:** papan status berbasis spreadsheet dengan QR code dan tombol check-in sederhana dapat mengurangi ketidakjelasan tanpa meminta pengguna memasang aplikasi.
+- Attention evidence dan problem–solution link.
+- Interest pitch dengan evidence atau demonstration.
+- Response, state assessment, hidden concern, dan adaptation.
 
-| Problem | Mechanism | Expected benefit | Value bagi target |
-|---|---|---|---|
-| Status tersebar | Satu tampilan read-only | Pengguna melihat slot yang sama | Pertanyaan meja layanan berkurang |
-| No-show | Check-in 10 menit | Slot dapat dilepas kembali | Pemanfaatan ruang membaik |
+## Konteks performance
 
-## Pitch dan demonstration
+**Tanggal dan setting:** Memasuki masa Kelas 11 SMA, sepulang sekolah (tanggal persis tidak tercatat), di Ruang Ekskul Medkom secara tatap muka menggunakan layar laptop.
 
-> “Anda menyebut pertanyaan berulang sebagai beban utama. Prototype ini tidak mengganti sistem resmi: QR hanya membuka jadwal hari ini, dan check-in menandai kehadiran. Mari uji satu ruang selama lima hari; keberhasilannya kita nilai dari jumlah pertanyaan dan slot no-show.”
+**Persons dan relationship:** Koordinator Teknis Medkom dan Perwakilan OSIS. Hubungan berlanjut dari komunikasi kolaborasi lintas organisasi pada Minggu 6.
 
-Nadia menunjukkan prototype selama 90 detik. Target mencoba memindai QR dan berkata, “Tampilannya mudah, tetapi siapa yang memperbaiki data jika mahasiswa salah mengubah baris?”
+**Objective dan initial state:** Membangun minat (*Interest*) nyata dari Medkom dan OSIS agar bersedia mendukung peminjaman ruangan dan alat sekolah melalui pembuktian *problem–solution fit*. Initial state keduanya sudah memiliki perhatian (*Curious*), tetapi masih memiliki keraguan terkait durasi pemakaian alat.
 
-## Hidden concern dan adaptation
+## Evidence
 
-Nadia semula mengira concern utama adalah biaya. Response menunjukkan concern sebenarnya adalah **integritas data dan workload**. Ia tidak mempertahankan prototype awal.
+**Kaitan masalah dan solusi (Attention evidence → Problem–solution link):**
+Masalah utama tim adalah keterbatasan alat rekam serta ruang kerja yang terpisah antara tim projek dan tim dokumentasi. Solusi yang ditawarkan adalah kolaborasi produksi efisien dengan aset ringan dan peminjaman alat sekolah secara singkat.
 
-Adaptasi: akses mahasiswa diubah menjadi form terbatas; sheet utama hanya dapat diedit petugas. Nadia juga mengurangi janji dari “mengurangi konflik reservasi” menjadi “menguji apakah status bersama mengurangi pertanyaan”.
+**Demonstrasi (*Interest pitch*):**
+Saya memutar *rough cut* trailer pendek berdurasi 30 detik dan mendemonstrasikan alur *gameplay* dasar berbasis aset ringan di layar laptop untuk membuktikan proyek berjalan nyata tanpa perlu menyewa alat mahal dari luar. *(Catatan teknis: file preview sempat tersendat/patah-patah karena belum di-render ke resolusi ringan.)*
 
-Target menunjukkan signal Interest dengan meminta melihat versi form dan mendiskusikan metrik pilot, tetapi belum memberikan izin implementasi.
+**Percakapan & pembacaan *hidden concern* (rekonstruksi dari ingatan):**
 
-## Evidence, AI, dan feedback
+> **Koordinator Teknis Medkom (rekonstruksi dari ingatan):** *(Terlihat ragu saat melihat daftar kebutuhan alat)* "Ini syutingnya bakal makan waktu berapa hari setelah jam pulang sekolah?"  
+> **Saya (rekonstruksi dari ingatan):** *(Menangkap kekhawatiran tersembunyi bahwa kamera Medkom tertahan lama dan mengganggu liputan rutin ekskul)* "Pengambilan gambar cukup dua sesi sore saja, dan alat langsung dikembalikan di hari yang sama."
 
-- Rekaman demo dan dua versi prototype.
-- Screenshot perubahan permission sebelum/sesudah response.
-- Observer mencatat pertanyaan Nadia “Bagian mana yang membuat Anda ragu?” membuka hidden concern.
-- AI dipakai untuk menghasilkan daftar risiko umum, lalu Nadia memverifikasinya dengan target. AI tidak menentukan permission atau kebijakan data.
-- Next practice: menanyakan concern sebelum demo, bukan menunggu objection.
+**Bukti tindakan dan kontribusi individual:** Penyiapan *rough cut* trailer 30 detik dan prototipe *gameplay*, pemetaan batas pemakaian alat menjadi 2 sesi sore dengan pengembalian di hari yang sama, serta pengamanan dukungan pengajuan izin ke sarana prasarana.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Membaca peran Koordinator Teknis Medkom sebagai penjaga operasional alat dan jadwal liputan ekskul. |
+| Objective & state | Mengubah state dari **Curious/ragu soal durasi alat** menjadi **Interested & siap bertindak** mendukung perizinan. |
+| Repertoire & language | Mengombinasikan demo visual (*rough cut* 30 detik + *gameplay*) dengan jaminan operasional yang spesifik dan rendah risiko (2 sesi, kembali hari yang sama). |
+| Response & adaptation | Menangkap *hidden concern* dari pertanyaan durasi syuting tanpa menunggu lawan bicara mengucapkannya secara eksplisit, lalu membatasi jadwal pemakaian alat. |
+| Agreement/action | Koordinator Teknis Medkom dan Perwakilan OSIS sepakat mendukung proyek dan membantu mengurus izin ruangan serta alat ke bagian sarana prasarana. |
+| Relationship outcome | Kepercayaan antartim meningkat karena kebutuhan liputan rutin Medkom dilindungi dari risiko keterlambatan alat. |
+
+## Penggunaan AI
+
+- **Alat dan peran:** Gemini / ChatGPT digunakan untuk merancang draf *production timeline* ringkas bagi tim pelajar.
+- **Contoh perubahan nyata:** AI menyarankan jadwal syuting dan *coding* setiap hari kerja sepulang sekolah. Output ini diubah dan dipangkas menjadi **2 hari efektif per minggu** karena jadwal AI tidak realistis terhadap beban tugas sekolah harian siswa.
+- **Pemeriksaan & keputusan manusia:** Penentuan batas 2 sesi sore dan aturan pengembalian di hari yang sama diputuskan sendiri berdasarkan kondisi nyata jadwal sekolah dan kebutuhan Medkom.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Tidak ada observer eksternal; sinyal balik berupa persetujuan Koordinator Teknis Medkom dan Perwakilan OSIS setelah mendapat jaminan durasi alat, sementara kendala teknis terlihat dari pemutaran video *preview* yang sempat patah-patah.
+
+**Adaptation/replay:** Memberikan jaminan tertulis/lisan atas durasi 2 sesi sore dan pengembalian alat di hari yang sama untuk meredam kekhawatiran gangguan liputan ekskul.
+
+**Next practice:** Melakukan *render* awal atau menyiapkan salinan video beresolusi ringan sebelum sesi demonstrasi di laptop agar alur visual tersaji mulus tanpa gangguan teknis.
 
 ## Self-assessment
 
-| Dimensi | Skor | Evidence singkat |
+| Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
-| Person & Character | 3 | Value dan workload target dikenali |
-| Objective & State | 3 | Attention dibedakan dari Interest |
-| Repertoire, Language & AI | 3 | Demo, question, dan bounded AI digunakan |
-| Response & Adaptation | 4 | Concern integritas data mengubah mechanism |
-| Agreement, Action & Relationship | 3 | Target setuju meninjau versi form, belum menyetujui pilot |
+| Person & Character | 4 | Mengenali tanggung jawab teknis penjaga alat dan kebutuhan perwakilan OSIS. |
+| Objective & State | 4 | Berhasil mendorong state ke arah dukungan konkret pengurusan izin sarpras. |
+| Repertoire, Language & AI | 3 | Demo visual dan revisi jadwal AI berjalan baik, tetapi media *preview* laptop belum dioptimalkan sehingga sempat patah-patah. |
+| Response & Adaptation | 4 | Mendeteksi *hidden concern* soal durasi alat dan langsung menetapkan batas 2 sesi sore. |
+| Agreement, Action & Relationship | 4 | Dukungan izin disepakati bersama tanpa mengganggu jadwal rutin Medkom. |
 
-**Total: 16/20 — Kompeten.**
+**Total:** 19 / 20
 
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

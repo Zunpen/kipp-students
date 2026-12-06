@@ -1,8 +1,8 @@
 ---
 title: "Public Contribution Challenge"
 week: 13
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "19/20"
 assessor_score: "—"
 description: "Public artifact, evidence, context, response, dan reputation."
 categories: [Public, Contribution]
@@ -18,8 +18,75 @@ Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertang
 - Public artifact serta sumber evidence.
 - Context-collapse/reputation check, response, dan correction bila diperlukan.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 13](../examples/week-13.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Konteks performance
 
-{{< include ../includes/evidence-template.md >}}
+**Tanggal dan setting:** Masa Kelas 12 SMA (tanggal publikasi persis tidak tercatat), melalui akun Instagram Resmi Medkom/OSIS serta Repositori GitHub / Google Drive publik.
+
+**Persons dan relationship:** Target audiens publik adalah siswa sekolah, guru, dan pelajar SMA lain; saya berperan sebagai pengelola publikasi karya kolaborasi tim.
+
+**Objective dan initial state:** Membagikan hasil karya kolaborasi sekaligus dokumentasi proses kerja secara terbuka, jujur, dan mudah diakses publik luar tanpa menimbulkan salah tafsir maupun masalah hak cipta/reputasi.
+
+## Evidence
+
+**Public character, target, dan TAIDA map ringkas:**
+- **Public character:** Perwakilan tim kreator pelajar yang transparan terhadap proses belajar dan kredit anggota.
+- **Target & alur TAIDA:** Menarik perhatian audiens lewat trailer 90 detik (**Attention/Interest**), menunjukkan dokumentasi nyata *behind-the-scenes* dari *coding* hingga eksperimen sabun (**Desire**), dan mengarahkan pembaca mengakses template/panduan kerja terbuka (**Action**).
+
+**Public artifact dan sumber evidence:**
+- Video trailer final berdurasi **90 detik** yang diunggah ke Instagram resmi Medkom/OSIS.
+- Tautan publik (GitHub / Google Drive) berisi template manajemen proyek, skrip dasar, dan catatan eksperimen (*prompting* formula sabun P5) yang sudah dirapikan sebagai sumber bukti kerja tim. *(Isi lengkap file repositori tidak disalin ulang di sini karena keterbatasan ruang.)*
+
+**Pengecekan *context-collapse* dan reputasi:**
+Sebelum publikasi, dilakukan pengecekan meliputi:
+1. Tidak menggunakan musik berhak cipta yang berisiko terkena klaim *copyright*.
+2. Menghapus adegan bercandaan internal yang berpotensi disalahpahami oleh guru atau audiens luar sekolah.
+3. Mencantumkan kredit lengkap seluruh anggota tim yang berkontribusi.
+
+**Respons publik dan koreksi (rekonstruksi dari ingatan & jejak digital):**
+Unggahan mendapat banyak komentar positif dari teman dan guru. Namun, muncul satu masukan bahwa tautan akses file panduan di bio sempat terkunci (*restricted*). Dalam waktu **10 menit**, pengaturan akses langsung diubah menjadi terbuka untuk umum dan komentar pelapor dibalas secara langsung.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Menjaga akuntabilitas sebagai kreator publik dengan mencantumkan kredit tim lengkap dan memisahkan ruang candaan privat dari publik. |
+| Objective & state | Mengubah audiens umum dari sekadar penonton pasif menjadi pengakses dokumentasi dan template terbuka. |
+| Repertoire & language | Menggunakan *caption* singkat 3 baris yang santai dan jujur tentang proses di balik layar, menghindari bahasa promosi kaku. |
+| Response & adaptation | Ketika ada laporan tautan terkunci (*restricted*), segera merespons dan memperbaiki izin akses dalam 10 menit lalu mengonfirmasi ke pelapor. |
+| Agreement/action | Publikasi berjalan lengkap dengan materi sumber terbuka dan koreksi akses cepat tanpa meninggalkan komplain terbuka. |
+| Relationship outcome | Reputasi tim kolaborasi dan Medkom/OSIS terjaga positif di mata guru, siswa, dan audiens luar. |
+
+## Penggunaan AI
+
+- **Alat dan peran:** Gemini / ChatGPT digunakan untuk membuat beberapa variasi *caption* media sosial dan deskripsi kredit tim yang ringkas.
+- **Contoh perubahan nyata:** AI menulis *caption* yang penuh *hashtag* panjang dan gaya promosi kaku. Output tersebut diubah menjadi *caption* singkat **3 baris** yang santai, jujur menceritakan proses di balik layar, dan langsung mengarahkan pembaca ke tautan karya.
+- **Pemeriksaan & keputusan manusia:** Pemeriksaan bebas *copyright*, penyaringan candaan internal (*context-collapse*), dan perbaikan izin tautan Google Drive/GitHub dilakukan sepenuhnya secara manual.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Komentar positif dari siswa dan guru, ditambah satu laporan korektif mengenai tautan file panduan yang sempat *restricted*.
+
+**Adaptation/replay:** Mengubah pengaturan izin akses file menjadi terbuka untuk umum dalam 10 menit dan membalas komentar pelapor untuk memastikan sudah bisa diakses.
+
+**Next practice:** Selalu menguji tautan publik menggunakan mode *incognito* / akun tamu sebelum jadwal unggah utama dilakukan.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Kredit tim lengkap dan penyaringan konteks publik dilakukan secara bertanggung jawab. |
+| Objective & State | 4 | Trailer 90 detik dan repositori panduan terbuka berhasil memfasilitasi akses publik. |
+| Repertoire, Language & AI | 4 | Merevisi *caption* penuh hashtag dari AI menjadi 3 baris jujur dan ringkas. |
+| Response & Adaptation | 4 | Koreksi izin akses tautan dilakukan cepat dalam 10 menit disertai balasan langsung ke pelapor. |
+| Agreement, Action & Relationship | 3 | Karya dan template tersedia untuk publik setelah diperbaiki, namun sempat lupa mengecek pengaturan izin tautan sebelum jadwal unggah utama sehingga sempat terkunci beberapa menit pertama. |
+
+**Total:** 19 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

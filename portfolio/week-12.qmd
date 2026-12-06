@@ -1,8 +1,8 @@
 ---
 title: "Community Communication Challenge"
 week: 12
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "19/20"
 assessor_score: "—"
 description: "Framing, deliberation, sufficient agreement, dan collective action."
 categories: [Community, Deliberation]
@@ -18,8 +18,89 @@ Memfasilitasi community communication melintasi perbedaan dan power menuju actio
 - Sedikitnya tiga frames dan lima options.
 - Deliberation evidence, safeguard, action, dan review plan.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 12](../examples/week-12.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Konteks performance
 
-{{< include ../includes/evidence-template.md >}}
+**Tanggal dan setting:** Akhir Kelas 11 SMA (tanggal persis tidak tercatat), bertempat di Ruang OSIS / Forum Perwakilan Kelas secara hibrida (tatap muka langsung dan diskusi di grup WhatsApp).
+
+**Persons dan relationship:** Melibatkan tiga kelompok komunitas sekolah: Tim Kreator Digital (Game & Medkom), Kelompok P5 Eksperimen Produk (Pembuatan Sabun Berbasis Formula AI), dan Pengurus OSIS.
+
+**Objective dan initial state:** Mencapai kesepakatan kolektif mengenai tata letak dan sorotan acara pameran agar karya fisik maupun digital mendapat porsi perhatian yang adil tanpa membebani teknis acara. Initial state menunjukkan kecemasan dari kelompok produk sabun bahwa stan mereka akan sepi dibanding stan digital.
+
+## Evidence
+
+**Sumber bukti:** Notulensi rapat koordinasi P5–OSIS, tangkapan layar masukan dari grup WhatsApp perwakilan kelas *(teks rinci/lampiran gambar belum disalin utuh ke halaman ini)*, serta rekonstruksi dari ingatan atas jalannya forum tatap muka.
+
+**Community person map (*fact / story / value / position*):**
+
+| Kelompok | Fact | Story / Kekhawatiran | Value | Position |
+|---|---|---|---|---|
+| Tim Kreator Digital (Game & Medkom) | Mengelola proyek game dan trailer video untuk pameran | Fokus pada tampilan teknis agar demo tidak *crash* di depan pengunjung | Kualitas visual, audio, dan stabilitas aplikasi | Ingin slot layar utama berjalan mulus |
+| Kelompok P5 Eksperimen Produk (Sabun Formula AI) | Membuat produk fisik sabun melalui eksperimen formula berbasis AI | Merasa karya fisik di pojok stan akan kalah ramai dari karya digital | Keadilan sorotan antar-karya siswa | Menuntut porsi perhatian yang seimbang di acara pameran |
+| Pengurus OSIS | Mengatur alur acara, ruang pameran, dan keterbatasan colokan/layar | Khawatir acara tidak tertib atau terkendala teknis listrik/proyektor | Kelancaran acara dan ketertiban pengunjung | Menginginkan konsep pameran yang rapi dan mudah dikendalikan |
+
+**Tiga *frames* dan lima *options* yang dibahas:**
+- **3 Frames:**
+  1. *Frame Sorotan Publik:* Ketimpangan daya tarik antara produk fisik sabun dan karya digital layar lebar.
+  2. *Frame Teknis:* Keterbatasan jumlah layar dan colokan listrik di area pameran.
+  3. *Frame Kolaborasi:* Bagaimana menyatukan karya digital dan karya fisik dalam satu alur cerita pameran.
+- **5 Options:**
+  1. Stan pameran dipisah total per kelompok.
+  2. Stan terpadu dengan layar utama memutar trailer gabungan semua karya.
+  3. Sistem QR Code di meja produk sabun yang mengarah ke halaman web/game interaktif.
+  4. Pembagian jam demonstrasi secara bergantian.
+  5. Pembuatan video profil singkat 15 detik untuk stan produk fisik.
+
+**Cuplikan deliberasi (rekonstruksi dari ingatan):**
+
+> **Perwakilan Kelompok Pembuat Sabun (rekonstruksi dari ingatan):** "Kalau layar besar di depan cuma muter trailer game kalian, stan produk sabun kita di pojok bakal sepi pengunjung."  
+> **Saya (rekonstruksi dari ingatan):** "Gimana kalau di meja produk sabun kalian kita pasang QR Code yang langsung buka mini-game interaktif, dan di trailer utama kita masukin cuplikan proses eksperimen sabun kalian?"
+
+**Safeguard, aksi kolektif, dan rencana *review*:**
+- **Safeguard teknis & keselamatan:** File video dan demo disimpan *offline* di dua laptop cadangan jika internet atau proyektor bermasalah saat hari pameran; pada produk sabun ditempelkan label komposisi bahan secara jelas agar aman bagi pengunjung berkulit sensitif.
+- **Aksi kolektif & review:** Disepakati konsep pameran terintegrasi digital–fisik (kombinasi trailer gabungan + QR Code di stan sabun) serta jadwal gladi bersih bersama sehari sebelum acara dimulai.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Mengakomodasi kepentingan tim digital, kelompok produk fisik sabun, dan pengatur acara OSIS secara setara. |
+| Objective & state | Mengubah kecemasan ketimpangan sorotan menjadi rancangan pameran terintegrasi yang adil bagi semua kelompok. |
+| Repertoire & language | Menjembatani bahasa kebutuhan pameran fisik dan mekanisme integrasi digital secara konkret dan tidak mengintimidasi. |
+| Response & adaptation | Menanggapi kekhawatiran kelompok sabun dengan mengaitkan langsung stan sabun ke mini-game via QR Code dan memasukkan cuplikan eksperimen sabun ke trailer utama. |
+| Agreement/action | Disepakati integrasi digital–fisik beserta *safeguard* cadangan *offline*, label komposisi sabun, dan gladi bersih H-1. |
+| Relationship outcome | Solidaritas lintas kelompok P5 dan OSIS terjaga tanpa persaingan tidak sehat antarkarya. |
+
+## Penggunaan AI
+
+- **Alat dan peran:** Gemini / ChatGPT digunakan untuk merangkum masukan dari grup WhatsApp perwakilan kelas dan menyusun konsep integrasi pameran produk sabun dengan media digital.
+- **Contoh perubahan nyata:** AI menyarankan sistem kupon undian berhadiah fisik untuk menarik pengunjung. Ide tersebut ditolak karena menambah beban biaya produksi siswa, lalu diganti dengan interaksi digital sederhana via pindai QR Code di meja stan.
+- **Pemeriksaan & keputusan manusia:** Penetapan *safeguard* label komposisi bahan untuk kulit sensitif serta cadangan *offline* di dua laptop diputuskan berdasarkan pertimbangan risiko nyata di lapangan.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Tidak ada observer eksternal; masukan berasal dari keberatan langsung perwakilan kelompok sabun serta pesan perwakilan kelas di grup WhatsApp. *(Kendala yang dirasakan: koordinasi bagi perwakilan yang hanya ikut lewat chat sempat agak tertinggal dibanding yang hadir langsung di ruang rapat.)*
+
+**Adaptation/replay:** Mengintegrasikan stan fisik dengan interaksi digital QR Code dan cuplikan trailer gabungan, alih-alih menjalankan stan terpisah.
+
+**Next practice:** Dalam rapat hibrida (tatap muka + WhatsApp), menunjuk satu orang khusus untuk membacakan dan merespons masukan dari peserta chat secara berkala agar tidak tertinggal dari dinamika ruangan.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Memetakan tiga kelompok komunitas beserta fakta, kekhawatiran, nilai, dan posisinya. |
+| Objective & State | 4 | Tiga *frame* dan lima opsi dibahas hingga menghasilkan *sufficient agreement* yang adil. |
+| Repertoire, Language & AI | 4 | Menolak ide berbiaya tinggi dari AI dan mengonversi menjadi solusi QR Code hemat biaya. |
+| Response & Adaptation | 3 | Merespons cepat keluhan kelompok di ruangan, tetapi sinkronisasi terhadap perwakilan di grup chat sempat tertinggal. |
+| Agreement, Action & Relationship | 4 | Menyertakan *safeguard* teknis/keselamatan (cadangan offline & label komposisi) serta jadwal gladi bersih H-1. |
+
+**Total:** 19 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

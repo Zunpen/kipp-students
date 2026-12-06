@@ -1,8 +1,8 @@
 ---
 title: "Target–Attention Challenge"
 week: 6
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "19/20"
 assessor_score: "—"
 description: "Target map, attention pitch, response, dan state assessment."
 categories: [TAIDA, Attention]
@@ -18,8 +18,76 @@ Memilih target person yang tepat dan membuat issue diakui relevan melalui eviden
 - Problem/opportunity pitch serta evidence.
 - Response, state sesudah pitch, dan adaptation.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 6](../examples/week-06.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Konteks performance
 
-{{< include ../includes/evidence-template.md >}}
+**Tanggal dan setting:** Masa Kelas 10 SMA, jam istirahat siang (tanggal kalender persis tidak tercatat), di selasar Ruang OSIS dan Sekretariat Ekskul, secara tatap muka.
+
+**Persons dan relationship:** Melibatkan tiga pihak di lingkungan sekolah (disebut berdasarkan peran, nama asli disamarkan): Anggota Ekskul Medkom, Ketua Kelompok Projek P5, dan Pengurus Inti OSIS / Koordinator Publikasi (target utama). Hubungan bersifat sejawat/rekan antarsiswa lintas organisasi dan tim projek.
+
+**Objective dan initial state:** Mengamankan perhatian dan keterbukaan Pengurus Inti OSIS / Koordinator Publikasi terhadap gagasan kolaborasi penayangan karya siswa. Initial state target berada pada **Unaware / Skeptis** karena kekhawatiran bentrok jadwal dengan program OSIS.
+
+## Evidence
+
+**Peta target dan alasan pemilihan satu target:**
+
+| Kandidat (Peran) | Kekuatan / Akses | Keterbatasan | Keputusan |
+|---|---|---|---|
+| Anggota Ekskul Medkom | Menguasai teknis kamera dan *editing* | Tidak memiliki akses penuh untuk izin peminjaman alat sekolah di luar jadwal rutin | Tidak dipilih sebagai target pembuka |
+| Ketua Kelompok Projek P5 | Antusias menyusun konsep karya | Sering kesulitan mengatur pembagian tugas dan tenggat waktu tim | Tidak dipilih sebagai target pembuka |
+| Pengurus Inti OSIS / Koordinator Publikasi | Memiliki jalur komunikasi langsung ke pembina kesiswaan serta wewenang menggabungkan karya siswa ke publikasi acara sekolah | Khawatir jadwal tim OSIS bentrok dengan tenggat tugas kelas | **Target utama dipilih** karena paling menentukan akses jalur resmi dan slot publikasi |
+
+**Pitch, bukti, dan percakapan (rekonstruksi dari ingatan):**
+
+Bukti yang ditunjukkan langsung saat tatap muka berupa sketsa *storyboard* kasar dan *mockup* konsep visual di ponsel untuk menunjukkan bentuk nyata prototipe game edukasi serta trailer pendek P5.
+
+> **Saya (rekonstruksi dari ingatan):** "OSIS nggak perlu keluar tenaga produksi dari nol, tinggal pakai karya tim kita buat ngisi slot acara sekolah."  
+> **Pengurus Inti OSIS / Koordinator Publikasi (rekonstruksi dari ingatan):** "Takutnya jadwal anak OSIS bentrok sama deadline tugas kelas kamu, malah dua-duanya nggak maksimal."  
+> **Saya (rekonstruksi dari ingatan):** *(Menyederhanakan tawaran)* "Konten utama tetap tim produksi kami yang kerjakan. OSIS dan Medkom cukup bantu di jalur publikasi dan akses peminjaman alat sekolah."
+
+**Bukti tindakan dan kontribusi individual:** Penyusunan peta tiga kandidat target, penyiapan sketsa *storyboard* dan *mockup* ponsel sebagai bukti visual awal, serta penyederhanaan pembagian beban kerja saat target menunjukkan keraguan.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Memetakan wewenang dan keterbatasan tiga peran siswa; memilih Pengurus Inti OSIS karena memiliki jalur ke pembina kesiswaan. |
+| Objective & state | Mengubah state target dari **Unaware/Skeptis** (takut bentrok jadwal) menjadi **Curious** (mulai mempertimbangkan kolaborasi). |
+| Repertoire & language | Menggunakan bahasa santai, *to-the-point*, dan pragmatis dengan menekankan manfaat praktis tanpa membebani tenaga OSIS. |
+| Response & adaptation | Saat target menyuarakan keberatan bentrok jadwal, langsung beradaptasi dengan membatasi peran OSIS hanya pada publikasi dan akses izin alat. |
+| Agreement/action | Target bergerak dari penolakan awal menjadi bersedia mempertimbangkan kolaborasi lintas tim lebih lanjut (kesepakatan jadwal rinci belum difinalisasi pada sesi ini). |
+| Relationship outcome | Hubungan antarsiswa lintas tim tetap kooperatif dan menghargai batas beban kerja masing-masing. |
+
+## Penggunaan AI
+
+- **Alat dan peran:** Gemini / ChatGPT digunakan untuk menyusun draf awal *pitch* singkat yang menghubungkan kepentingan tugas sekolah dengan program kerja OSIS.
+- **Contoh perubahan nyata:** AI menulis kalimat formal *"Sinergi lintas organisasi ini akan menciptakan ekosistem kreatif yang inklusif di lingkungan sekolah."* Kalimat tersebut ditolak dan diubah menjadi *"OSIS nggak perlu keluar tenaga produksi dari nol, tinggal pakai karya tim kita buat ngisi slot acara sekolah,"* karena bahasa kaku AI terasa janggal dalam obrolan tatap muka antarteman.
+- **Pemeriksaan & keputusan manusia:** Memastikan tidak memasukkan data pribadi atau nama asli ke prompt, serta memutuskan sendiri fokus tawaran pembagian beban kerja.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Tidak ada observer eksternal; umpan balik datang langsung dari respons Pengurus Inti OSIS yang langsung memunculkan kekhawatiran soal bentrok jadwal dan beban kerja.
+
+**Adaptation/replay:** Mengurangi penjelasan teknis berlebih dan langsung menegaskan bahwa produksi inti ditanggung tim proyek, bukan OSIS.
+
+**Next practice:** Sebelum masuk ke detail teknis konsep saat membuka pembicaraan tatap muka, pastikan terlebih dahulu apakah lawan bicara memiliki waktu luang dan ruang perhatian untuk menyimak.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Peta target membandingkan tiga peran beserta akses dan batasannya secara jelas. |
+| Objective & State | 4 | Pergeseran state dari Unaware/Skeptis ke Curious didukung oleh reaksi langsung target. |
+| Repertoire, Language & AI | 4 | Bahasa disesuaikan ke obrolan santai antarteman dan output kaku AI direvisi total. |
+| Response & Adaptation | 3 | Berhasil beradaptasi atas keberatan jadwal, namun di awal sempat terlalu cepat masuk ke detail teknis sebelum mengecek waktu luang target. |
+| Agreement, Action & Relationship | 4 | Menjaga otonomi beban kerja OSIS sehingga target terbuka melanjutkan pembahasan. |
+
+**Total:** 19 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

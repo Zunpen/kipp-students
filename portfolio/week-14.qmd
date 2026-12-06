@@ -1,8 +1,8 @@
 ---
 title: "AI-Mediated Communication Design"
 week: 14
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "19/20"
 assessor_score: "—"
 description: "AI role, prompt, output, human revision, boundary, dan risk."
 categories: [AI, Ethics]
@@ -18,8 +18,67 @@ Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan r
 - AI role, prompt/output, serta human revision.
 - Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Konteks performance
 
-{{< include ../includes/evidence-template.md >}}
+**Tanggal dan setting:** Memasuki Awal Semester 1 Kuliah (tanggal persis tidak tercatat), melalui pesan grup WhatsApp dan dokumen ringkas.
+
+**Persons dan relationship:** Rekan tim / kelompok tugas awal kuliah (hubungan kerja sama antarmahasiswa baru).
+
+**Objective dan initial state:** Menyusun panduan kolaborasi praktis agar anggota kelompok memahami cara memvalidasi output AI sebelum dieksekusi di lapangan—berangkat dari perbandingan eksperimen formula sabun saat SMA hingga eksperimen memasak menggunakan resep modifikasi AI bersama teman di awal kuliah. Initial state rekan-rekan baru cenderung langsung percaya 100% pada jawaban/resep/kode AI tanpa mengecek takaran, alat, atau bahan yang tersedia.
+
+## Evidence
+
+**Peran AI, ringkasan *prompt* & *output*, dan revisi manusia:**
+- **Peran AI:** Berfungsi hanya sebagai asisten penyusun log evaluasi (*AI Reality-Check Log*) yang membandingkan instruksi mentah AI dengan hasil praktik di lapangan, dengan prinsip *human-in-the-loop*.
+- **Ringkasan prompt & output:** Saya memasukkan temuan nyata dari praktik memasak bersama teman (takaran bumbu dan waktu masak dari resep AI ternyata terlalu asin/kurang matang bila diikuti mentah-mentah tanpa menyesuaikan jenis kompor dan wajan yang ada) serta penyesuaian takaran formula sabun sebelumnya. AI merangkumnya menjadi kerangka ceklis **3 Langkah Validasi Output AI Sebelum Eksekusi**.
+- **Contoh revisi/penolakan output AI:** AI menulis poin evaluasi dengan bahasa akademis yang rumit (*"Melakukan kalibrasi empiris terhadap parameter generatif..."*). Kalimat itu ditolak dan diganti dengan bahasa obrolan yang membumi: *"Jangan telan mentah-mentah takaran atau kode dari AI; selalu cek ketersediaan alat di dapur/lapangan dan lakukan uji coba porsi kecil dulu sebelum bikin skala penuh."*
+
+**Pemeriksaan privasi, otoritas, risiko, dan alasan tidak memakai AI lebih banyak:**
+- **Privasi & keamanan data:** Tidak memasukkan data pribadi anggota kelompok maupun informasi sensitif ke dalam prompt AI.
+- **Otoritas & keaslian relasi:** Saat berdiskusi langsung di grup chat WhatsApp bersama teman kuliah, saya menulis dengan gaya bahasa sendiri tanpa bantuan AI. Alasannya: memakai AI untuk membalas obrolan grup justru membuat komunikasi terasa kaku, artifisial, berisiko terkesan menggurui, dan menghilangkan kehangatan relasi antarteman baru.
+- **Kontribusi individual:** Mengumpulkan bukti kegagalan praktik lapangan (resep masak & formula sabun), menyaring bahasa AI agar membumi, serta meringkas dokumen panjang menjadi 4 poin ringkas di grup WhatsApp.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Memposisikan diri sebagai rekan setara yang mengingatkan batas keandalan AI tanpa bersikap menggurui teman baru. |
+| Objective & state | Menggeser kebiasaan kelompok dari percaya buta 100% pada AI menjadi terbiasa melakukan pengecekan alat, bahan, dan uji coba skala kecil. |
+| Repertoire & language | Menolak jargon akademis AI dan menerjemahkannya ke bahasa keseharian; memisahkan ruang penulisan draf log (pakai AI) dari ruang chat grup (100% manusia). |
+| Response & adaptation | Saat draf awal evaluasi terasa terlalu panjang seperti laporan praktikum, langsung meringkasnya menjadi 4 poin utama di grup WhatsApp agar dibaca rekan tim. |
+| Agreement/action | Kerangka ceklis validasi sebelum eksekusi dibagikan sebagai pegangan kerja kelompok baru (tidak tercatat adanya penolakan dari anggota). |
+| Relationship outcome | Komunikasi grup tetap cair dan setara karena pesan langsung ditulis sendiri tanpa mediasi AI. |
+
+## Penggunaan AI
+
+- **Alat dan peran:** Gemini / ChatGPT berperan sebagai penyusun kerangka ceklis evaluasi berdasarkan data pengalaman nyata yang diinputkan manusia.
+- **Batas penggunaan & verifikasi:** Setiap klaim efektivitas output AI dibandingkan langsung dengan hasil praktik dapur/lapangan; seluruh pesan interaksi interpersonal di WhatsApp diketik manual oleh manusia demi menjaga keaslian dan menghindari kesan robotik.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Tidak ada observer eksternal; penyesuaian dilakukan berdasarkan evaluasi diri terhadap panjang draf awal agar tetap terbaca di ruang chat grup WhatsApp.
+
+**Adaptation/replay:** Memadatkan catatan evaluasi yang semula menyerupai laporan praktikum menjadi 4 poin singkat agar praktis dibaca teman sekelompok.
+
+**Next practice:** Sejak awal langsung menyusun panduan untuk grup chat dalam format mikro (maksimal 3–4 poin inti) agar tidak perlu menyunting ulang dari dokumen panjang.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Menghormati relasi sejawat dan tidak membiarkan AI mengambil alih suara pribadi di grup chat. |
+| Objective & State | 4 | Menjelaskan kesenjangan antara kepercayaan buta pada AI dan realitas alat/bahan di lapangan. |
+| Repertoire, Language & AI | 3 | Berhasil menolak jargon akademis dan membatasi peran AI, namun draf awal catatan sempat terlalu panjang seperti laporan praktikum sebelum diringkas. |
+| Response & Adaptation | 4 | Meringkas catatan menjadi 4 poin ringkas sesuai karakter pembacaan di grup WhatsApp. |
+| Agreement, Action & Relationship | 4 | Menjaga kehangatan komunikasi kelompok baru dengan menulis balasan chat secara manual. |
+
+**Total:** 19 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

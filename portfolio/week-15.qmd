@@ -1,8 +1,8 @@
 ---
 title: "Capstone Performance Portfolio"
 week: 15
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "18/20"
 assessor_score: "—"
 description: "Integrated person-centered communication performance."
 categories: [Assessment, Capstone]
@@ -18,8 +18,74 @@ Mengintegrasikan person, character, objective, state, repertoire, language, resp
 - Rekaman/transcript, observer feedback, serta decisive adaptation.
 - Agreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 15](../examples/week-15.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Konteks performance
 
-{{< include ../includes/evidence-template.md >}}
+**Tanggal dan setting:** Pertengahan Semester 1 Kuliah (tanggal persis tidak tercatat), di ruang diskusi kampus / kafe sekitar kampus secara tatap muka dalam sesi evaluasi kolaborasi dan refleksi lintas proyek.
+
+**Persons dan relationship:** Dua rekan tim kolaborasi yang tetap berjejaring sejak masa SMA hingga kuliah (rekan yang dulu berperan sebagai Ketua Kelompok P5 dan Koordinator Teknis Medkom), serta satu rekan sebagai **Observer** (rekan yang dulu berperan di publikasi OSIS).
+
+**Objective dan initial state:** Mengevaluasi pola komunikasi dan manajemen proyek yang dibangun sejak masa SMA (Medkom, OSIS, P5, peminjaman alat) hingga proyek mandiri di awal kuliah (eksperimen masak berbasis AI dan konten kreatif), serta menyepakati pembagian peran yang lebih siap di eksekusi awal. Initial state semua pihak terbuka untuk evaluasi jujur mengenai kendala eksekusi hari-H.
+
+## Evidence
+
+**Peta person/state & rencana performa:**
+- **Rencana performa:** Membuka evaluasi secara objektif berdasarkan fakta kendala eksekusi tanpa menyalahkan individu, mendengarkan pengalaman rekan tim, dan menyepakati perbaikan alur kerja sebelum proyek kuliah berikutnya berjalan.
+- **State awal → akhir:** Terbuka namun masih memendam kebiasaan lama terburu-buru membagi tugas via chat → Sepakat memiliki satu ceklis kesiapan alat/bahan dengan penanggung jawab jelas.
+
+**Cuplikan percakapan nyata (rekonstruksi dari ingatan; tanpa rekaman audio/video):**
+
+> **Rekan Tim (rekonstruksi dari ingatan):** "Kadang kita terlalu cepat bagi tugas lewat chat tanpa ngecek alat atau bahan yang beneran ada, ujung-ujungnya pas hari-H baru sadar banyak yang kurang."  
+> **Saya (rekonstruksi dari ingatan):** "Setuju. Makanya mulai sekarang, sebelum eksekusi apa pun—mau itu bikin video, proyek coding, atau bahkan masak bareng pakai resep AI—kita wajib bikin satu ceklis alat dan bahan dulu di awal, dan satu orang pegang kendali penuh buat ngecek kesiapannya."
+
+**Feedback konkret dari Observer:**
+Rekan Observer mencatat bahwa penyampaian saya sudah sangat terstruktur dan langsung menunjuk akar masalah tanpa menyalahkan individu tertentu. Namun, Observer memberi kritik bahwa saya sempat terdengar terlalu cepat mengambil kesimpulan sebelum memberi jeda cukup lama bagi anggota lain untuk menyampaikan unek-uneknya.
+
+**Adaptasi menentukan (*decisive adaptation*):**
+Menahan diri untuk tidak langsung menawarkan solusi teknis di tengah diskusi, dan mulai lebih banyak mengajukan pertanyaan terbuka agar setiap anggota tim merasa didengar sebelum keputusan bersama dikunci.
+
+**Kontribusi individual:** Memimpin kerangka evaluasi lintas proyek, merumuskan aturan satu ceklis kesiapan alat/bahan + satu penanggung jawab verifikasi, serta mempraktikkan jeda mendengar di sesi diskusi setelah menerima masukan Observer.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Mengintegrasikan pengalaman kerja sama lintas peran sejak SMA hingga kuliah dengan tetap menjaga rasa aman psikologis tanpa menyalahkan individu. |
+| Objective & state | Mengubah keluhan berulang soal persiapan hari-H menjadi aturan kerja baru yang disepakati bersama. |
+| Repertoire & language | Berbicara terstruktur pada akar masalah, lalu beralih dari mode pemberi solusi cepat ke pertanyaan terbuka setelah menerima catatan Observer. |
+| Response & adaptation | Menerima kritik Observer soal terlalu cepat menyimpulkan dengan langsung menahan diri memberi solusi teknis dan memberi jeda dengar lebih panjang. |
+| Agreement/action | Disepakati kewajiban pembuatan satu ceklis alat/bahan di awal proyek dan penunjukan satu penanggung jawab pengecekan kesiapan sebelum eksekusi. |
+| Relationship outcome | Hubungan pertemanan dan jejaring kerja sama lintas proyek dari masa SMA hingga kuliah tetap solid dan lebih matang. |
+
+## Penggunaan AI
+
+- **Alat, peran, dan kritik terhadap AI:** Sepanjang rangkaian proyek—dari perancangan game, trailer, formula sabun P5, hingga resep masak di awal kuliah—Gemini / ChatGPT sangat membantu mempercepat *brainstorming* awal. Namun, kritik utama terhadap AI adalah kecenderungannya memberi saran yang terlalu idealis, kaku, dan buta terhadap keterbatasan nyata di lapangan (alat, waktu, kondisi kompor/perangkat, serta dinamika emosi manusia).
+- **Keputusan manusia:** Tanpa penyaringan, uji coba skala kecil, dan negosiasi antarmanusia, output AI berisiko meleset saat dipraktikkan. Untuk diskusi evaluasi tatap muka Minggu 15 ini, komunikasi dan refleksi dilakukan oleh manusia.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Catatan Observer bahwa struktur penyampaian sudah baik dan tidak menyalahkan orang, namun terlalu cepat menarik kesimpulan sebelum memberi ruang jeda yang cukup bagi rekan lain untuk mengeluarkan unek-unek.
+
+**Adaptation/replay:** Menahan impuls solusi teknis di tengah obrolan dan menggantinya dengan pertanyaan terbuka untuk menggali suara rekan sebelum menutup kesepakatan.
+
+**Next practice (Refleksi keseluruhan):** Membiasakan jeda mendengar aktif sebelum menyimpulkan langkah teknis, serta terus memosisikan komunikasi sebagai jembatan antara kepentingan tiap orang dengan realitas sumber daya yang benar-benar ada di lapangan.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Mengelola evaluasi lintas peran tanpa menyalahkan individu serta menjaga rasa aman tim. |
+| Objective & State | 4 | Keluhan berulang soal persiapan hari-H berhasil diubah menjadi kesepakatan ceklis awal. |
+| Repertoire, Language & AI | 3 | Kritik terhadap batas keandalan AI kuat dan bahasa terstruktur, namun bukti percakapan masih berupa rekonstruksi ingatan tanpa rekaman audio/video utuh. |
+| Response & Adaptation | 3 | Melakukan *decisive adaptation* dengan menahan solusi teknis setelah kritik Observer, namun di paruh awal sesi sempat terlalu cepat menarik kesimpulan. |
+| Agreement, Action & Relationship | 4 | Kesepakatan ceklis alat/bahan beserta penanggung jawab terbentuk dan relasi jangka panjang tetap solid. |
+
+**Total:** 18 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
