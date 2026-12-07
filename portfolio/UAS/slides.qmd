@@ -1,0 +1,287 @@
+---
+pagetitle: "DOI Terbuka Belum Tentu Cocok — Slide 5 menit"
+author: "Muhammad Rizqi Azhar (18225103) — Tim 06"
+lang: id
+execute:
+  eval: true
+format:
+  revealjs:
+    theme: [default, slides-uas.scss]
+    width: 1600
+    height: 900
+    margin: 0.05
+    slide-number: c/t
+    show-slide-number: all
+    controls: true
+    progress: true
+    hash: true
+    transition: fade
+    center: false
+    navigation-mode: linear
+    footer: "K-W02 · Tim 06 · [Paper](paper.qmd) · [Indeks UAS](index.qmd)"
+---
+
+## {.cover}
+
+::: {.cover-kicker}
+Laporan UAS · Pendekatan TAIDA
+:::
+
+::: {.cover-title}
+DOI terbuka
+
+[belum tentu cocok]{.hl}
+:::
+
+::: {.cover-sub}
+Artefak K-W02: integritas akademik, cek sitasi, dan atribusi AI
+:::
+
+::: {.cover-meta}
+Muhammad Rizqi Azhar (18225103) · Tim 06 · Tema 03 AI for Academic Writing
+:::
+
+```{=html}
+<div class="cover-dash">
+<div class="tile"><img src="bukti/ikon_warn.png" alt=""><div><span class="big red">55%</span><span class="lbl">sitasi GPT-3.5 fabrikasi</span></div></div>
+<div class="tile"><img src="bukti/ikon_check.png" alt=""><div><span class="big blue">3 syarat</span><span class="lbl">ada · akurat · cocok</span></div></div>
+<div class="tile"><img src="bukti/ikon_shield.png" alt=""><div><span class="big ">6/6</span><span class="lbl">tugas uji U04 tepat</span></div></div>
+<img class="fig" src="bukti/03_01_02_sitasi_ai.png" alt="Persentase sitasi fabrikasi dan keliru buatan ChatGPT">
+</div>
+```
+
+```{=html}
+<div class="taida-row"><div class="chip"><b>Target</b><span>Bedakan pelanggaran, cek sitasi, tulis pernyataan AI</span></div><div class="chip"><b>Attention</b><span>Lebih dari separuh sitasi GPT-3.5 tidak ada</span></div><div class="chip"><b>Interest</b><span>DOI terbuka belum tentu mendukung klaim</span></div><div class="chip"><b>Desire</b><span>Protokol 5 langkah, U04 tepat 6/6</span></div><div class="chip"><b>Action</b><span>Cek sitasi tugasmu dalam 45 menit</span></div></div>
+```
+
+## Referensi rapi, [sumbernya tidak ada]{.hl}
+
+[Attention + Target]{.kicker}
+
+[Chatbot bisa mengarang referensi yang terlihat sangat meyakinkan]{.lede}
+
+::: {.grid3}
+::: {.card}
+[Yang terjadi]{.tab}
+
+```{=html}
+<div class="tile"><img src="bukti/ikon_doc.png" alt=""><div><span class="big ">636</span><span class="lbl">sitasi ChatGPT diuji</span></div></div><div class="tile"><img src="bukti/ikon_warn.png" alt=""><div><span class="big red">55% · 18%</span><span class="lbl">fabrikasi GPT-3.5 · GPT-4</span></div></div>
+```
+
+- Lebih dari separuh sitasi GPT-3.5 tidak pernah ada
+:::
+::: {.card}
+[Yang ada pun keliru]{.tab}
+
+```{=html}
+<div class="tile"><img src="bukti/ikon_search.png" alt=""><div><span class="big red">43%</span><span class="lbl">sitasi nyata GPT-3.5 salah</span></div></div><div class="tile"><img src="bukti/ikon_table.png" alt=""><div><span class="big red">24%</span><span class="lbl">sitasi nyata GPT-4 salah</span></div></div>
+```
+
+- Penulis, judul, tahun, atau halaman keliru
+- Target: bedakan pelanggaran, cek sitasi, nyatakan AI
+:::
+::: {.card}
+[Celah yang ditutup]{.tab}
+
+```{mermaid}
+%%| fig-width: 6
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}, "themeVariables": {"fontSize": "20px", "primaryColor": "#ffffff", "primaryBorderColor": "#3b82e8", "primaryTextColor": "#0f1b3d", "lineColor": "#3b82e8", "edgeLabelBackground": "#ffffff"}}}%%
+flowchart TD
+  A["Kini: salin referensi AI"] --> B["Celah: sumber tak dicek"]
+  B --> C["Target: sitasi terverifikasi"]
+```
+:::
+:::
+
+::: {.banner}
+Target 45 menit [Bedakan tiga pelanggaran, cek sitasi, tulis pernyataan AI.]{.q}
+:::
+
+::: {.notes}
+[Attention + Target] Bayangkan kalian meminta chatbot memberi tiga referensi lengkap dengan DOI untuk tugas esai. Hasilnya rapi, formatnya benar, dan terlihat sangat meyakinkan. Masalahnya, Walters dan Wilder menguji enam ratus tiga puluh enam sitasi buatan ChatGPT. Lima puluh lima persen sitasi GPT-3.5 dan delapan belas persen sitasi GPT-4 ternyata tidak pernah ada. Bahkan sitasi yang benar-benar ada pun sering keliru pada penulis, judul, tahun, atau halamannya. Jadi referensi yang terlihat rapi belum tentu bisa dipertanggungjawabkan. Target presentasi ini sederhana dan terukur. Dalam sekitar empat puluh lima menit setelah ini, kalian bisa membedakan plagiarisme, fabrikasi, dan falsifikasi, mengecek setiap sitasi dengan tiga syarat, dan menulis pernyataan penggunaan AI yang spesifik. Mari kita lihat dulu kenapa masalah ini mudah terlewat.
+:::
+
+## Akar masalah: cek [berhenti di DOI]{.hl}
+
+[Interest]{.kicker}
+
+[Sitasi bisa ada dan akurat, tetapi tidak mendukung klaim kita]{.lede}
+
+::: {.grid3}
+::: {.card}
+[Tiga pelanggaran]{.tab}
+
+```{=html}
+<div class="tile"><img src="bukti/ikon_doc.png" alt=""><div><span class="big ">Plagiarisme</span><span class="lbl">karya orang lain tanpa atribusi</span></div></div><div class="tile"><img src="bukti/ikon_warn.png" alt=""><div><span class="big red">Fabrikasi</span><span class="lbl">sumber atau data dikarang</span></div></div><div class="tile"><img src="bukti/ikon_chart.png" alt=""><div><span class="big red">Falsifikasi</span><span class="lbl">temuan dibelokkan</span></div></div>
+```
+
+- Semuanya bisa terjadi tanpa sengaja lewat AI
+:::
+::: {.card}
+[Kenapa tidak terlihat]{.tab}
+
+- DOI terbuka dianggap sudah cukup
+- Judul mirip topik, padahal isinya berbeda
+
+```{=html}
+<div class="snip"><span class="bad">Klaim: "AI menaikkan nilai UTS 20%"</span><br>&nbsp;&nbsp;# sumber dari AI: DOI terbuka ✓<br>&nbsp;&nbsp;# penulis dan tahun sesuai ✓<br><span class="bad">Isi: survei persepsi mahasiswa</span><br>&nbsp;&nbsp;# tidak mengukur nilai UTS ✗<br><span class="ok">Keputusan: hapus dan ganti sumber</span></div>
+```
+:::
+::: {.card}
+[Dua jalur]{.tab}
+
+```{mermaid}
+%%| fig-width: 6
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}, "themeVariables": {"fontSize": "20px", "primaryColor": "#ffffff", "primaryBorderColor": "#3b82e8", "primaryTextColor": "#0f1b3d", "lineColor": "#3b82e8", "edgeLabelBackground": "#ffffff"}}}%%
+flowchart TD
+  D["Referensi dari AI"] --> E["Salin langsung"]
+  E --> F["Klaim tak terbukti"]
+  D --> G["Triune: II + CI + AI"]
+  G --> H["Sitasi terverifikasi"]
+```
+:::
+:::
+
+::: {.banner}
+Dilema [Bagaimana memakai AI tanpa kehilangan kejujuran sumber?]{.q}
+:::
+
+::: {.notes}
+[Interest] Kenapa ini relevan untuk kita? Hampir semua tugas menulis sekarang bersinggungan dengan AI. Ada tiga pelanggaran yang bisa terjadi tanpa sengaja. Plagiarisme, yaitu memakai karya orang lain tanpa atribusi. Fabrikasi, yaitu mencantumkan sumber yang tidak ada. Falsifikasi, yaitu membelokkan temuan, misalnya mengubah "berkaitan" menjadi "menyebabkan". Masalah yang paling sering terlewat ada di tengah. Kita sering berhenti setelah DOI bisa dibuka. Padahal contoh di slide ini menunjukkan sumber yang DOI-nya terbuka dan penulisnya benar, tetapi isinya hanya survei persepsi, bukan nilai UTS. Jadi sumber itu ada dan akurat, tetapi tidak cocok. Di kanan ada dua jalur. Menyalin langsung berakhir pada klaim yang tidak terbukti. Jalur Triune menggabungkan pemeriksaan individu, review rekan, dan bantuan AI sehingga berakhir pada sitasi yang terverifikasi.
+:::
+
+## Artefak K-W02: [protokol cek sitasi]{.hl}
+
+[Desire · mekanisme]{.kicker}
+
+[Modul pengetahuan Tema 03 yang bisa langsung dipakai sebelum mengumpulkan tugas]{.lede}
+
+::: {.grid3 .two-one}
+::: {.card}
+[Protokol lima langkah]{.tab}
+
+```{=html}
+<div class="pipe"><div class="step"><img src="bukti/ikon_search.png" alt=""><span class="big">01</span><span class="lbl">Cari judul/DOI</span></div><div class="step"><img src="bukti/ikon_table.png" alt=""><span class="big">02</span><span class="lbl">Cocokkan metadata</span></div><div class="step"><img src="bukti/ikon_doc.png" alt=""><span class="big">03</span><span class="lbl">Baca abstrak</span></div><div class="step"><img src="bukti/ikon_filter.png" alt=""><span class="big">04</span><span class="lbl">Hapus/ganti</span></div><div class="step"><img src="bukti/ikon_check.png" alt=""><span class="big">05</span><span class="lbl">Cari open access</span></div></div>
+```
+
+- Tiga syarat sitasi: ada, akurat, cocok dengan klaim
+- Templat pernyataan AI: alat, tujuan, apa yang dicek
+- Jalur Tema 03: C-W01 → K-W01 · K-W02 → praktik
+
+```{=html}
+<div class="tiles2"><div class="tile"><img src="bukti/ikon_bulb.png" alt=""><div><span class="big ">II</span><span class="lbl">penulis membuka setiap sumber</span></div></div><div class="tile"><img src="bukti/ikon_sync.png" alt=""><div><span class="big ">CI</span><span class="lbl">review Faiq (Tim 05) ditindaklanjuti</span></div></div></div>
+```
+:::
+::: {.card}
+[Alur sumber dan AI]{.tab}
+
+```{mermaid}
+%%| fig-width: 6
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}, "themeVariables": {"fontSize": "20px", "primaryColor": "#ffffff", "primaryBorderColor": "#3b82e8", "primaryTextColor": "#0f1b3d", "lineColor": "#3b82e8", "edgeLabelBackground": "#ffffff"}}}%%
+flowchart TD
+  S["Sumber atau bantuan AI"] --> C["Cek: ada, akurat, cocok?"]
+  C -->|lolos| U["Pakai dan sitasi"]
+  C -->|gagal| X["Hapus atau ganti"]
+  U --> D["Nyatakan penggunaan AI"]
+```
+:::
+:::
+
+::: {.banner}
+Artefak K-W02 [AI memberi calon sumber, penulis yang memverifikasi.]{.q}
+:::
+
+::: {.notes}
+[Desire: mekanisme] Inilah artefak yang saya kontribusikan, K-W02 dengan kode 03.01.02. Draf awalnya disusun Grasella dari Tim 05, lalu saya lengkapi dengan batas etis memakai AI, tanda bahaya sitasi AI, tabel cek sitasi, templat pernyataan AI, dan soal ketiga. Intinya ada di protokol lima langkah. Pertama, cari judul atau DOI. Kedua, cocokkan penulis, tahun, dan jurnal. Ketiga, baca abstrak dan pastikan isinya mendukung klaim. Keempat, hapus atau ganti sumber yang gagal. Kelima, kalau terkunci paywall, cari versi open access. Setelah itu, nyatakan penggunaan AI dengan menyebut alatnya, tujuannya, dan apa yang kalian cek sendiri. Diagram di kanan menunjukkan alurnya. Modul ini mengikuti pedoman COPE, Nature, dan APA, dan berada di tahap Understand pada jalur belajar Tema 03.
+:::
+
+## Bukti dan [batasan]{.hl}
+
+[Desire · bukti]{.kicker}
+
+[Hasil uji pengguna di luar Tim 06 dan tindak lanjut review]{.lede}
+
+::: {.grid3 .wide-mid}
+::: {.card}
+[Uji pengguna U04]{.tab}
+
+```{=html}
+<div class="tile"><img src="bukti/ikon_edu.png" alt=""><div><span class="big blue">3/3</span><span class="lbl">soal latihan tepat</span></div></div><div class="tile"><img src="bukti/ikon_check.png" alt=""><div><span class="big blue">3/3</span><span class="lbl">simulasi referensi dipilah tepat</span></div></div><div class="tile"><img src="bukti/ikon_repair.png" alt=""><div><span class="big ">4</span><span class="lbl">revisi dari review dan uji</span></div></div>
+```
+
+- Masukan U04: bedakan relevan vs mirip topik
+:::
+::: {.card}
+[Data pendukung]{.tab}
+
+```{=html}
+<img class="fig" src="bukti/03_01_02_sitasi_ai.png" alt="Persentase sitasi fabrikasi dan keliru buatan ChatGPT"><div class="figcap">Sitasi fabrikasi dan sitasi nyata yang keliru pada 636 sitasi ChatGPT (Walters &amp; Wilder, 2023).</div>
+```
+
+- Batas: baru satu penguji, status masih in-review
+:::
+::: {.card}
+[Alur revisi]{.tab}
+
+```{mermaid}
+%%| fig-width: 6
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}, "themeVariables": {"fontSize": "20px", "primaryColor": "#ffffff", "primaryBorderColor": "#3b82e8", "primaryTextColor": "#0f1b3d", "lineColor": "#3b82e8", "edgeLabelBackground": "#ffffff"}}}%%
+flowchart TD
+  R["Review Faiq + uji U04"] --> P["PR #41 direvisi"]
+  P --> N["3 pertanyaan pembeda"]
+  N --> K["Contoh kasus baru"]
+```
+:::
+:::
+
+::: {.banner}
+Hasil uji [U04 tepat pada keenam tugas, masukannya sudah ditindaklanjuti.]{.q}
+:::
+
+::: {.notes}
+[Desire: bukti] Apakah modul ini benar-benar bisa dipahami? Saya mengujinya pada satu mahasiswa di luar Tim 06, yang saya sebut U04, dengan izin dokumentasi anonim. U04 membaca modul, mengerjakan tiga soal tanpa melihat kunci, lalu memilah tiga simulasi referensi dari AI. Hasilnya, ketiga soal terjawab tepat dan ketiga referensi dipilah dengan benar, termasuk referensi yang DOI-nya terbuka tetapi isinya tidak cocok. Masukan U04 justru paling berharga: membedakan sumber yang benar-benar relevan dari yang sekadar mirip topik masih membingungkan. Karena itu saya menambahkan tiga pertanyaan pembeda dan satu contoh kasus baru. Review Faiq dari Tim 05 juga menemukan istilah yang tidak konsisten, dan itu sudah diperbaiki di PR empat puluh satu. Batasannya, penguji baru satu orang dan statusnya masih menunggu persetujuan akhir reviewer.
+:::
+
+## Mulai dalam [45 menit]{.hl}
+
+[Action]{.kicker}
+
+[Empat langkah untuk memakai K-W02 pada tugas menulismu sendiri]{.lede}
+
+::: {.grid3 .two-one}
+::: {.card}
+[Langkah]{.tab}
+
+```{=html}
+<div class="pipe" style="grid-template-columns: repeat(4, 1fr);"><div class="step"><img src="bukti/ikon_doc.png" alt=""><span class="big">01</span><span class="lbl">Baca modul</span></div><div class="step"><img src="bukti/ikon_edu.png" alt=""><span class="big">02</span><span class="lbl">Kerjakan 3 soal</span></div><div class="step"><img src="bukti/ikon_table.png" alt=""><span class="big">03</span><span class="lbl">Isi tabel cek sitasi</span></div><div class="step"><img src="bukti/ikon_flag.png" alt=""><span class="big">04</span><span class="lbl">Tulis pernyataan AI</span></div></div>
+```
+
+- Baca modul K-W02 dan kerjakan tiga soalnya
+- Cek setiap sitasi tugasmu: ada, akurat, cocok
+- Tulis pernyataan AI, minta teman memeriksa
+
+```{=html}
+<div class="tiles2"><div class="tile"><img src="bukti/ikon_shield.png" alt=""><div><span class="big ">Target</span><span class="lbl">nol sitasi yang tak dicek</span></div></div><div class="tile"><img src="bukti/ikon_people.png" alt=""><div><span class="big ">Latihan</span><span class="lbl">teman cek ulang dua sitasi</span></div></div></div>
+```
+:::
+::: {.card}
+[Peta mulai]{.tab}
+
+```{mermaid}
+%%| fig-width: 6
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}, "themeVariables": {"fontSize": "20px", "primaryColor": "#ffffff", "primaryBorderColor": "#3b82e8", "primaryTextColor": "#0f1b3d", "lineColor": "#3b82e8", "edgeLabelBackground": "#ffffff"}}}%%
+flowchart TD
+  A["Baca modul K-W02"] --> B["Coba: 3 soal"]
+  B --> C["Verifikasi: tabel cek sitasi"]
+  C --> D["Umpan balik: Issue/PR"]
+```
+:::
+:::
+
+::: {.banner}
+Mulai sekarang [[Buka modul K-W02 di PR #41 →](https://github.com/azral1962/kipp-triune-academic-commons/pull/41)]{.q}
+:::
+
+::: {.notes}
+[Action] Sekarang giliran kalian. Pertama, buka modul K-W02 lewat tautan di slide ini, lalu kerjakan tiga soal latihannya tanpa melihat kunci. Kedua, ambil satu tugas menulis kalian yang memakai bantuan AI. Isi tabel cek sitasi untuk setiap referensi dengan tiga pertanyaan: apakah sumbernya ada, apakah datanya akurat, dan apakah isinya cocok dengan klaim kalian. Putuskan apakah sumber itu dipakai, direvisi, atau dihapus. Ketiga, tulis pernyataan penggunaan AI dua sampai empat kalimat memakai templat di modul. Keempat, minta satu teman memeriksa ulang dua sitasi kalian. Kalau menemukan bagian modul yang membingungkan, tuliskan di Issue atau ajukan perbaikan lewat pull request di Tema 03. Dengan begitu, modul ini terus diperiksa bersama. Terima kasih, dan selamat mencoba bersama tim kalian.
+:::

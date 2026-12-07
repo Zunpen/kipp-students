@@ -1,0 +1,470 @@
+/*-- scss:defaults --*/
+$navy: #0f1b3d;
+$blue: #3b82e8;
+$card: rgba(219, 234, 254, 0.72);
+$body-bg: #f4f8fe;
+$body-color: #1d2a4a;
+$link-color: $blue;
+$font-family-sans-serif: "Inter", "Segoe UI", Arial, sans-serif;
+$presentation-heading-font: "Poppins", "Segoe UI", Arial, sans-serif;
+$presentation-heading-color: $navy;
+$presentation-heading-font-weight: 800;
+$presentation-font-size-root: 30px;
+$presentation-h2-font-size: 1.75em;
+$code-color: #1e4fb0;
+$code-bg: rgba(59, 130, 232, 0.1);
+
+/*-- scss:rules --*/
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@600;800&family=Inter:wght@400;500;700&display=swap");
+
+.reveal .slides section {
+  text-align: left;
+}
+.reveal .slides section.slide.level2 {
+  padding-top: 6px;
+}
+
+/* Kicker above the title, e.g. THE PROBLEM */
+.reveal .kicker {
+  font-family: "Inter", Arial, sans-serif;
+  font-weight: 700;
+  font-size: 0.62em;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #4b5675;
+  margin: 0 0 0.15em;
+}
+.reveal h2 {
+  text-transform: uppercase;
+  line-height: 1.08;
+  margin: 0 0 0.15em;
+  letter-spacing: 0.01em;
+}
+.reveal .hl {
+  color: $blue;
+}
+.reveal .lede {
+  font-size: 0.66em;
+  color: #4b5675;
+  margin: 0 0 0.7em;
+}
+
+/* Rounded glassy cards with a header tab */
+.reveal .card {
+  background: $card;
+  border: 1.5px solid rgba(255, 255, 255, 0.9);
+  border-radius: 22px;
+  box-shadow: 0 10px 26px rgba(15, 23, 42, 0.12);
+  padding: 0.55em 0.8em 0.6em;
+  margin: 0.2em 0 0.5em;
+}
+.reveal .card .tab {
+  display: inline-block;
+  background: linear-gradient(90deg, #ffffff 0%, #eef4ff 100%);
+  color: $navy;
+  font-family: "Poppins", Arial, sans-serif;
+  font-weight: 800;
+  font-size: 0.6em;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  padding: 0.3em 0.9em;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(15, 23, 42, 0.12);
+  margin-bottom: 0.4em;
+}
+.reveal .card ul {
+  font-size: 0.78em;
+  line-height: 1.35;
+  margin: 0.1em 0 0 0.2em;
+}
+.reveal .card ul li {
+  margin-bottom: 0.35em;
+}
+.reveal .card ul li::marker {
+  color: $blue;
+}
+
+/* Big statistics */
+.reveal .stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5em;
+  margin-top: 0.2em;
+}
+.reveal .stat {
+  background: rgba(255, 255, 255, 0.75);
+  border-radius: 16px;
+  padding: 0.35em 0.5em 0.4em;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.1);
+}
+.reveal .stat .num {
+  display: block;
+  font-family: "Poppins", Arial, sans-serif;
+  font-weight: 800;
+  font-size: 1.35em;
+  color: $navy;
+  line-height: 1.1;
+}
+.reveal .stat .num.blue { color: $blue; }
+.reveal .stat .num.red { color: #d64545; }
+.reveal .stat .cap {
+  display: block;
+  font-size: 0.5em;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #4b5675;
+}
+
+/* Bottom banner, as in the template */
+.reveal .banner {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 36px;
+  background: linear-gradient(90deg, #c7dcfb 0%, #e3eeff 60%, #f4f8fe 100%);
+  border-radius: 22px;
+  padding: 0.45em 1em;
+  font-family: "Poppins", Arial, sans-serif;
+  font-weight: 800;
+  font-size: 0.82em;
+  color: $navy;
+  text-transform: uppercase;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.12);
+}
+.reveal .banner p {
+  margin: 0;
+}
+.reveal .banner .q {
+  font-family: "Inter", Arial, sans-serif;
+  font-weight: 500;
+  text-transform: none;
+  font-size: 0.72em;
+  color: #2a3a63;
+  margin-left: 0.8em;
+}
+
+/* Cover */
+.reveal .cover-kicker {
+  font-family: "Inter", Arial, sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.25em;
+  font-size: 0.6em;
+  color: $navy;
+  text-transform: uppercase;
+  margin-top: 2.2em;
+}
+.reveal .cover-title {
+  font-family: "Poppins", Arial, sans-serif;
+  font-weight: 800;
+  font-size: 3.2em;
+  line-height: 1.02;
+  color: $navy;
+  text-transform: uppercase;
+  margin: 0.25em 0 0.25em;
+}
+.reveal .cover-title p {
+  margin: 0;
+}
+.reveal .cover-sub {
+  font-size: 0.95em;
+  color: #1d2a4a;
+  margin-bottom: 1.4em;
+}
+.reveal .cover-meta {
+  font-size: 0.6em;
+  color: #4b5675;
+}
+.reveal .cover-tags {
+  position: absolute;
+  right: 0;
+  top: 8em;
+  width: 30%;
+}
+.reveal .cover-tags p {
+  margin: 0;
+}
+.reveal .cover-tags .tag {
+  display: block;
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 16px;
+  padding: 0.45em 0.8em;
+  margin-bottom: 0.5em;
+  font-family: "Poppins", Arial, sans-serif;
+  font-weight: 800;
+  font-size: 0.62em;
+  color: $navy;
+  text-transform: uppercase;
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.12);
+}
+.reveal .cover-tags .n {
+  color: $blue;
+  margin-right: 0.5em;
+}
+
+/* Mermaid diagrams: fill the card, labels stay SVG text */
+.reveal .cell-output-display svg {
+  width: 100% !important;
+  height: auto !important;
+  max-width: none !important;
+  max-height: 430px;
+}
+.reveal .card .cell-output-display {
+  margin: 0;
+}
+
+/* Soft light background with a blue glow, as in the template */
+.reveal .backgrounds > .slide-background .slide-background-content {
+  background: radial-gradient(ellipse at 100% 0%, rgba(147, 197, 253, 0.55) 0%, rgba(244, 248, 254, 0) 45%),
+              radial-gradient(ellipse at 0% 100%, rgba(191, 219, 254, 0.6) 0%, rgba(244, 248, 254, 0) 40%),
+              #f4f8fe;
+}
+.reveal .backgrounds > .slide-background:nth-child(1) .slide-background-content {
+  background: radial-gradient(ellipse at 85% 30%, rgba(96, 165, 250, 0.55) 0%, rgba(244, 248, 254, 0) 45%),
+              linear-gradient(180deg, #ffffff 0%, #e8f1ff 100%);
+}
+
+.reveal .footer {
+  color: #6b7694;
+  font-size: 0.42em;
+}
+.reveal .footer a {
+  color: $blue;
+  font-size: inherit;
+}
+.reveal .slide-number {
+  color: #6b7694;
+  background: transparent;
+}
+
+/* Kicker sits above the title (title is the first element of a slide) */
+.reveal .slides section.slide.level2:not(.cover) {
+  padding-top: 34px;
+}
+.reveal .slides section.slide.level2:not(.cover) > p:has(> .kicker) {
+  position: absolute;
+  top: 0;
+  left: 0;
+  margin: 0;
+}
+.reveal .stats p {
+  display: contents;
+}
+.reveal .stats {
+  margin-top: 0.6em;
+}
+.reveal .stat {
+  display: block;
+}
+/* Equal-height cards side by side */
+.reveal .columns {
+  align-items: stretch;
+}
+.reveal .column > .card {
+  height: 100%;
+  box-sizing: border-box;
+}
+.reveal .columns + .banner,
+.reveal .columns {
+  min-height: 0;
+}
+.reveal .card .cell-output-display svg {
+  max-height: 470px;
+}
+
+/* ---------- Dense three-column layouts ---------- */
+.reveal .grid3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.05fr;
+  gap: 0.55em;
+  height: 600px;
+}
+.reveal .grid3.wide-mid { grid-template-columns: 0.95fr 1.35fr 0.9fr; }
+.reveal .grid3.two-one { grid-template-columns: 2fr 1.05fr; }
+.reveal .grid3 > .card {
+  height: 100%;
+  box-sizing: border-box;
+  margin: 0;
+  overflow: hidden;
+}
+.reveal .grid3 .card ul { font-size: 0.7em; }
+
+/* Icon + number tiles */
+.reveal .tile {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  background: rgba(255, 255, 255, 0.78);
+  border-radius: 16px;
+  padding: 0.3em 0.55em;
+  margin: 0.32em 0;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.1);
+}
+.reveal .tile img {
+  width: 56px;
+  height: 56px;
+  margin: 0 !important;
+  flex: none;
+}
+.reveal .tile .big {
+  display: block;
+  font-family: "Poppins", Arial, sans-serif;
+  font-weight: 800;
+  font-size: 1.05em;
+  color: #0f1b3d;
+  line-height: 1.05;
+}
+.reveal .tile .big.red { color: #d64545; }
+.reveal .tile .big.blue { color: #3b82e8; }
+.reveal .tile .lbl {
+  display: block;
+  font-size: 0.5em;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #4b5675;
+}
+.reveal .tiles2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 0.45em;
+}
+
+/* Five-step pipeline with icons */
+.reveal .pipe {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.4em;
+  margin: 0.3em 0 0.5em;
+}
+.reveal .pipe .step {
+  position: relative;
+  background: rgba(255, 255, 255, 0.82);
+  border-radius: 16px;
+  text-align: center;
+  padding: 0.4em 0.2em 0.35em;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.1);
+}
+.reveal .pipe .step:not(:last-child)::after {
+  content: "›";
+  position: absolute;
+  right: -0.42em;
+  top: 32%;
+  color: #3b82e8;
+  font-weight: 800;
+  font-size: 1.1em;
+}
+.reveal .pipe .step img {
+  width: 58px;
+  height: 58px;
+  margin: 0 auto !important;
+  display: block;
+}
+.reveal .pipe .step .big {
+  display: block;
+  font-family: "Poppins", Arial, sans-serif;
+  font-weight: 800;
+  font-size: 0.95em;
+  color: #3b82e8;
+  margin-top: 0.1em;
+}
+.reveal .pipe .step .lbl {
+  display: block;
+  font-size: 0.46em;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #0f1b3d;
+  line-height: 1.2;
+}
+
+/* Code snippet chip */
+.reveal .snip {
+  background: #0f1b3d;
+  color: #dbeafe;
+  border-radius: 14px;
+  padding: 0.5em 0.7em;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 0.5em;
+  line-height: 1.45;
+  margin-top: 0.4em;
+}
+.reveal .snip .bad { color: #ff9b9b; }
+.reveal .snip .ok { color: #9be7b0; }
+
+/* Figure inside a card */
+.reveal .card img.fig {
+  width: 100%;
+  border-radius: 12px;
+  margin: 0.2em 0 0 !important;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.12);
+}
+.reveal .figcap {
+  font-size: 0.46em;
+  color: #4b5675;
+  margin-top: 0.3em;
+}
+
+/* Cover dashboard */
+.reveal .cover-dash {
+  position: absolute;
+  right: 0;
+  top: 7.6em;
+  width: 38%;
+}
+.reveal .cover-dash img.fig {
+  width: 100%;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.15);
+}
+
+/* ---------- Tuning: fill cards, keep cover clear ---------- */
+.reveal .cover-title { font-size: 2.7em; max-width: 60%; }
+.reveal .cover-sub, .reveal .cover-meta { max-width: 58%; }
+.reveal .cover-dash { top: 1.6em; width: 35%; }
+.reveal .cover-dash .tile { margin: 0.45em 0; }
+.reveal .grid3 { height: 575px; }
+.reveal .grid3 .card ul { font-size: 0.8em; }
+.reveal .tile { padding: 0.42em 0.6em; margin: 0.45em 0; }
+.reveal .tile img { width: 70px; height: 70px; }
+.reveal .tile .big { font-size: 1.3em; }
+.reveal .tile .lbl { font-size: 0.56em; }
+.reveal .pipe .step { padding: 0.55em 0.2em 0.5em; }
+.reveal .pipe .step img { width: 74px; height: 74px; }
+.reveal .pipe .step .big { font-size: 1.15em; }
+.reveal .pipe .step .lbl { font-size: 0.52em; }
+.reveal .snip { font-size: 0.56em; padding: 0.7em 0.8em; }
+.reveal .figcap { font-size: 0.52em; }
+.reveal .card .cell-output-display svg { max-height: 500px; }
+.reveal .banner { bottom: 52px; }
+
+/* Keep whole diagrams inside their card */
+.reveal .grid3 .card .cell-output-display svg { max-height: 450px; }
+
+/* TAIDA chips on the cover */
+.reveal .taida-row {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 70px;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.5em;
+}
+.reveal .taida-row .chip {
+  background: rgba(255, 255, 255, 0.82);
+  border-radius: 18px;
+  padding: 0.45em 0.6em 0.5em;
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.12);
+}
+.reveal .taida-row .chip b {
+  display: block;
+  font-family: "Poppins", Arial, sans-serif;
+  font-size: 0.72em;
+  color: #3b82e8;
+  text-transform: uppercase;
+}
+.reveal .taida-row .chip span {
+  display: block;
+  font-size: 0.52em;
+  color: #1d2a4a;
+  line-height: 1.3;
+}
