@@ -46,7 +46,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-203915e38f321827cd61918772c1e604.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-e068420ea456326da06e1a0f8a236e46.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -194,7 +194,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../portfolio/week-05.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Professional Discovery Interview</span></a>
+ <span class="menu-text">Discovery Interview — Motivasi &amp; Persepsi Gambar Teknik</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -268,8 +268,14 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Di halaman ini</h2>
+   
+  <ul>
+  <li><a href="#sumber-yang-diverifikasi-dan-deklarasi-ai" id="toc-sumber-yang-diverifikasi-dan-deklarasi-ai" class="nav-link active" data-scroll-target="#sumber-yang-diverifikasi-dan-deklarasi-ai">Sumber yang Diverifikasi dan Deklarasi AI</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
@@ -294,14 +300,8 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p><a href="../../portfolio/UAS/index.html">Indeks</a> · <a href="../../examples/UAS/02-review-dan-uji.html">Contoh</a></p>
-<p><strong>ID artefak, PR, dan hasil validasi:</strong> [Tautkan].</p>
+<p><strong>ID artefak, PR, dan hasil validasi:</strong> <code>K-W02</code> (<code>03.01.02</code>) · <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/41">PR #41</a> (<code>commit de0dcb5</code>, <code>f2e7542</code>) · Validasi lokal (<code>python scripts/check_artifacts.py</code>, <code>python scripts/build_catalog.py</code>, <code>python scripts/check_portal.py</code>, dan <code>quarto render</code>) seluruhnya lulus (<strong>PASS</strong> untuk 42 artefak).</p>
 <table class="caption-top table">
-<colgroup>
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-</colgroup>
 <thead>
 <tr class="header">
 <th>Bukti</th>
@@ -313,21 +313,27 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Review lintas tim</td>
-<td>[Isi reviewer, tanggal, komentar substantif]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Reviewer <strong>Faiq Fadhlul Bahri</strong> (<code>K-W01</code>, Tim 05, 6 Des 2026): (1) istilah keputusan Referensi 3 pada <em>Contoh penerapan</em> tidak konsisten (“dihapus” di teks vs.&nbsp;“Diganti” di tabel); (2) status YAML masih <code>draft</code>; (3) bagian <em>Peer review, uji pengguna, dan refleksi</em> masih memuat <code>[TODO]</code>.</td>
+<td>(1) Diselaraskan menjadi <strong>“dihapus dan diganti”</strong> pada poin 3 dan kolom Keputusan; (2) status diubah menjadi <code>in-review</code> di <code>03-01-02-k-w02.qmd</code>, <code>ARTIFACT_REGISTER.csv</code>, dan <code>catalog.qmd</code> secara serentak; (3) seluruh <code>[TODO]</code> diisi lengkap.</td>
+<td>Muhammad Rizqi Azhar (18225103) · <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/41">PR #41</a> (<code>commit f2e7542</code>)</td>
 </tr>
 <tr class="even">
 <td>Uji pengguna di luar tim</td>
-<td>[Isi tugas, minimal 2 pengguna, hasil dan batas uji]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>1 mahasiswa di luar Tim 06 (<code>U04</code>, anonim dengan izin dokumentasi, 6 Des 2026) membaca modul, mengerjakan Soal 1–3 tanpa kunci, dan mengecek 3 simulasi sitasi AI (Ref A, B, C) dengan protokol cek sitasi. <strong>Hasil: 6/6 tepat.</strong> Masukan: protokol cek sitasi paling membantu, namun membedakan referensi yang relevan dari yang sekadar mirip topik masih membingungkan. <em>Batas uji:</em> baru melibatkan 1 pengguna sehingga menunjukkan keterpahaman awal, belum generalisasi luas.</td>
+<td>Menambahkan panduan 3 pertanyaan pembeda (<em>apa yang diukur, siapa konteksnya, apa jenis temuannya</em>) di Subbab 2 serta 1 contoh kasus tambahan (<em>judul mirip topik, tetapi ukuran berbeda</em>) di <em>Contoh penerapan</em>.</td>
+<td>Muhammad Rizqi Azhar (18225103) · <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/41">PR #41</a></td>
 </tr>
 </tbody>
 </table>
-<p>Cantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.</p>
+<section id="sumber-yang-diverifikasi-dan-deklarasi-ai" class="level3">
+<h3 class="anchored" data-anchor-id="sumber-yang-diverifikasi-dan-deklarasi-ai">Sumber yang Diverifikasi dan Deklarasi AI</h3>
+<ul>
+<li><strong>Sumber primer yang diperiksa:</strong> (1) COPE (2023), <em>Authorship and AI tools</em>; (2) McAdoo / APA Style (2023), <em>How to cite ChatGPT</em>; (3) <em>Nature</em> Editorial (2023), <em>Tools such as ChatGPT threaten transparent science</em>; (4) Walters &amp; Wilder (2023), <em>Scientific Reports</em>, 13:14045 (636 sitasi; 55% GPT-3.5 &amp; 18% GPT-4 fabrikasi; 43% &amp; 24% kesalahan substantif pada sitasi nyata).</li>
+<li><strong>Deklarasi AI:</strong> AI generatif digunakan untuk membantu menyusun kerangka penjelasan, tabel, templat pernyataan/cek sitasi, variasi soal, dan draf narasi laporan. Seluruh kebijakan, format sitasi APA, serta angka statistik diperiksa langsung ke sumber primer; data uji pengguna diambil dari pengujian nyata <code>U04</code> (tanpa data pribadi) dan tidak direkayasa. Ketentuan dosen/kampus tetap didahulukan atas pedoman umum modul.</li>
+</ul>
 
 
+</section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Kembali ke atas</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -734,7 +740,7 @@ ul.task-list li input[type="checkbox"] {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>Portfolio KIPP-2 · Nama Mahasiswa</p>
+<p>Portfolio KIPP-2 · Muhammad Rizqi Azhar</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;

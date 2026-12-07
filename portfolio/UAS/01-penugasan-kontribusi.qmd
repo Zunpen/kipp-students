@@ -5,10 +5,10 @@ title: "Penugasan dan Kontribusi"
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/01-penugasan-kontribusi.qmd)
 
 
-**Tim, tema, periode dan tautan repo resmi:** [Isi].
+**Tim, tema, periode dan tautan repo resmi:** Tim 06 · Tema 03 *AI for Academic Writing* · Periode Pilot 21 Hari (UAS 2026) · Repositori resmi: <https://github.com/azral1962/kipp-triune-academic-commons> (fork kerja: <https://github.com/Zunpen/kipp-triune-academic-commons>, branch `tim-06/K-W02-integritas-sitasi`).
 
 | ID artefak / alur belajar | Kebutuhan pengguna dan bukti discovery | Penulis/peran tiap anggota | Issue dan PR | Status |
 |---|---|---|---|---|
-| [Isi] | [Ringkas temuan minimal 3 calon pengguna per tim] | [Isi] | [Tautkan] | [Isi status dan kendala] |
+| **K-W02** (`03.01.02`) — *Integritas akademik, sitasi, dan atribusi AI* | Mahasiswa S1 memakai AI generatif untuk mempercepat penulisan tugas, tetapi sering tidak memeriksa apakah sitasi dari AI ada, akurat, dan mendukung klaim (Walters & Wilder, 2023: 55% sitasi GPT-3.5 dan 18% GPT-4 fabrikasi; 43% dan 24% sitasi nyata memuat kesalahan substantif), serta bingung menulis pernyataan penggunaan AI yang spesifik. | **Muhammad Rizqi Azhar (18225103, Tim 06):** melengkapi, menyunting, menguji, dan mengajukan modul dari draf awal Grasella (Tim 05) — menambah batas etis AI, data kesalahan sitasi nyata, *red flags* sitasi AI, format sitasi APA & templat pernyataan AI, miskonsepsi tambahan, tabel cek sitasi, contoh pembeda relevansi, serta Soal 3. Rekan Tim 06 lain: Rijal Kholis Al-Ausath & Kezia Caren Cahyadi (`C-W01`), Omerio Orlando Manalu (`S-W02`), Davindra Rasya Nugroho (`P-W02`). | [PR #41](https://github.com/azral1962/kipp-triune-academic-commons/pull/41) (`commit de0dcb5`, `f2e7542`) | `in-review` (menunggu persetujuan akhir reviewer dan merge koordinator; `S-W02` & `P-W02` di salinan lokal masih `draft`) |
 
-Cantumkan bagian yang Anda kerjakan dan tautkan perubahan yang dapat diperiksa. Status PR dan status review ditulis sesuai kenyataan.
+**Kontribusi review lintas tim:** Selain menyusun `K-W02`, saya juga meninjau artefak `K-W01` (Tim 05) pada [PR #38](https://github.com/azral1962/kipp-triune-academic-commons/pull/38) dan menyampaikan temuan perbaikan pada rentang halaman referensi Sollaci & Pereira (364–367) serta sinkronisasi `status` YAML dengan `ARTIFACT_REGISTER.csv`.

@@ -5,6 +5,23 @@ title: "Showcase dan Hasil"
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/03-showcase.qmd)
 
 
-**Tautan artefak/katalog dan bahan atau bukti showcase:** [Isi].
+**Tautan artefak/katalog dan bahan atau bukti showcase:** Modul `K-W02` ([PR #41](https://github.com/azral1962/kipp-triune-academic-commons/pull/41)) · [Paper TAIDA (2 kolom)](paper.qmd) · [Slide 5 menit](slides.qmd) · Grafik data `bukti/03_01_02_sitasi_ai.png`.
 
-Jelaskan kebutuhan pengguna, peragakan penggunaan artefak, perlihatkan hasil uji, perubahan, dampak dan keterbatasan. Tunjukkan TAIDA dalam penyajian serta peran II, CI dan AI. Catat pertanyaan dan saran dari tim lain, jawaban, dan tindak lanjut.
+### Ringkasan Penyajian (TAIDA)
+
+- **Target:** Dalam ±45 menit mempelajari `K-W02`, mahasiswa mampu membedakan plagiarisme, fabrikasi, dan falsifikasi; memeriksa setiap sitasi dengan tiga syarat (*ada, akurat, cocok*); serta menulis pernyataan penggunaan AI 2–4 kalimat.
+- **Attention:** Lebih dari separuh sitasi buatan GPT-3.5 (55% dari 636 sitasi dalam studi Walters & Wilder, 2023) dan 18% pada GPT-4 tidak pernah ada; bahkan sitasi yang nyata masih memuat kesalahan substantif (43% GPT-3.5; 24% GPT-4).
+- **Interest:** Masalah paling halus adalah sitasi yang DOI-nya terbuka dan metadatanya akurat, tetapi isinya **tidak cocok** mendukung klaim (misalnya studi persepsi dipakai untuk klaim kenaikan nilai ujian).
+- **Desire:** Modul menyajikan tabel batas etis AI, *red flags* sitasi AI, protokol cek 5 langkah, templat pernyataan AI, serta hasil uji pengguna `U04` yang menjawab **6/6 tepat** (Soal 1–3 dan pemilahan Ref A, B, C) dan mendorong perbaikan panduan pembeda relevansi.
+- **Action:** Buka modul di PR #41, kerjakan Soal 1–3 tanpa kunci, uji satu tugas menulis memakai tabel cek sitasi, tulis pernyataan AI 2–4 kalimat, dan minta rekan memeriksa dua sitasi.
+
+### Peran Triune (II, CI, AI), Dampak, dan Keterbatasan
+
+- **II (Kecerdasan Individu):** Penulis membuka setiap sumber primer dan memutuskan kecocokan klaim dengan bukti.
+- **CI (Kecerdasan Kolektif):** Review lintas tim oleh Faiq Fadhlul Bahri (Tim 05) dan uji pengguna `U04` di luar Tim 06 memperbaiki konsistensi istilah dan kejelasan pembeda relevansi.
+- **AI (Kecerdasan Artifisial):** Membantu penyusunan struktur, tabel, dan contoh, namun setiap referensinya diperlakukan sebagai calon sumber yang wajib diverifikasi.
+- **Dampak & keterbatasan:** Memberi prosedur operasional yang langsung bisa dipakai sebelum pengumpulan tugas. Keterbatasannya, uji pengguna baru melibatkan satu orang (`U04`) dan status artefak masih `in-review` menunggu persetujuan akhir PR #41.
+
+### Tanya Jawab dan Saran Panel Showcase
+
+- *Catatan sesi showcase:* `[Isi pertanyaan substantif, saran dari tim lain, jawaban, dan rencana tindak lanjut setelah sesi showcase berlangsung]`

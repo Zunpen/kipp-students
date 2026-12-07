@@ -5,11 +5,14 @@ title: "Review, Uji Pengguna, dan Revisi"
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/02-review-dan-uji.qmd)
 
 
-**ID artefak, PR, dan hasil validasi:** [Tautkan].
+**ID artefak, PR, dan hasil validasi:** `K-W02` (`03.01.02`) · [PR #41](https://github.com/azral1962/kipp-triune-academic-commons/pull/41) (`commit de0dcb5`, `f2e7542`) · Validasi lokal (`python scripts/check_artifacts.py`, `python scripts/build_catalog.py`, `python scripts/check_portal.py`, dan `quarto render`) seluruhnya lulus (**PASS** untuk 42 artefak).
 
 | Bukti | Temuan/masukan | Tindakan dan hasil revisi | Kontributor dan tautan |
 |---|---|---|---|
-| Review lintas tim | [Isi reviewer, tanggal, komentar substantif] | [Isi] | [Isi] |
-| Uji pengguna di luar tim | [Isi tugas, minimal 2 pengguna, hasil dan batas uji] | [Isi] | [Isi] |
+| Review lintas tim | Reviewer **Faiq Fadhlul Bahri** (`K-W01`, Tim 05, 6 Des 2026): (1) istilah keputusan Referensi 3 pada *Contoh penerapan* tidak konsisten ("dihapus" di teks vs. "Diganti" di tabel); (2) status YAML masih `draft`; (3) bagian *Peer review, uji pengguna, dan refleksi* masih memuat `[TODO]`. | (1) Diselaraskan menjadi **"dihapus dan diganti"** pada poin 3 dan kolom Keputusan; (2) status diubah menjadi `in-review` di `03-01-02-k-w02.qmd`, `ARTIFACT_REGISTER.csv`, dan `catalog.qmd` secara serentak; (3) seluruh `[TODO]` diisi lengkap. | Muhammad Rizqi Azhar (18225103) · [PR #41](https://github.com/azral1962/kipp-triune-academic-commons/pull/41) (`commit f2e7542`) |
+| Uji pengguna di luar tim | 1 mahasiswa di luar Tim 06 (`U04`, anonim dengan izin dokumentasi, 6 Des 2026) membaca modul, mengerjakan Soal 1–3 tanpa kunci, dan mengecek 3 simulasi sitasi AI (Ref A, B, C) dengan protokol cek sitasi. **Hasil: 6/6 tepat.** Masukan: protokol cek sitasi paling membantu, namun membedakan referensi yang relevan dari yang sekadar mirip topik masih membingungkan. *Batas uji:* baru melibatkan 1 pengguna sehingga menunjukkan keterpahaman awal, belum generalisasi luas. | Menambahkan panduan 3 pertanyaan pembeda (*apa yang diukur, siapa konteksnya, apa jenis temuannya*) di Subbab 2 serta 1 contoh kasus tambahan (*judul mirip topik, tetapi ukuran berbeda*) di *Contoh penerapan*. | Muhammad Rizqi Azhar (18225103) · [PR #41](https://github.com/azral1962/kipp-triune-academic-commons/pull/41) |
 
-Cantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.
+### Sumber yang Diverifikasi dan Deklarasi AI
+
+- **Sumber primer yang diperiksa:** (1) COPE (2023), *Authorship and AI tools*; (2) McAdoo / APA Style (2023), *How to cite ChatGPT*; (3) *Nature* Editorial (2023), *Tools such as ChatGPT threaten transparent science*; (4) Walters & Wilder (2023), *Scientific Reports*, 13:14045 (636 sitasi; 55% GPT-3.5 & 18% GPT-4 fabrikasi; 43% & 24% kesalahan substantif pada sitasi nyata).
+- **Deklarasi AI:** AI generatif digunakan untuk membantu menyusun kerangka penjelasan, tabel, templat pernyataan/cek sitasi, variasi soal, dan draf narasi laporan. Seluruh kebijakan, format sitasi APA, serta angka statistik diperiksa langsung ke sumber primer; data uji pengguna diambil dari pengujian nyata `U04` (tanpa data pribadi) dan tidak direkayasa. Ketentuan dosen/kampus tetap didahulukan atas pedoman umum modul.

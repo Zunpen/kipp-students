@@ -5,11 +5,9 @@ title: "Refleksi Individual"
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/04-refleksi-individual.qmd)
 
 
-Ulangi untuk setiap anggota atau tautkan halaman refleksi masing-masing.
+## Muhammad Rizqi Azhar — 18225103
 
-## [Nama — NIM]
-
-- **Kontribusi:** [Peran, keputusan dan pekerjaan sendiri; tautkan Issue, PR, komentar atau bukti uji].
-- **Komunikasi dan kolaborasi:** [Satu percakapan, review, atau masukan pengguna yang mengubah keputusan Anda].
-- **Integritas AI:** [Bantuan yang dipakai atau ditolak, cara memeriksa, keterbatasan; nyatakan bila tidak digunakan].
-- **Pembelajaran:** [Apa yang berubah dan satu langkah perbaikan yang dapat diperiksa].
+- **Kontribusi:** Saya bertanggung jawab atas artefak pengetahuan **K-W02 (`03.01.02`) — Integritas akademik, sitasi, dan atribusi AI** pada Tema 03 (Tim 06). Melanjutkan draf awal Grasella (Tim 05), saya bekerja di branch `tim-06/K-W02-integritas-sitasi` dan mengajukan [PR #41](https://github.com/azral1962/kipp-triune-academic-commons/pull/41) (`commit de0dcb5` dan `f2e7542`). Penambahan yang saya susun meliputi tabel batas etis AI (pendamping vs. pengganti), data kesalahan substantif sitasi nyata (Walters & Wilder, 2023), *red flags* sitasi AI, contoh format sitasi APA dan templat pernyataan AI, dua miskonsepsi tambahan, tabel cek sitasi pada contoh penerapan, serta Soal 3. Saya juga menjalankan uji pengguna ke 1 mahasiswa di luar tim (`U04`) serta melakukan *peer review* lintas tim untuk `K-W01` pada [PR #38](https://github.com/azral1962/kipp-triune-academic-commons/pull/38).
+- **Komunikasi dan kolaborasi:** Dua interaksi mengubah keputusan desain saya. Pertama, review dari **Faiq Fadhlul Bahri** (Tim 05) di PR #41 menunjukkan inkonsistensi istilah keputusan pada Referensi 3 ("dihapus" di teks vs. "Diganti" di tabel) dan ketidaksinkronan status YAML, sehingga saya menyelaraskannya menjadi **"dihapus dan diganti"** serta memperbarui `status: in-review` serentak di `03-01-02-k-w02.qmd`, `ARTIFACT_REGISTER.csv`, dan `catalog.qmd`. Kedua, penguji `U04` menyampaikan bahwa membedakan referensi yang relevan dari yang sekadar mirip topik masih membingungkan, sehingga saya menambahkan tiga pertanyaan pembeda dan satu contoh kasus tambahan.
+- **Integritas AI:** AI generatif dipakai untuk membantu menyusun kerangka penjelasan, tabel, templat, variasi soal, serta draf paper dan slide TAIDA. Seluruh angka statistik (55% dan 18% fabrikasi; 43% dan 24% kesalahan substantif dari 636 sitasi) serta pedoman (COPE, Nature, APA/McAdoo) saya periksa ke sumber primer. Saya menolak membuat catatan uji pengguna secara fiktif dan memilih menguji modul secara nyata kepada `U04` secara anonim. Keterbatasannya, ketentuan dosen/kampus tetap didahulukan dan uji baru melibatkan satu pengguna.
+- **Pembelajaran:** Tulisan yang terasa jelas bagi pembuatnya belum tentu langsung jelas bagi pembacanya; celah pada "mirip topik vs. relevan" baru terlihat setelah diuji ke `U04`. Langkah perbaikan berikutnya yang dapat diperiksa: menambah minimal satu uji pengguna dari bidang studi berbeda (serta mendampingi uji paket Tema 03 bersama `C-W01`) sebelum status `K-W02` dinaikkan menjadi `reviewed`.
