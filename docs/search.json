@@ -1146,7 +1146,7 @@
     "href": "portfolio/week-14.html#evidence-wajib",
     "title": "AI-Mediated Communication Design",
     "section": "Evidence wajib",
-    "text": "Evidence wajib\n\nPersons, characters, objective, dan state.\nAI role, prompt/output, serta human revision.\nPrivacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 14 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "text": "Evidence wajib\n\nPersons, characters, objective, dan state.\nAI role, prompt/output, serta human revision.\nPrivacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1157,7 +1157,7 @@
     "href": "portfolio/week-14.html#konteks-performance",
     "title": "AI-Mediated Communication Design",
     "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "text": "Konteks performance\nTanggal dan setting: Memasuki Awal Semester 1 Kuliah (tanggal persis tidak tercatat), melalui pesan grup WhatsApp dan dokumen ringkas.\nPersons dan relationship: Rekan tim / kelompok tugas awal kuliah (hubungan kerja sama antarmahasiswa baru).\nObjective dan initial state: Menyusun panduan kolaborasi praktis agar anggota kelompok memahami cara memvalidasi output AI sebelum dieksekusi di lapangan—berangkat dari perbandingan eksperimen formula sabun saat SMA hingga eksperimen memasak menggunakan resep modifikasi AI bersama teman di awal kuliah. Initial state rekan-rekan baru cenderung langsung percaya 100% pada jawaban/resep/kode AI tanpa mengecek takaran, alat, atau bahan yang tersedia.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1168,7 +1168,7 @@
     "href": "portfolio/week-14.html#evidence",
     "title": "AI-Mediated Communication Design",
     "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "text": "Evidence\nPeran AI, ringkasan prompt & output, dan revisi manusia: - Peran AI: Berfungsi hanya sebagai asisten penyusun log evaluasi (AI Reality-Check Log) yang membandingkan instruksi mentah AI dengan hasil praktik di lapangan, dengan prinsip human-in-the-loop. - Ringkasan prompt & output: Saya memasukkan temuan nyata dari praktik memasak bersama teman (takaran bumbu dan waktu masak dari resep AI ternyata terlalu asin/kurang matang bila diikuti mentah-mentah tanpa menyesuaikan jenis kompor dan wajan yang ada) serta penyesuaian takaran formula sabun sebelumnya. AI merangkumnya menjadi kerangka ceklis 3 Langkah Validasi Output AI Sebelum Eksekusi. - Contoh revisi/penolakan output AI: AI menulis poin evaluasi dengan bahasa akademis yang rumit (“Melakukan kalibrasi empiris terhadap parameter generatif…”). Kalimat itu ditolak dan diganti dengan bahasa obrolan yang membumi: “Jangan telan mentah-mentah takaran atau kode dari AI; selalu cek ketersediaan alat di dapur/lapangan dan lakukan uji coba porsi kecil dulu sebelum bikin skala penuh.”\nPemeriksaan privasi, otoritas, risiko, dan alasan tidak memakai AI lebih banyak: - Privasi & keamanan data: Tidak memasukkan data pribadi anggota kelompok maupun informasi sensitif ke dalam prompt AI. - Otoritas & keaslian relasi: Saat berdiskusi langsung di grup chat WhatsApp bersama teman kuliah, saya menulis dengan gaya bahasa sendiri tanpa bantuan AI. Alasannya: memakai AI untuk membalas obrolan grup justru membuat komunikasi terasa kaku, artifisial, berisiko terkesan menggurui, dan menghilangkan kehangatan relasi antarteman baru. - Kontribusi individual: Mengumpulkan bukti kegagalan praktik lapangan (resep masak & formula sabun), menyaring bahasa AI agar membumi, serta meringkas dokumen panjang menjadi 4 poin ringkas di grup WhatsApp.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1179,7 +1179,7 @@
     "href": "portfolio/week-14.html#analisis-komunikasi",
     "title": "AI-Mediated Communication Design",
     "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "text": "Analisis komunikasi\n\n\n\n\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nMemposisikan diri sebagai rekan setara yang mengingatkan batas keandalan AI tanpa bersikap menggurui teman baru.\n\n\nObjective & state\nMenggeser kebiasaan kelompok dari percaya buta 100% pada AI menjadi terbiasa melakukan pengecekan alat, bahan, dan uji coba skala kecil.\n\n\nRepertoire & language\nMenolak jargon akademis AI dan menerjemahkannya ke bahasa keseharian; memisahkan ruang penulisan draf log (pakai AI) dari ruang chat grup (100% manusia).\n\n\nResponse & adaptation\nSaat draf awal evaluasi terasa terlalu panjang seperti laporan praktikum, langsung meringkasnya menjadi 4 poin utama di grup WhatsApp agar dibaca rekan tim.\n\n\nAgreement/action\nKerangka ceklis validasi sebelum eksekusi dibagikan sebagai pegangan kerja kelompok baru (tidak tercatat adanya penolakan dari anggota).\n\n\nRelationship outcome\nKomunikasi grup tetap cair dan setara karena pesan langsung ditulis sendiri tanpa mediasi AI.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1190,7 +1190,7 @@
     "href": "portfolio/week-14.html#penggunaan-ai",
     "title": "AI-Mediated Communication Design",
     "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "text": "Penggunaan AI\n\nAlat dan peran: Gemini / ChatGPT berperan sebagai penyusun kerangka ceklis evaluasi berdasarkan data pengalaman nyata yang diinputkan manusia.\nBatas penggunaan & verifikasi: Setiap klaim efektivitas output AI dibandingkan langsung dengan hasil praktik dapur/lapangan; seluruh pesan interaksi interpersonal di WhatsApp diketik manual oleh manusia demi menjaga keaslian dan menghindari kesan robotik.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1201,7 +1201,7 @@
     "href": "portfolio/week-14.html#feedback-dan-tindak-lanjut",
     "title": "AI-Mediated Communication Design",
     "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Tidak ada observer eksternal; penyesuaian dilakukan berdasarkan evaluasi diri terhadap panjang draf awal agar tetap terbaca di ruang chat grup WhatsApp.\nAdaptation/replay: Memadatkan catatan evaluasi yang semula menyerupai laporan praktikum menjadi 4 poin singkat agar praktis dibaca teman sekelompok.\nNext practice: Sejak awal langsung menyusun panduan untuk grup chat dalam format mikro (maksimal 3–4 poin inti) agar tidak perlu menyunting ulang dari dokumen panjang.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1212,7 +1212,7 @@
     "href": "portfolio/week-14.html#self-assessment",
     "title": "AI-Mediated Communication Design",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n4\nMenghormati relasi sejawat dan tidak membiarkan AI mengambil alih suara pribadi di grup chat.\n\n\nObjective & State\n4\nMenjelaskan kesenjangan antara kepercayaan buta pada AI dan realitas alat/bahan di lapangan.\n\n\nRepertoire, Language & AI\n3\nBerhasil menolak jargon akademis dan membatasi peran AI, namun draf awal catatan sempat terlalu panjang seperti laporan praktikum sebelum diringkas.\n\n\nResponse & Adaptation\n4\nMeringkas catatan menjadi 4 poin ringkas sesuai karakter pembacaan di grup WhatsApp.\n\n\nAgreement, Action & Relationship\n4\nMenjaga kehangatan komunikasi kelompok baru dengan menulis balasan chat secara manual.\n\n\n\nTotal: 19 / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1245,7 +1245,7 @@
     "href": "portfolio/week-12.html#evidence-wajib",
     "title": "Community Communication Challenge",
     "section": "Evidence wajib",
-    "text": "Evidence wajib\n\nCommunity person map dan fact/story/value/position.\nSedikitnya tiga frames dan lima options.\nDeliberation evidence, safeguard, action, dan review plan.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 12 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "text": "Evidence wajib\n\nCommunity person map dan fact/story/value/position.\nSedikitnya tiga frames dan lima options.\nDeliberation evidence, safeguard, action, dan review plan.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
@@ -1256,7 +1256,7 @@
     "href": "portfolio/week-12.html#konteks-performance",
     "title": "Community Communication Challenge",
     "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "text": "Konteks performance\nTanggal dan setting: Akhir Kelas 11 SMA (tanggal persis tidak tercatat), bertempat di Ruang OSIS / Forum Perwakilan Kelas secara hibrida (tatap muka langsung dan diskusi di grup WhatsApp).\nPersons dan relationship: Melibatkan tiga kelompok komunitas sekolah: Tim Kreator Digital (Game & Medkom), Kelompok P5 Eksperimen Produk (Pembuatan Sabun Berbasis Formula AI), dan Pengurus OSIS.\nObjective dan initial state: Mencapai kesepakatan kolektif mengenai tata letak dan sorotan acara pameran agar karya fisik maupun digital mendapat porsi perhatian yang adil tanpa membebani teknis acara. Initial state menunjukkan kecemasan dari kelompok produk sabun bahwa stan mereka akan sepi dibanding stan digital.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
@@ -1267,7 +1267,7 @@
     "href": "portfolio/week-12.html#evidence",
     "title": "Community Communication Challenge",
     "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "text": "Evidence\nSumber bukti: Notulensi rapat koordinasi P5–OSIS, tangkapan layar masukan dari grup WhatsApp perwakilan kelas (teks rinci/lampiran gambar belum disalin utuh ke halaman ini), serta rekonstruksi dari ingatan atas jalannya forum tatap muka.\nCommunity person map (fact / story / value / position):\n\n\n\n\n\n\n\n\n\n\nKelompok\nFact\nStory / Kekhawatiran\nValue\nPosition\n\n\n\n\nTim Kreator Digital (Game & Medkom)\nMengelola proyek game dan trailer video untuk pameran\nFokus pada tampilan teknis agar demo tidak crash di depan pengunjung\nKualitas visual, audio, dan stabilitas aplikasi\nIngin slot layar utama berjalan mulus\n\n\nKelompok P5 Eksperimen Produk (Sabun Formula AI)\nMembuat produk fisik sabun melalui eksperimen formula berbasis AI\nMerasa karya fisik di pojok stan akan kalah ramai dari karya digital\nKeadilan sorotan antar-karya siswa\nMenuntut porsi perhatian yang seimbang di acara pameran\n\n\nPengurus OSIS\nMengatur alur acara, ruang pameran, dan keterbatasan colokan/layar\nKhawatir acara tidak tertib atau terkendala teknis listrik/proyektor\nKelancaran acara dan ketertiban pengunjung\nMenginginkan konsep pameran yang rapi dan mudah dikendalikan\n\n\n\nTiga frames dan lima options yang dibahas: - 3 Frames: 1. Frame Sorotan Publik: Ketimpangan daya tarik antara produk fisik sabun dan karya digital layar lebar. 2. Frame Teknis: Keterbatasan jumlah layar dan colokan listrik di area pameran. 3. Frame Kolaborasi: Bagaimana menyatukan karya digital dan karya fisik dalam satu alur cerita pameran. - 5 Options: 1. Stan pameran dipisah total per kelompok. 2. Stan terpadu dengan layar utama memutar trailer gabungan semua karya. 3. Sistem QR Code di meja produk sabun yang mengarah ke halaman web/game interaktif. 4. Pembagian jam demonstrasi secara bergantian. 5. Pembuatan video profil singkat 15 detik untuk stan produk fisik.\nCuplikan deliberasi (rekonstruksi dari ingatan):\n\nPerwakilan Kelompok Pembuat Sabun (rekonstruksi dari ingatan): “Kalau layar besar di depan cuma muter trailer game kalian, stan produk sabun kita di pojok bakal sepi pengunjung.”\nSaya (rekonstruksi dari ingatan): “Gimana kalau di meja produk sabun kalian kita pasang QR Code yang langsung buka mini-game interaktif, dan di trailer utama kita masukin cuplikan proses eksperimen sabun kalian?”\n\nSafeguard, aksi kolektif, dan rencana review: - Safeguard teknis & keselamatan: File video dan demo disimpan offline di dua laptop cadangan jika internet atau proyektor bermasalah saat hari pameran; pada produk sabun ditempelkan label komposisi bahan secara jelas agar aman bagi pengunjung berkulit sensitif. - Aksi kolektif & review: Disepakati konsep pameran terintegrasi digital–fisik (kombinasi trailer gabungan + QR Code di stan sabun) serta jadwal gladi bersih bersama sehari sebelum acara dimulai.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
@@ -1278,7 +1278,7 @@
     "href": "portfolio/week-12.html#analisis-komunikasi",
     "title": "Community Communication Challenge",
     "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "text": "Analisis komunikasi\n\n\n\n\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nMengakomodasi kepentingan tim digital, kelompok produk fisik sabun, dan pengatur acara OSIS secara setara.\n\n\nObjective & state\nMengubah kecemasan ketimpangan sorotan menjadi rancangan pameran terintegrasi yang adil bagi semua kelompok.\n\n\nRepertoire & language\nMenjembatani bahasa kebutuhan pameran fisik dan mekanisme integrasi digital secara konkret dan tidak mengintimidasi.\n\n\nResponse & adaptation\nMenanggapi kekhawatiran kelompok sabun dengan mengaitkan langsung stan sabun ke mini-game via QR Code dan memasukkan cuplikan eksperimen sabun ke trailer utama.\n\n\nAgreement/action\nDisepakati integrasi digital–fisik beserta safeguard cadangan offline, label komposisi sabun, dan gladi bersih H-1.\n\n\nRelationship outcome\nSolidaritas lintas kelompok P5 dan OSIS terjaga tanpa persaingan tidak sehat antarkarya.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
@@ -1289,7 +1289,7 @@
     "href": "portfolio/week-12.html#penggunaan-ai",
     "title": "Community Communication Challenge",
     "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "text": "Penggunaan AI\n\nAlat dan peran: Gemini / ChatGPT digunakan untuk merangkum masukan dari grup WhatsApp perwakilan kelas dan menyusun konsep integrasi pameran produk sabun dengan media digital.\nContoh perubahan nyata: AI menyarankan sistem kupon undian berhadiah fisik untuk menarik pengunjung. Ide tersebut ditolak karena menambah beban biaya produksi siswa, lalu diganti dengan interaksi digital sederhana via pindai QR Code di meja stan.\nPemeriksaan & keputusan manusia: Penetapan safeguard label komposisi bahan untuk kulit sensitif serta cadangan offline di dua laptop diputuskan berdasarkan pertimbangan risiko nyata di lapangan.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
@@ -1300,7 +1300,7 @@
     "href": "portfolio/week-12.html#feedback-dan-tindak-lanjut",
     "title": "Community Communication Challenge",
     "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Tidak ada observer eksternal; masukan berasal dari keberatan langsung perwakilan kelompok sabun serta pesan perwakilan kelas di grup WhatsApp. (Kendala yang dirasakan: koordinasi bagi perwakilan yang hanya ikut lewat chat sempat agak tertinggal dibanding yang hadir langsung di ruang rapat.)\nAdaptation/replay: Mengintegrasikan stan fisik dengan interaksi digital QR Code dan cuplikan trailer gabungan, alih-alih menjalankan stan terpisah.\nNext practice: Dalam rapat hibrida (tatap muka + WhatsApp), menunjuk satu orang khusus untuk membacakan dan merespons masukan dari peserta chat secara berkala agar tidak tertinggal dari dinamika ruangan.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
@@ -1311,7 +1311,7 @@
     "href": "portfolio/week-12.html#self-assessment",
     "title": "Community Communication Challenge",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n4\nMemetakan tiga kelompok komunitas beserta fakta, kekhawatiran, nilai, dan posisinya.\n\n\nObjective & State\n4\nTiga frame dan lima opsi dibahas hingga menghasilkan sufficient agreement yang adil.\n\n\nRepertoire, Language & AI\n4\nMenolak ide berbiaya tinggi dari AI dan mengonversi menjadi solusi QR Code hemat biaya.\n\n\nResponse & Adaptation\n3\nMerespons cepat keluhan kelompok di ruangan, tetapi sinkronisasi terhadap perwakilan di grup chat sempat tertinggal.\n\n\nAgreement, Action & Relationship\n4\nMenyertakan safeguard teknis/keselamatan (cadangan offline & label komposisi) serta jadwal gladi bersih H-1.\n\n\n\nTotal: 19 / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
@@ -1344,7 +1344,7 @@
     "href": "portfolio/week-10.html#evidence-wajib",
     "title": "Action & Agreement Challenge",
     "section": "Evidence wajib",
-    "text": "Evidence wajib\n\nBarrier dan authority map.\nOptions dan trade-off yang dibahas.\nAgreement dengan owner/deadline serta bukti action atau review.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 10 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "text": "Evidence wajib\n\nBarrier dan authority map.\nOptions dan trade-off yang dibahas.\nAgreement dengan owner/deadline serta bukti action atau review.",
     "crumbs": [
       "Beranda",
       "Action & Agreement Challenge"
@@ -1355,7 +1355,7 @@
     "href": "portfolio/week-10.html#konteks-performance",
     "title": "Action & Agreement Challenge",
     "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "text": "Konteks performance\nTanggal dan setting: Lanjutan Kelas 11 SMA, pagi hari sebelum jam pelajaran (tanggal persis tidak tercatat), di Ruang Sarpras / Ruang Guru secara tatap muka.\nPersons dan relationship: Guru Pembina P5/Ekskul dan Staf Pengelola Fasilitas Sekolah selaku pihak berwenang pemberi izin ruangan dan peralatan.\nObjective dan initial state: Menutup desire–action gap agar izin penggunaan ruang multimedia di luar jam pelajaran segera disetujui dengan kesepakatan penanggung jawab dan waktu yang jelas. Initial state pihak berwenang sudah memahami kebutuhan proyek, namun tertahan pada kendala operasional gedung di sore hari.",
     "crumbs": [
       "Beranda",
       "Action & Agreement Challenge"
@@ -1366,7 +1366,7 @@
     "href": "portfolio/week-10.html#evidence",
     "title": "Action & Agreement Challenge",
     "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "text": "Evidence\nPeta hambatan (barrier) dan otoritas (authority): - Desire–action gap: Produksi trailer dan perakitan karya P5 terhambat karena izin pemakaian ruang multimedia di luar jam pelajaran belum turun. - Pemegang otoritas: Persetujuan resmi berada pada Guru Pembina P5/Ekskul dan Staf Pengelola Fasilitas Sekolah.\nOpsi dan trade-off yang dibahas:\n\n\n\n\n\n\n\n\n\nOpsi\nKeuntungan\nRisiko / Trade-off\nStatus\n\n\n\n\nOpsi A: Pinjam ruangan setiap sore selama seminggu penuh\nJadwal produksi jauh lebih leluasa\nSulit disetujui karena bentrok dengan jadwal piket petugas kebersihan dan penguncian gedung\nDitolak\n\n\nOpsi B: Pinjam ruangan hanya di hari tertentu dengan sistem piket mandiri\nLangsung disetujui karena tidak merepotkan staf sekolah dan petugas kebersihan\nWaktu produksi lebih terbatas bagi tim siswa\nDisepakati\n\n\n\nKesepakatan eksplisit (agreement), penanggung jawab, dan bukti tindakan: - Hasil diskusi (rekonstruksi dari ingatan): Disepakati mengambil Opsi B. - Pembagian tanggung jawab & waktu: - Saya (perwakilan tim siswa): Menyerahkan daftar nama tim dan daftar alat yang dipinjam sebelum sesi dimulai (batas waktu pengembalian kunci ruangan ditambahkan secara tulisan tangan saat diskusi berlangsung; jam persisnya tidak tercatat). - Staf Pengelola Fasilitas: Menyiapkan kunci ruangan dan unit kamera untuk sesi produksi perdana. - Catatan bukti tindakan: Berdasarkan keterangan pribadi, telah dibuat draf surat izin peminjaman fasilitas satu lembar, tabel pembagian jadwal penggunaan alat, serta foto dokumentasi persiapan. (Catatan verifikasi berkas: pemeriksaan pada folder portfolio/week-10_files saat penyusunan portofolio ini menunjukkan folder tersebut masih kosong dan belum berisi salinan surat, tabel jadwal, maupun foto, sehingga isi dokumen rinci belum ditampilkan utuh di halaman ini.)",
     "crumbs": [
       "Beranda",
       "Action & Agreement Challenge"
@@ -1377,7 +1377,7 @@
     "href": "portfolio/week-10.html#analisis-komunikasi",
     "title": "Action & Agreement Challenge",
     "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "text": "Analisis komunikasi\n\n\n\n\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nMengakui otoritas penuh Guru Pembina dan Staf Pengelola Fasilitas serta beban kerja petugas kebersihan dan penguncian gedung.\n\n\nObjective & state\nMenjembatani desire–action gap menjadi izin operasional yang langsung bisa dieksekusi.\n\n\nRepertoire & language\nMenyajikan ringkasan izin padat dalam format 1 lembar berisi tabel jadwal, daftar alat, dan nama penanggung jawab.\n\n\nResponse & adaptation\nSaat draf surat belum mencantumkan batas waktu pasti pengembalian kunci ruangan, langsung menambahkan poin tersebut secara tulisan tangan di tempat bersama pihak berwenang.\n\n\nAgreement/action\nOpsi B disepakati dengan pembagian pemilik aksi yang jelas antara perwakilan siswa dan staf fasilitas sebelum sesi perdana dimulai.\n\n\nRelationship outcome\nHubungan kerja dengan pihak sekolah tetap lancar dan saling percaya karena tim siswa memilih opsi yang meminimalkan beban staf.",
     "crumbs": [
       "Beranda",
       "Action & Agreement Challenge"
@@ -1388,7 +1388,7 @@
     "href": "portfolio/week-10.html#penggunaan-ai",
     "title": "Action & Agreement Challenge",
     "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "text": "Penggunaan AI\n\nAlat dan peran: Gemini / ChatGPT digunakan untuk menyusun draf surat permohonan peminjaman ruangan dan alat sekolah.\nContoh perubahan nyata: AI membuat surat dengan pembukaan yang sangat panjang dan berbunga-bunga. Saya memangkas seluruh bagian tersebut menjadi 1 lembar padat berisi tabel jadwal, daftar alat, dan nama penanggung jawab agar pihak berwenang bisa langsung menandatangani tanpa banyak revisi.\nPemeriksaan & keputusan manusia: Otoritas keputusan tetap di tangan pembina dan staf fasilitas; batas waktu pengembalian kunci ditambahkan secara manual saat diskusi tatap muka.",
     "crumbs": [
       "Beranda",
       "Action & Agreement Challenge"
@@ -1399,7 +1399,7 @@
     "href": "portfolio/week-10.html#feedback-dan-tindak-lanjut",
     "title": "Action & Agreement Challenge",
     "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Tidak ada observer eksternal; masukan langsung berupa kebutuhan pencantuman batas waktu pasti pengembalian kunci serta kesediaan pihak sarpras menandatangani opsi piket mandiri.\nAdaptation/replay: Mengoreksi kekurangan draf awal di tempat dengan menuliskan batas waktu pengembalian kunci ruangan agar alur penguncian gedung aman.\nNext practice: Memastikan seluruh parameter waktu krusial (termasuk jam mulai, jam selesai, dan batas pengembalian kunci) tertulis lengkap sebelum draf surat dibawa untuk ditandatangani, serta menyertakan teks/salinan bukti ke dalam halaman portofolio.",
     "crumbs": [
       "Beranda",
       "Action & Agreement Challenge"
@@ -1410,7 +1410,7 @@
     "href": "portfolio/week-10.html#self-assessment",
     "title": "Action & Agreement Challenge",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n4\nMemetakan pemegang otoritas dan mempertimbangkan jadwal petugas gedung.\n\n\nObjective & State\n4\nMengatasi desire–action gap melalui opsi yang realistis.\n\n\nRepertoire, Language & AI\n4\nMemangkas surat bertele-tele dari AI menjadi format tabel 1 lembar yang praktis.\n\n\nResponse & Adaptation\n4\nResponsif menambahkan batas waktu pengembalian kunci secara langsung saat diskusi.\n\n\nAgreement, Action & Relationship\n3\nOpsi B dan pembagian peran disepakati, namun draf awal sempat luput mencantumkan batas waktu pengembalian kunci dan lampiran bukti dokumen belum terunggah sebagai teks/file lengkap.\n\n\n\nTotal: 19 / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "Beranda",
       "Action & Agreement Challenge"
@@ -1498,7 +1498,7 @@
     "href": "portfolio/week-06.html#evidence-wajib",
     "title": "Target–Attention Challenge",
     "section": "Evidence wajib",
-    "text": "Evidence wajib\n\nTarget map dan alasan memilih satu target.\nProblem/opportunity pitch serta evidence.\nResponse, state sesudah pitch, dan adaptation.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 6 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "text": "Evidence wajib\n\nTarget map dan alasan memilih satu target.\nProblem/opportunity pitch serta evidence.\nResponse, state sesudah pitch, dan adaptation.",
     "crumbs": [
       "Beranda",
       "Target–Attention Challenge"
@@ -1509,7 +1509,7 @@
     "href": "portfolio/week-06.html#konteks-performance",
     "title": "Target–Attention Challenge",
     "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "text": "Konteks performance\nTanggal dan setting: Masa Kelas 10 SMA, jam istirahat siang (tanggal kalender persis tidak tercatat), di selasar Ruang OSIS dan Sekretariat Ekskul, secara tatap muka.\nPersons dan relationship: Melibatkan tiga pihak di lingkungan sekolah (disebut berdasarkan peran, nama asli disamarkan): Anggota Ekskul Medkom, Ketua Kelompok Projek P5, dan Pengurus Inti OSIS / Koordinator Publikasi (target utama). Hubungan bersifat sejawat/rekan antarsiswa lintas organisasi dan tim projek.\nObjective dan initial state: Mengamankan perhatian dan keterbukaan Pengurus Inti OSIS / Koordinator Publikasi terhadap gagasan kolaborasi penayangan karya siswa. Initial state target berada pada Unaware / Skeptis karena kekhawatiran bentrok jadwal dengan program OSIS.",
     "crumbs": [
       "Beranda",
       "Target–Attention Challenge"
@@ -1520,7 +1520,7 @@
     "href": "portfolio/week-06.html#evidence",
     "title": "Target–Attention Challenge",
     "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "text": "Evidence\nPeta target dan alasan pemilihan satu target:\n\n\n\n\n\n\n\n\n\nKandidat (Peran)\nKekuatan / Akses\nKeterbatasan\nKeputusan\n\n\n\n\nAnggota Ekskul Medkom\nMenguasai teknis kamera dan editing\nTidak memiliki akses penuh untuk izin peminjaman alat sekolah di luar jadwal rutin\nTidak dipilih sebagai target pembuka\n\n\nKetua Kelompok Projek P5\nAntusias menyusun konsep karya\nSering kesulitan mengatur pembagian tugas dan tenggat waktu tim\nTidak dipilih sebagai target pembuka\n\n\nPengurus Inti OSIS / Koordinator Publikasi\nMemiliki jalur komunikasi langsung ke pembina kesiswaan serta wewenang menggabungkan karya siswa ke publikasi acara sekolah\nKhawatir jadwal tim OSIS bentrok dengan tenggat tugas kelas\nTarget utama dipilih karena paling menentukan akses jalur resmi dan slot publikasi\n\n\n\nPitch, bukti, dan percakapan (rekonstruksi dari ingatan):\nBukti yang ditunjukkan langsung saat tatap muka berupa sketsa storyboard kasar dan mockup konsep visual di ponsel untuk menunjukkan bentuk nyata prototipe game edukasi serta trailer pendek P5.\n\nSaya (rekonstruksi dari ingatan): “OSIS nggak perlu keluar tenaga produksi dari nol, tinggal pakai karya tim kita buat ngisi slot acara sekolah.”\nPengurus Inti OSIS / Koordinator Publikasi (rekonstruksi dari ingatan): “Takutnya jadwal anak OSIS bentrok sama deadline tugas kelas kamu, malah dua-duanya nggak maksimal.”\nSaya (rekonstruksi dari ingatan): (Menyederhanakan tawaran) “Konten utama tetap tim produksi kami yang kerjakan. OSIS dan Medkom cukup bantu di jalur publikasi dan akses peminjaman alat sekolah.”\n\nBukti tindakan dan kontribusi individual: Penyusunan peta tiga kandidat target, penyiapan sketsa storyboard dan mockup ponsel sebagai bukti visual awal, serta penyederhanaan pembagian beban kerja saat target menunjukkan keraguan.",
     "crumbs": [
       "Beranda",
       "Target–Attention Challenge"
@@ -1531,7 +1531,7 @@
     "href": "portfolio/week-06.html#analisis-komunikasi",
     "title": "Target–Attention Challenge",
     "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "text": "Analisis komunikasi\n\n\n\n\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nMemetakan wewenang dan keterbatasan tiga peran siswa; memilih Pengurus Inti OSIS karena memiliki jalur ke pembina kesiswaan.\n\n\nObjective & state\nMengubah state target dari Unaware/Skeptis (takut bentrok jadwal) menjadi Curious (mulai mempertimbangkan kolaborasi).\n\n\nRepertoire & language\nMenggunakan bahasa santai, to-the-point, dan pragmatis dengan menekankan manfaat praktis tanpa membebani tenaga OSIS.\n\n\nResponse & adaptation\nSaat target menyuarakan keberatan bentrok jadwal, langsung beradaptasi dengan membatasi peran OSIS hanya pada publikasi dan akses izin alat.\n\n\nAgreement/action\nTarget bergerak dari penolakan awal menjadi bersedia mempertimbangkan kolaborasi lintas tim lebih lanjut (kesepakatan jadwal rinci belum difinalisasi pada sesi ini).\n\n\nRelationship outcome\nHubungan antarsiswa lintas tim tetap kooperatif dan menghargai batas beban kerja masing-masing.",
     "crumbs": [
       "Beranda",
       "Target–Attention Challenge"
@@ -1542,7 +1542,7 @@
     "href": "portfolio/week-06.html#penggunaan-ai",
     "title": "Target–Attention Challenge",
     "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "text": "Penggunaan AI\n\nAlat dan peran: Gemini / ChatGPT digunakan untuk menyusun draf awal pitch singkat yang menghubungkan kepentingan tugas sekolah dengan program kerja OSIS.\nContoh perubahan nyata: AI menulis kalimat formal “Sinergi lintas organisasi ini akan menciptakan ekosistem kreatif yang inklusif di lingkungan sekolah.” Kalimat tersebut ditolak dan diubah menjadi “OSIS nggak perlu keluar tenaga produksi dari nol, tinggal pakai karya tim kita buat ngisi slot acara sekolah,” karena bahasa kaku AI terasa janggal dalam obrolan tatap muka antarteman.\nPemeriksaan & keputusan manusia: Memastikan tidak memasukkan data pribadi atau nama asli ke prompt, serta memutuskan sendiri fokus tawaran pembagian beban kerja.",
     "crumbs": [
       "Beranda",
       "Target–Attention Challenge"
@@ -1553,7 +1553,7 @@
     "href": "portfolio/week-06.html#feedback-dan-tindak-lanjut",
     "title": "Target–Attention Challenge",
     "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Tidak ada observer eksternal; umpan balik datang langsung dari respons Pengurus Inti OSIS yang langsung memunculkan kekhawatiran soal bentrok jadwal dan beban kerja.\nAdaptation/replay: Mengurangi penjelasan teknis berlebih dan langsung menegaskan bahwa produksi inti ditanggung tim proyek, bukan OSIS.\nNext practice: Sebelum masuk ke detail teknis konsep saat membuka pembicaraan tatap muka, pastikan terlebih dahulu apakah lawan bicara memiliki waktu luang dan ruang perhatian untuk menyimak.",
     "crumbs": [
       "Beranda",
       "Target–Attention Challenge"
@@ -1564,7 +1564,7 @@
     "href": "portfolio/week-06.html#self-assessment",
     "title": "Target–Attention Challenge",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n4\nPeta target membandingkan tiga peran beserta akses dan batasannya secara jelas.\n\n\nObjective & State\n4\nPergeseran state dari Unaware/Skeptis ke Curious didukung oleh reaksi langsung target.\n\n\nRepertoire, Language & AI\n4\nBahasa disesuaikan ke obrolan santai antarteman dan output kaku AI direvisi total.\n\n\nResponse & Adaptation\n3\nBerhasil beradaptasi atas keberatan jadwal, namun di awal sempat terlalu cepat masuk ke detail teknis sebelum mengecek waktu luang target.\n\n\nAgreement, Action & Relationship\n4\nMenjaga otonomi beban kerja OSIS sehingga target terbuka melanjutkan pembahasan.\n\n\n\nTotal: 19 / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "Beranda",
       "Target–Attention Challenge"
@@ -5100,73 +5100,109 @@
   {
     "objectID": "examples/week-07.html",
     "href": "examples/week-07.html",
-    "title": "Contoh Minggu 7 — Interest Pitch",
+    "title": "Problem–Solution Interest Pitch",
     "section": "",
-    "text": "CatatanStatus contoh\n\n\n\nPrototype dan response berikut fiktif. Buka template kosong Minggu 7.",
+    "text": "Menghubungkan solution mechanism dengan problem, benefit, dan value yang relevan.",
     "crumbs": [
       "Beranda",
       "Minggu 6–10",
-      "Contoh Minggu 7 — Interest Pitch"
+      "Problem–Solution Interest Pitch"
     ]
   },
   {
-    "objectID": "examples/week-07.html#attention-evidence-dan-solution-hypothesis",
-    "href": "examples/week-07.html#attention-evidence-dan-solution-hypothesis",
-    "title": "Contoh Minggu 7 — Interest Pitch",
-    "section": "Attention evidence dan solution hypothesis",
-    "text": "Attention evidence dan solution hypothesis\nData agregat dua minggu menunjukkan 11 pertanyaan status ruang dan 5 reservasi yang tidak digunakan. Target telah mengakui bahwa visibilitas dan no-show layak diperiksa.\nSolution hypothesis: papan status berbasis spreadsheet dengan QR code dan tombol check-in sederhana dapat mengurangi ketidakjelasan tanpa meminta pengguna memasang aplikasi.\n\n\n\n\n\n\n\n\n\nProblem\nMechanism\nExpected benefit\nValue bagi target\n\n\n\n\nStatus tersebar\nSatu tampilan read-only\nPengguna melihat slot yang sama\nPertanyaan meja layanan berkurang\n\n\nNo-show\nCheck-in 10 menit\nSlot dapat dilepas kembali\nPemanfaatan ruang membaik",
+    "objectID": "examples/week-07.html#kompetensi-target",
+    "href": "examples/week-07.html#kompetensi-target",
+    "title": "Problem–Solution Interest Pitch",
+    "section": "",
+    "text": "Menghubungkan solution mechanism dengan problem, benefit, dan value yang relevan.",
     "crumbs": [
       "Beranda",
       "Minggu 6–10",
-      "Contoh Minggu 7 — Interest Pitch"
+      "Problem–Solution Interest Pitch"
     ]
   },
   {
-    "objectID": "examples/week-07.html#pitch-dan-demonstration",
-    "href": "examples/week-07.html#pitch-dan-demonstration",
-    "title": "Contoh Minggu 7 — Interest Pitch",
-    "section": "Pitch dan demonstration",
-    "text": "Pitch dan demonstration\n\n“Anda menyebut pertanyaan berulang sebagai beban utama. Prototype ini tidak mengganti sistem resmi: QR hanya membuka jadwal hari ini, dan check-in menandai kehadiran. Mari uji satu ruang selama lima hari; keberhasilannya kita nilai dari jumlah pertanyaan dan slot no-show.”\n\nNadia menunjukkan prototype selama 90 detik. Target mencoba memindai QR dan berkata, “Tampilannya mudah, tetapi siapa yang memperbaiki data jika mahasiswa salah mengubah baris?”",
+    "objectID": "examples/week-07.html#evidence-wajib",
+    "href": "examples/week-07.html#evidence-wajib",
+    "title": "Problem–Solution Interest Pitch",
+    "section": "Evidence wajib",
+    "text": "Evidence wajib\n\nAttention evidence dan problem–solution link.\nInterest pitch dengan evidence atau demonstration.\nResponse, state assessment, hidden concern, dan adaptation.",
     "crumbs": [
       "Beranda",
       "Minggu 6–10",
-      "Contoh Minggu 7 — Interest Pitch"
+      "Problem–Solution Interest Pitch"
     ]
   },
   {
-    "objectID": "examples/week-07.html#hidden-concern-dan-adaptation",
-    "href": "examples/week-07.html#hidden-concern-dan-adaptation",
-    "title": "Contoh Minggu 7 — Interest Pitch",
-    "section": "Hidden concern dan adaptation",
-    "text": "Hidden concern dan adaptation\nNadia semula mengira concern utama adalah biaya. Response menunjukkan concern sebenarnya adalah integritas data dan workload. Ia tidak mempertahankan prototype awal.\nAdaptasi: akses mahasiswa diubah menjadi form terbatas; sheet utama hanya dapat diedit petugas. Nadia juga mengurangi janji dari “mengurangi konflik reservasi” menjadi “menguji apakah status bersama mengurangi pertanyaan”.\nTarget menunjukkan signal Interest dengan meminta melihat versi form dan mendiskusikan metrik pilot, tetapi belum memberikan izin implementasi.",
+    "objectID": "examples/week-07.html#konteks-performance",
+    "href": "examples/week-07.html#konteks-performance",
+    "title": "Problem–Solution Interest Pitch",
+    "section": "Konteks performance",
+    "text": "Konteks performance\nTanggal dan setting: Memasuki masa Kelas 11 SMA, sepulang sekolah (tanggal persis tidak tercatat), di Ruang Ekskul Medkom secara tatap muka menggunakan layar laptop.\nPersons dan relationship: Koordinator Teknis Medkom dan Perwakilan OSIS. Hubungan berlanjut dari komunikasi kolaborasi lintas organisasi pada Minggu 6.\nObjective dan initial state: Membangun minat (Interest) nyata dari Medkom dan OSIS agar bersedia mendukung peminjaman ruangan dan alat sekolah melalui pembuktian problem–solution fit. Initial state keduanya sudah memiliki perhatian (Curious), tetapi masih memiliki keraguan terkait durasi pemakaian alat.",
     "crumbs": [
       "Beranda",
       "Minggu 6–10",
-      "Contoh Minggu 7 — Interest Pitch"
+      "Problem–Solution Interest Pitch"
     ]
   },
   {
-    "objectID": "examples/week-07.html#evidence-ai-dan-feedback",
-    "href": "examples/week-07.html#evidence-ai-dan-feedback",
-    "title": "Contoh Minggu 7 — Interest Pitch",
-    "section": "Evidence, AI, dan feedback",
-    "text": "Evidence, AI, dan feedback\n\nRekaman demo dan dua versi prototype.\nScreenshot perubahan permission sebelum/sesudah response.\nObserver mencatat pertanyaan Nadia “Bagian mana yang membuat Anda ragu?” membuka hidden concern.\nAI dipakai untuk menghasilkan daftar risiko umum, lalu Nadia memverifikasinya dengan target. AI tidak menentukan permission atau kebijakan data.\nNext practice: menanyakan concern sebelum demo, bukan menunggu objection.",
+    "objectID": "examples/week-07.html#evidence",
+    "href": "examples/week-07.html#evidence",
+    "title": "Problem–Solution Interest Pitch",
+    "section": "Evidence",
+    "text": "Evidence\nKaitan masalah dan solusi (Attention evidence → Problem–solution link): Masalah utama tim adalah keterbatasan alat rekam serta ruang kerja yang terpisah antara tim projek dan tim dokumentasi. Solusi yang ditawarkan adalah kolaborasi produksi efisien dengan aset ringan dan peminjaman alat sekolah secara singkat.\nDemonstrasi (Interest pitch): Saya memutar rough cut trailer pendek berdurasi 30 detik dan mendemonstrasikan alur gameplay dasar berbasis aset ringan di layar laptop untuk membuktikan proyek berjalan nyata tanpa perlu menyewa alat mahal dari luar. (Catatan teknis: file preview sempat tersendat/patah-patah karena belum di-render ke resolusi ringan.)\nPercakapan & pembacaan hidden concern (rekonstruksi dari ingatan):\n\nKoordinator Teknis Medkom (rekonstruksi dari ingatan): (Terlihat ragu saat melihat daftar kebutuhan alat) “Ini syutingnya bakal makan waktu berapa hari setelah jam pulang sekolah?”\nSaya (rekonstruksi dari ingatan): (Menangkap kekhawatiran tersembunyi bahwa kamera Medkom tertahan lama dan mengganggu liputan rutin ekskul) “Pengambilan gambar cukup dua sesi sore saja, dan alat langsung dikembalikan di hari yang sama.”\n\nBukti tindakan dan kontribusi individual: Penyiapan rough cut trailer 30 detik dan prototipe gameplay, pemetaan batas pemakaian alat menjadi 2 sesi sore dengan pengembalian di hari yang sama, serta pengamanan dukungan pengajuan izin ke sarana prasarana.",
     "crumbs": [
       "Beranda",
       "Minggu 6–10",
-      "Contoh Minggu 7 — Interest Pitch"
+      "Problem–Solution Interest Pitch"
+    ]
+  },
+  {
+    "objectID": "examples/week-07.html#analisis-komunikasi",
+    "href": "examples/week-07.html#analisis-komunikasi",
+    "title": "Problem–Solution Interest Pitch",
+    "section": "Analisis komunikasi",
+    "text": "Analisis komunikasi\n\n\n\n\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nMembaca peran Koordinator Teknis Medkom sebagai penjaga operasional alat dan jadwal liputan ekskul.\n\n\nObjective & state\nMengubah state dari Curious/ragu soal durasi alat menjadi Interested & siap bertindak mendukung perizinan.\n\n\nRepertoire & language\nMengombinasikan demo visual (rough cut 30 detik + gameplay) dengan jaminan operasional yang spesifik dan rendah risiko (2 sesi, kembali hari yang sama).\n\n\nResponse & adaptation\nMenangkap hidden concern dari pertanyaan durasi syuting tanpa menunggu lawan bicara mengucapkannya secara eksplisit, lalu membatasi jadwal pemakaian alat.\n\n\nAgreement/action\nKoordinator Teknis Medkom dan Perwakilan OSIS sepakat mendukung proyek dan membantu mengurus izin ruangan serta alat ke bagian sarana prasarana.\n\n\nRelationship outcome\nKepercayaan antartim meningkat karena kebutuhan liputan rutin Medkom dilindungi dari risiko keterlambatan alat.",
+    "crumbs": [
+      "Beranda",
+      "Minggu 6–10",
+      "Problem–Solution Interest Pitch"
+    ]
+  },
+  {
+    "objectID": "examples/week-07.html#penggunaan-ai",
+    "href": "examples/week-07.html#penggunaan-ai",
+    "title": "Problem–Solution Interest Pitch",
+    "section": "Penggunaan AI",
+    "text": "Penggunaan AI\n\nAlat dan peran: Gemini / ChatGPT digunakan untuk merancang draf production timeline ringkas bagi tim pelajar.\nContoh perubahan nyata: AI menyarankan jadwal syuting dan coding setiap hari kerja sepulang sekolah. Output ini diubah dan dipangkas menjadi 2 hari efektif per minggu karena jadwal AI tidak realistis terhadap beban tugas sekolah harian siswa.\nPemeriksaan & keputusan manusia: Penentuan batas 2 sesi sore dan aturan pengembalian di hari yang sama diputuskan sendiri berdasarkan kondisi nyata jadwal sekolah dan kebutuhan Medkom.",
+    "crumbs": [
+      "Beranda",
+      "Minggu 6–10",
+      "Problem–Solution Interest Pitch"
+    ]
+  },
+  {
+    "objectID": "examples/week-07.html#feedback-dan-tindak-lanjut",
+    "href": "examples/week-07.html#feedback-dan-tindak-lanjut",
+    "title": "Problem–Solution Interest Pitch",
+    "section": "Feedback dan tindak lanjut",
+    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Tidak ada observer eksternal; sinyal balik berupa persetujuan Koordinator Teknis Medkom dan Perwakilan OSIS setelah mendapat jaminan durasi alat, sementara kendala teknis terlihat dari pemutaran video preview yang sempat patah-patah.\nAdaptation/replay: Memberikan jaminan tertulis/lisan atas durasi 2 sesi sore dan pengembalian alat di hari yang sama untuk meredam kekhawatiran gangguan liputan ekskul.\nNext practice: Melakukan render awal atau menyiapkan salinan video beresolusi ringan sebelum sesi demonstrasi di laptop agar alur visual tersaji mulus tanpa gangguan teknis.",
+    "crumbs": [
+      "Beranda",
+      "Minggu 6–10",
+      "Problem–Solution Interest Pitch"
     ]
   },
   {
     "objectID": "examples/week-07.html#self-assessment",
     "href": "examples/week-07.html#self-assessment",
-    "title": "Contoh Minggu 7 — Interest Pitch",
+    "title": "Problem–Solution Interest Pitch",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor\nEvidence singkat\n\n\n\n\nPerson & Character\n3\nValue dan workload target dikenali\n\n\nObjective & State\n3\nAttention dibedakan dari Interest\n\n\nRepertoire, Language & AI\n3\nDemo, question, dan bounded AI digunakan\n\n\nResponse & Adaptation\n4\nConcern integritas data mengubah mechanism\n\n\nAgreement, Action & Relationship\n3\nTarget setuju meninjau versi form, belum menyetujui pilot\n\n\n\nTotal: 16/20 — Kompeten.",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n4\nMengenali tanggung jawab teknis penjaga alat dan kebutuhan perwakilan OSIS.\n\n\nObjective & State\n4\nBerhasil mendorong state ke arah dukungan konkret pengurusan izin sarpras.\n\n\nRepertoire, Language & AI\n3\nDemo visual dan revisi jadwal AI berjalan baik, tetapi media preview laptop belum dioptimalkan sehingga sempat patah-patah.\n\n\nResponse & Adaptation\n4\nMendeteksi hidden concern soal durasi alat dan langsung menetapkan batas 2 sesi sore.\n\n\nAgreement, Action & Relationship\n4\nDukungan izin disepakati bersama tanpa mengganggu jadwal rutin Medkom.\n\n\n\nTotal: 19 / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "Beranda",
       "Minggu 6–10",
-      "Contoh Minggu 7 — Interest Pitch"
+      "Problem–Solution Interest Pitch"
     ]
   },
   {
@@ -6444,7 +6480,7 @@
     "href": "portfolio/week-07.html#evidence-wajib",
     "title": "Problem–Solution Interest Pitch",
     "section": "Evidence wajib",
-    "text": "Evidence wajib\n\nAttention evidence dan problem–solution link.\nInterest pitch dengan evidence atau demonstration.\nResponse, state assessment, hidden concern, dan adaptation.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 7 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "text": "Evidence wajib\n\nAttention evidence dan problem–solution link.\nInterest pitch dengan evidence atau demonstration.\nResponse, state assessment, hidden concern, dan adaptation.",
     "crumbs": [
       "Beranda",
       "Problem–Solution Interest Pitch"
@@ -6455,7 +6491,7 @@
     "href": "portfolio/week-07.html#konteks-performance",
     "title": "Problem–Solution Interest Pitch",
     "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "text": "Konteks performance\nTanggal dan setting: Memasuki masa Kelas 11 SMA, sepulang sekolah (tanggal persis tidak tercatat), di Ruang Ekskul Medkom secara tatap muka menggunakan layar laptop.\nPersons dan relationship: Koordinator Teknis Medkom dan Perwakilan OSIS. Hubungan berlanjut dari komunikasi kolaborasi lintas organisasi pada Minggu 6.\nObjective dan initial state: Membangun minat (Interest) nyata dari Medkom dan OSIS agar bersedia mendukung peminjaman ruangan dan alat sekolah melalui pembuktian problem–solution fit. Initial state keduanya sudah memiliki perhatian (Curious), tetapi masih memiliki keraguan terkait durasi pemakaian alat.",
     "crumbs": [
       "Beranda",
       "Problem–Solution Interest Pitch"
@@ -6466,7 +6502,7 @@
     "href": "portfolio/week-07.html#evidence",
     "title": "Problem–Solution Interest Pitch",
     "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "text": "Evidence\nKaitan masalah dan solusi (Attention evidence → Problem–solution link): Masalah utama tim adalah keterbatasan alat rekam serta ruang kerja yang terpisah antara tim projek dan tim dokumentasi. Solusi yang ditawarkan adalah kolaborasi produksi efisien dengan aset ringan dan peminjaman alat sekolah secara singkat.\nDemonstrasi (Interest pitch): Saya memutar rough cut trailer pendek berdurasi 30 detik dan mendemonstrasikan alur gameplay dasar berbasis aset ringan di layar laptop untuk membuktikan proyek berjalan nyata tanpa perlu menyewa alat mahal dari luar. (Catatan teknis: file preview sempat tersendat/patah-patah karena belum di-render ke resolusi ringan.)\nPercakapan & pembacaan hidden concern (rekonstruksi dari ingatan):\n\nKoordinator Teknis Medkom (rekonstruksi dari ingatan): (Terlihat ragu saat melihat daftar kebutuhan alat) “Ini syutingnya bakal makan waktu berapa hari setelah jam pulang sekolah?”\nSaya (rekonstruksi dari ingatan): (Menangkap kekhawatiran tersembunyi bahwa kamera Medkom tertahan lama dan mengganggu liputan rutin ekskul) “Pengambilan gambar cukup dua sesi sore saja, dan alat langsung dikembalikan di hari yang sama.”\n\nBukti tindakan dan kontribusi individual: Penyiapan rough cut trailer 30 detik dan prototipe gameplay, pemetaan batas pemakaian alat menjadi 2 sesi sore dengan pengembalian di hari yang sama, serta pengamanan dukungan pengajuan izin ke sarana prasarana.",
     "crumbs": [
       "Beranda",
       "Problem–Solution Interest Pitch"
@@ -6477,7 +6513,7 @@
     "href": "portfolio/week-07.html#analisis-komunikasi",
     "title": "Problem–Solution Interest Pitch",
     "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "text": "Analisis komunikasi\n\n\n\n\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nMembaca peran Koordinator Teknis Medkom sebagai penjaga operasional alat dan jadwal liputan ekskul.\n\n\nObjective & state\nMengubah state dari Curious/ragu soal durasi alat menjadi Interested & siap bertindak mendukung perizinan.\n\n\nRepertoire & language\nMengombinasikan demo visual (rough cut 30 detik + gameplay) dengan jaminan operasional yang spesifik dan rendah risiko (2 sesi, kembali hari yang sama).\n\n\nResponse & adaptation\nMenangkap hidden concern dari pertanyaan durasi syuting tanpa menunggu lawan bicara mengucapkannya secara eksplisit, lalu membatasi jadwal pemakaian alat.\n\n\nAgreement/action\nKoordinator Teknis Medkom dan Perwakilan OSIS sepakat mendukung proyek dan membantu mengurus izin ruangan serta alat ke bagian sarana prasarana.\n\n\nRelationship outcome\nKepercayaan antartim meningkat karena kebutuhan liputan rutin Medkom dilindungi dari risiko keterlambatan alat.",
     "crumbs": [
       "Beranda",
       "Problem–Solution Interest Pitch"
@@ -6488,7 +6524,7 @@
     "href": "portfolio/week-07.html#penggunaan-ai",
     "title": "Problem–Solution Interest Pitch",
     "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "text": "Penggunaan AI\n\nAlat dan peran: Gemini / ChatGPT digunakan untuk merancang draf production timeline ringkas bagi tim pelajar.\nContoh perubahan nyata: AI menyarankan jadwal syuting dan coding setiap hari kerja sepulang sekolah. Output ini diubah dan dipangkas menjadi 2 hari efektif per minggu karena jadwal AI tidak realistis terhadap beban tugas sekolah harian siswa.\nPemeriksaan & keputusan manusia: Penentuan batas 2 sesi sore dan aturan pengembalian di hari yang sama diputuskan sendiri berdasarkan kondisi nyata jadwal sekolah dan kebutuhan Medkom.",
     "crumbs": [
       "Beranda",
       "Problem–Solution Interest Pitch"
@@ -6499,7 +6535,7 @@
     "href": "portfolio/week-07.html#feedback-dan-tindak-lanjut",
     "title": "Problem–Solution Interest Pitch",
     "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Tidak ada observer eksternal; sinyal balik berupa persetujuan Koordinator Teknis Medkom dan Perwakilan OSIS setelah mendapat jaminan durasi alat, sementara kendala teknis terlihat dari pemutaran video preview yang sempat patah-patah.\nAdaptation/replay: Memberikan jaminan tertulis/lisan atas durasi 2 sesi sore dan pengembalian alat di hari yang sama untuk meredam kekhawatiran gangguan liputan ekskul.\nNext practice: Melakukan render awal atau menyiapkan salinan video beresolusi ringan sebelum sesi demonstrasi di laptop agar alur visual tersaji mulus tanpa gangguan teknis.",
     "crumbs": [
       "Beranda",
       "Problem–Solution Interest Pitch"
@@ -6510,7 +6546,7 @@
     "href": "portfolio/week-07.html#self-assessment",
     "title": "Problem–Solution Interest Pitch",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n4\nMengenali tanggung jawab teknis penjaga alat dan kebutuhan perwakilan OSIS.\n\n\nObjective & State\n4\nBerhasil mendorong state ke arah dukungan konkret pengurusan izin sarpras.\n\n\nRepertoire, Language & AI\n3\nDemo visual dan revisi jadwal AI berjalan baik, tetapi media preview laptop belum dioptimalkan sehingga sempat patah-patah.\n\n\nResponse & Adaptation\n4\nMendeteksi hidden concern soal durasi alat dan langsung menetapkan batas 2 sesi sore.\n\n\nAgreement, Action & Relationship\n4\nDukungan izin disepakati bersama tanpa mengganggu jadwal rutin Medkom.\n\n\n\nTotal: 19 / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "Beranda",
       "Problem–Solution Interest Pitch"
@@ -6543,7 +6579,7 @@
     "href": "portfolio/week-09.html#evidence-wajib",
     "title": "Desire-State Communication",
     "section": "Evidence wajib",
-    "text": "Evidence wajib\n\nCurrent dan desired state milik person.\nFeature–benefit–value–outcome chain.\nRisk, evidence threshold, response, dan adaptation.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 9 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "text": "Evidence wajib\n\nCurrent dan desired state milik person.\nFeature–benefit–value–outcome chain.\nRisk, evidence threshold, response, dan adaptation.",
     "crumbs": [
       "Beranda",
       "Desire-State Communication"
@@ -6554,7 +6590,7 @@
     "href": "portfolio/week-09.html#konteks-performance",
     "title": "Desire-State Communication",
     "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "text": "Konteks performance\nTanggal dan setting: Pertengahan Kelas 11 SMA, jam istirahat siang (tanggal kalender persis tidak tercatat), di Ruang Guru / Ruang Pembina Ekskul secara tatap muka.\nPersons dan relationship: Staf Pengelola Fasilitas Sekolah dan Guru Pembina P5/Ekskul (peran pengambil keputusan dan penjaga aset sekolah; nama asli disamarkan). Relasi bersifat formal antara siswa dan pihak pengelola/pembina sekolah.\nObjective dan initial state: Membangun desired state bersama pihak sekolah agar percaya pada skema peminjaman ruang multimedia dan kamera sekolah. Initial state kedua pihak waspada/khawatir karena riwayat peminjaman sebelumnya sering tumpang tindih dan berisiko terhadap keamanan alat.",
     "crumbs": [
       "Beranda",
       "Desire-State Communication"
@@ -6565,7 +6601,7 @@
     "href": "portfolio/week-09.html#evidence",
     "title": "Desire-State Communication",
     "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "text": "Evidence\nCurrent state vs Desired state:\n\n\n\n\n\n\n\n\nAspek\nCurrent state\nDesired state bersama\n\n\n\n\nKoordinasi jadwal\nPeminjaman ruang multimedia dan kamera sering tumpang tindih antarkelompok dan ekskul; pencatatan masih manual\nJadwal peminjaman ruang dan kamera terkoordinasi satu pintu melalui perwakilan tim\n\n\nTata tertib & hasil\nAlur izin berbelit dan siswa sering terlambat mengembalikan alat\nPemakaian alat tertib dengan penanggung jawab jelas, ruangan terjaga, dan karya selesai tepat waktu\n\n\n\nRantai Feature–Benefit–Value–Outcome: Sistem jadwal terpusat & pembagian peran tim (Feature) → Peminjaman alat dan ruang tidak bentrok (Benefit) → Efisiensi waktu produksi siswa serta keamanan aset sekolah terjaga (Value) → Zero kerusakan alat sekolah dan karya P5 maupun publikasi sekolah selesai sebelum tenggat penilaian (Outcome).\nRisiko, ambang bukti (evidence threshold), dan adaptasi (rekonstruksi dari ingatan): Staf Pengelola Fasilitas Sekolah dan Guru Pembina menyampaikan kekhawatiran jika alat rusak atau ruangan ditinggal berantakan. Keduanya menetapkan ambang bukti berupa dua syarat: 1. Tim membuat daftar inventaris alat yang dipinjam lengkap dengan penanggung jawab per barang. 2. Dilakukan uji coba peminjaman 1 kali sesi terlebih dahulu sebelum diberi izin penuh.\nSebagai respons dan adaptasi, saya menerima kedua syarat tersebut dan menyusun formulir ceklis serah terima alat sebelum dan sesudah pemakaian agar pihak sekolah memiliki kontrol nyata.\nKontribusi individual: Memetakan current vs desired state, menyusun alur pengajuan satu pintu, serta merancang formulir ceklis serah terima alat.",
     "crumbs": [
       "Beranda",
       "Desire-State Communication"
@@ -6576,7 +6612,7 @@
     "href": "portfolio/week-09.html#analisis-komunikasi",
     "title": "Desire-State Communication",
     "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "text": "Analisis komunikasi\n\n\n\n\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nMenempatkan Staf Pengelola Fasilitas dan Guru Pembina sebagai pihak yang berorientasi pada ketertiban aset dan keselamatan ruangan.\n\n\nObjective & state\nMenyelaraskan tujuan produksi siswa dengan kebutuhan pengamanan aset sekolah sehingga tercipta desired state bersama.\n\n\nRepertoire & language\nMenggunakan bahasa formal, ringkas, berfokus pada jaminan operasional (zero kerusakan, penanggung jawab per alat) dan bukan jargon abstrak.\n\n\nResponse & adaptation\nTidak menawar syarat uji coba 1 sesi; langsung beradaptasi dengan menambahkan formulir ceklis serah terima pra- dan pasca-pakai.\n\n\nAgreement/action\nDisepakati skema uji coba 1 sesi dengan syarat daftar inventaris dan penanggung jawab per barang sebelum izin penuh diberikan.\n\n\nRelationship outcome\nTerbentuk rasa percaya awal dari pihak sekolah karena siswa bersedia diaudit dan menjaga ketertiban fasilitas.",
     "crumbs": [
       "Beranda",
       "Desire-State Communication"
@@ -6587,7 +6623,7 @@
     "href": "portfolio/week-09.html#penggunaan-ai",
     "title": "Desire-State Communication",
     "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "text": "Penggunaan AI\n\nAlat dan peran: Gemini / ChatGPT digunakan untuk membantu memetakan Value Chain (Feature–Benefit–Value–Outcome) dari proposal peminjaman fasilitas sekolah.\nContoh perubahan nyata: AI menuliskan Outcome sebagai “Peningkatan indeks literasi digital dan kemandirian siswa.” Output tersebut diubah menjadi “Zero kerusakan alat sekolah dan karya selesai sebelum tenggat penilaian,” karena guru dan staf pengelola fasilitas membutuhkan jaminan praktis terkait keamanan barang dan ketepatan waktu.\nPemeriksaan & keputusan manusia: Memastikan tidak ada data pribadi siswa maupun staf dalam prompt, serta memutuskan sendiri menerima syarat uji coba 1 sesi dari pihak berwenang.",
     "crumbs": [
       "Beranda",
       "Desire-State Communication"
@@ -6598,7 +6634,7 @@
     "href": "portfolio/week-09.html#feedback-dan-tindak-lanjut",
     "title": "Desire-State Communication",
     "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Tidak ada observer eksternal; umpan balik datang langsung dalam bentuk dua syarat dari Staf Pengelola Fasilitas dan Guru Pembina (inventaris per barang + uji coba 1 sesi).\nAdaptation/replay: Menyediakan formulir ceklis serah terima alat sebelum dan sesudah pemakaian sebagai alat verifikasi bersama.\nNext practice: Selalu mencantumkan nama cadangan penanggung jawab ruangan apabila koordinator utama berhalangan hadir pada jam peminjaman.",
     "crumbs": [
       "Beranda",
       "Desire-State Communication"
@@ -6609,7 +6645,7 @@
     "href": "portfolio/week-09.html#self-assessment",
     "title": "Desire-State Communication",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n4\nMembaca prioritas keamanan aset dan ketertiban ruang milik staf fasilitas serta guru pembina.\n\n\nObjective & State\n4\nCurrent state dan desired state terhubung langsung lewat rantai fitur hingga outcome konkret.\n\n\nRepertoire, Language & AI\n4\nMengganti bahasa abstrak AI dengan jaminan praktis yang relevan bagi pengelola sekolah.\n\n\nResponse & Adaptation\n4\nLangsung mengakomodasi evidence threshold uji coba 1 sesi dengan formulir ceklis serah terima.\n\n\nAgreement, Action & Relationship\n3\nSyarat izin disepakati bersama melalui ceklis serah terima, namun masih memiliki keterbatasan karena belum mencantumkan nama cadangan penanggung jawab ruangan jika koordinator utama berhalangan hadir.\n\n\n\nTotal: 19 / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "Beranda",
       "Desire-State Communication"
@@ -6642,7 +6678,7 @@
     "href": "portfolio/week-11.html#evidence-wajib",
     "title": "Multi-Person Negotiation Challenge",
     "section": "Evidence wajib",
-    "text": "Evidence wajib\n\nStakeholder person map dan multi-state TAIDA.\nPosition–interest analysis, common ground, dan options.\nNegotiation evidence, agreement/dissent, dan relationship review.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 11 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "text": "Evidence wajib\n\nStakeholder person map dan multi-state TAIDA.\nPosition–interest analysis, common ground, dan options.\nNegotiation evidence, agreement/dissent, dan relationship review.",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
@@ -6653,7 +6689,7 @@
     "href": "portfolio/week-11.html#konteks-performance",
     "title": "Multi-Person Negotiation Challenge",
     "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "text": "Konteks performance\nTanggal dan setting: Akhir Kelas 11 SMA, sepulang sekolah (tanggal persis tidak tercatat), di Ruang Diskusi Medkom secara tatap muka.\nPersons dan relationship: Tiga pihak sejawat lintas peran: Ketua Kelompok Projek P5, Koordinator Teknis Medkom, dan Perwakilan OSIS, dengan saya berperan sebagai penghubung/fasilitator diskusi.\nObjective dan initial state: Menyatukan kebutuhan spesifikasi hasil video yang saling bertabrakan antara tuntutan penilaian P5, keterbatasan kapasitas tim editing, dan format penayangan acara OSIS. Initial state berada dalam ketegangan/perbedaan posisi di antara ketiga pihak.",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
@@ -6664,7 +6700,7 @@
     "href": "portfolio/week-11.html#evidence",
     "title": "Multi-Person Negotiation Challenge",
     "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "text": "Evidence\nStakeholder person map (3 pihak), position vs interest, dan multi-state:\n\n\n\n\n\n\n\n\n\n\nPihak (Peran)\nOtoritas / Kendala\nPosition (Tuntutan awal)\nInterest (Kepentingan inti)\nState awal → akhir\n\n\n\n\nKetua Kelompok Projek P5\nPenanggung jawab konten & nilai kelompok P5\nDurasi trailer panjang (4–5 menit) dan fitur game ditambah\nTakut kriteria penilaian guru tidak terpenuhi bila karya terlalu singkat\nDefensif/khawatir → Setuju\n\n\nKoordinator Teknis Medkom\nPenjaga teknis editing & jadwal liputan lain\nMenolak revisi tambahan karena waktu mepet dan rendering berat\nTidak mau begadang sendirian mengedit video menjelang ujian\nTerbebani/menolak → Lega & setuju\n\n\nPerwakilan OSIS\nPenentu standar tayang acara di aula sekolah\nDurasi maksimal 90 detik dan ada selipan dokumentasi kegiatan siswa lain\nMenjaga perhatian penonton di aula agar tidak bosan\nTegas pada format acara → Setuju\n\n\n\nCommon ground, opsi kompromi, dan dissent (rekonstruksi dari ingatan): - Common ground: Ketiga pihak sama-sama ingin karya tampil maksimal tanpa mengorbankan kesehatan tim maupun kualitas acara aula. - Perjalanan negosiasi & dissent: Di awal diskusi, perdebatan antara Ketua Kelompok P5 dan Koordinator Teknis Medkom sempat berjalan cukup lama sebelum opsi jalan tengah diajukan. Setelah diusulkan pemisahan dua versi output, Ketua Kelompok P5 sempat menyatakan ketidaksetujuan awal (dissent) karena khawatir pembuatan dua versi akan memecah fokus tim. - Penyelesaian kompromi: Dijelaskan bahwa materi mentah yang direkam tetap sama dan hanya berbeda pada pemotongan durasi akhir: 1. Versi teaser 90 detik (plus selipan dokumentasi kegiatan siswa) untuk ditayangkan di layar aula OSIS. 2. Versi lengkap (full cut + demo game) untuk dikumpulkan ke guru penilai P5. 3. Tugas editing dibagi dua bersama anggota junior Medkom agar beban Koordinator Teknis berkurang.\nKontribusi individual: Mengidentifikasi kepentingan di balik posisi keras masing-masing pihak dan merumuskan opsi dua versi output serta pembagian beban editing dengan anggota junior.",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
@@ -6675,7 +6711,7 @@
     "href": "portfolio/week-11.html#analisis-komunikasi",
     "title": "Multi-Person Negotiation Challenge",
     "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "text": "Analisis komunikasi\n\n\n\n\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nMemetakan tiga peran dengan otoritas dan tekanan kerja yang berbeda (nilai P5, beban editing menjelang ujian, perhatian audiens aula).\n\n\nObjective & state\nMengubah posisi yang saling mengunci menjadi kesepakatan dua versi tanpa mengorbankan kualitas penilaian maupun acara.\n\n\nRepertoire & language\nMenggeser pembicaraan dari debat panjang soal durasi menuju solusi teknis pragmatis (satu sumber materi mentah untuk dua format pemotongan).\n\n\nResponse & adaptation\nMerespons kekhawatiran terpecahnya fokus dengan membuktikan aset mentahnya sama, serta mengurangi beban teknis melalui pembagian kerja ke anggota junior.\n\n\nAgreement/action\nKetiga pihak menyetujui skema dua versi (teaser 90 detik untuk aula dan full cut untuk P5) beserta pembagian tugas editing.\n\n\nRelationship outcome\nHubungan antartim tetap kompak setelah negosiasi; tidak ada pihak yang merasa kepentingannya dikorbankan.",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
@@ -6686,7 +6722,7 @@
     "href": "portfolio/week-11.html#penggunaan-ai",
     "title": "Multi-Person Negotiation Challenge",
     "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "text": "Penggunaan AI\n\nAlat dan peran: Gemini / ChatGPT digunakan untuk merancang struktur alur teaser 90 detik agar tetap merangkum poin penting dari versi panjang.\nContoh perubahan nyata: AI menyarankan naskah narasi voice-over yang padat dari awal hingga akhir. Saran ini diubah dengan mengurangi teks narasi dan menonjolkan visual gameplay serta cuplikan proses kerja tim agar lebih dinamis saat ditayangkan di aula.\nPemeriksaan & keputusan manusia: Keputusan pemisahan dua versi dan pembagian tugas ke anggota junior dibuat berdasarkan kondisi nyata kapasitas tim di ruang diskusi.",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
@@ -6697,7 +6733,7 @@
     "href": "portfolio/week-11.html#feedback-dan-tindak-lanjut",
     "title": "Multi-Person Negotiation Challenge",
     "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Tidak ada observer eksternal; umpan balik terlihat dari keberatan awal Ketua Kelompok P5 soal fokus tim yang berubah menjadi persetujuan setelah penjelasan kesamaan materi mentah, serta kelegaan Koordinator Teknis Medkom atas pembagian tugas editing.\nAdaptation/replay: Menghentikan pola perdebatan posisi di tengah sesi dengan mengajukan alternatif dua versi output dari satu produksi mentah yang sama.\nNext practice: Melakukan intervensi dan pemetaan interest lebih cepat ketika melihat dua pihak mulai berdebat panjang pada posisi masing-masing, sebelum diskusi melelahkan tim.",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
@@ -6708,7 +6744,7 @@
     "href": "portfolio/week-11.html#self-assessment",
     "title": "Multi-Person Negotiation Challenge",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n4\nPeta tiga pihak membedakan position, interest, dan beban masing-masing peran dengan jelas.\n\n\nObjective & State\n4\nTitik temu tercapai di tengah perbedaan tuntutan nilai, kapasitas kerja, dan format acara.\n\n\nRepertoire, Language & AI\n4\nPenyesuaian alur teaser dari AI dan pembuktian materi mentah yang sama efektif meyakinkan tim.\n\n\nResponse & Adaptation\n3\nSolusi dua versi berhasil menyatukan tim, namun di awal sempat membiarkan perdebatan dua pihak berjalan terlalu lama sebelum turun menengahi.\n\n\nAgreement, Action & Relationship\n3\nKesepakatan tercapai dan hubungan terjaga, meski memerlukan waktu penengah yang cukup lama di awal untuk meredam dissent.\n\n\n\nTotal: 18 / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
@@ -6741,7 +6777,7 @@
     "href": "portfolio/week-13.html#evidence-wajib",
     "title": "Public Contribution Challenge",
     "section": "Evidence wajib",
-    "text": "Evidence wajib\n\nPublic character, target, objective, dan TAIDA map.\nPublic artifact serta sumber evidence.\nContext-collapse/reputation check, response, dan correction bila diperlukan.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 13 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "text": "Evidence wajib\n\nPublic character, target, objective, dan TAIDA map.\nPublic artifact serta sumber evidence.\nContext-collapse/reputation check, response, dan correction bila diperlukan.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
@@ -6752,7 +6788,7 @@
     "href": "portfolio/week-13.html#konteks-performance",
     "title": "Public Contribution Challenge",
     "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "text": "Konteks performance\nTanggal dan setting: Masa Kelas 12 SMA (tanggal publikasi persis tidak tercatat), melalui akun Instagram Resmi Medkom/OSIS serta Repositori GitHub / Google Drive publik.\nPersons dan relationship: Target audiens publik adalah siswa sekolah, guru, dan pelajar SMA lain; saya berperan sebagai pengelola publikasi karya kolaborasi tim.\nObjective dan initial state: Membagikan hasil karya kolaborasi sekaligus dokumentasi proses kerja secara terbuka, jujur, dan mudah diakses publik luar tanpa menimbulkan salah tafsir maupun masalah hak cipta/reputasi.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
@@ -6763,7 +6799,7 @@
     "href": "portfolio/week-13.html#evidence",
     "title": "Public Contribution Challenge",
     "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "text": "Evidence\nPublic character, target, dan TAIDA map ringkas: - Public character: Perwakilan tim kreator pelajar yang transparan terhadap proses belajar dan kredit anggota. - Target & alur TAIDA: Menarik perhatian audiens lewat trailer 90 detik (Attention/Interest), menunjukkan dokumentasi nyata behind-the-scenes dari coding hingga eksperimen sabun (Desire), dan mengarahkan pembaca mengakses template/panduan kerja terbuka (Action).\nPublic artifact dan sumber evidence: - Video trailer final berdurasi 90 detik yang diunggah ke Instagram resmi Medkom/OSIS. - Tautan publik (GitHub / Google Drive) berisi template manajemen proyek, skrip dasar, dan catatan eksperimen (prompting formula sabun P5) yang sudah dirapikan sebagai sumber bukti kerja tim. (Isi lengkap file repositori tidak disalin ulang di sini karena keterbatasan ruang.)\nPengecekan context-collapse dan reputasi: Sebelum publikasi, dilakukan pengecekan meliputi: 1. Tidak menggunakan musik berhak cipta yang berisiko terkena klaim copyright. 2. Menghapus adegan bercandaan internal yang berpotensi disalahpahami oleh guru atau audiens luar sekolah. 3. Mencantumkan kredit lengkap seluruh anggota tim yang berkontribusi.\nRespons publik dan koreksi (rekonstruksi dari ingatan & jejak digital): Unggahan mendapat banyak komentar positif dari teman dan guru. Namun, muncul satu masukan bahwa tautan akses file panduan di bio sempat terkunci (restricted). Dalam waktu 10 menit, pengaturan akses langsung diubah menjadi terbuka untuk umum dan komentar pelapor dibalas secara langsung.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
@@ -6774,7 +6810,7 @@
     "href": "portfolio/week-13.html#analisis-komunikasi",
     "title": "Public Contribution Challenge",
     "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "text": "Analisis komunikasi\n\n\n\n\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nMenjaga akuntabilitas sebagai kreator publik dengan mencantumkan kredit tim lengkap dan memisahkan ruang candaan privat dari publik.\n\n\nObjective & state\nMengubah audiens umum dari sekadar penonton pasif menjadi pengakses dokumentasi dan template terbuka.\n\n\nRepertoire & language\nMenggunakan caption singkat 3 baris yang santai dan jujur tentang proses di balik layar, menghindari bahasa promosi kaku.\n\n\nResponse & adaptation\nKetika ada laporan tautan terkunci (restricted), segera merespons dan memperbaiki izin akses dalam 10 menit lalu mengonfirmasi ke pelapor.\n\n\nAgreement/action\nPublikasi berjalan lengkap dengan materi sumber terbuka dan koreksi akses cepat tanpa meninggalkan komplain terbuka.\n\n\nRelationship outcome\nReputasi tim kolaborasi dan Medkom/OSIS terjaga positif di mata guru, siswa, dan audiens luar.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
@@ -6785,7 +6821,7 @@
     "href": "portfolio/week-13.html#penggunaan-ai",
     "title": "Public Contribution Challenge",
     "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "text": "Penggunaan AI\n\nAlat dan peran: Gemini / ChatGPT digunakan untuk membuat beberapa variasi caption media sosial dan deskripsi kredit tim yang ringkas.\nContoh perubahan nyata: AI menulis caption yang penuh hashtag panjang dan gaya promosi kaku. Output tersebut diubah menjadi caption singkat 3 baris yang santai, jujur menceritakan proses di balik layar, dan langsung mengarahkan pembaca ke tautan karya.\nPemeriksaan & keputusan manusia: Pemeriksaan bebas copyright, penyaringan candaan internal (context-collapse), dan perbaikan izin tautan Google Drive/GitHub dilakukan sepenuhnya secara manual.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
@@ -6796,7 +6832,7 @@
     "href": "portfolio/week-13.html#feedback-dan-tindak-lanjut",
     "title": "Public Contribution Challenge",
     "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Komentar positif dari siswa dan guru, ditambah satu laporan korektif mengenai tautan file panduan yang sempat restricted.\nAdaptation/replay: Mengubah pengaturan izin akses file menjadi terbuka untuk umum dalam 10 menit dan membalas komentar pelapor untuk memastikan sudah bisa diakses.\nNext practice: Selalu menguji tautan publik menggunakan mode incognito / akun tamu sebelum jadwal unggah utama dilakukan.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
@@ -6807,7 +6843,7 @@
     "href": "portfolio/week-13.html#self-assessment",
     "title": "Public Contribution Challenge",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n4\nKredit tim lengkap dan penyaringan konteks publik dilakukan secara bertanggung jawab.\n\n\nObjective & State\n4\nTrailer 90 detik dan repositori panduan terbuka berhasil memfasilitasi akses publik.\n\n\nRepertoire, Language & AI\n4\nMerevisi caption penuh hashtag dari AI menjadi 3 baris jujur dan ringkas.\n\n\nResponse & Adaptation\n4\nKoreksi izin akses tautan dilakukan cepat dalam 10 menit disertai balasan langsung ke pelapor.\n\n\nAgreement, Action & Relationship\n3\nKarya dan template tersedia untuk publik setelah diperbaiki, namun sempat lupa mengecek pengaturan izin tautan sebelum jadwal unggah utama sehingga sempat terkunci beberapa menit pertama.\n\n\n\nTotal: 19 / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
@@ -6840,7 +6876,7 @@
     "href": "portfolio/week-15.html#evidence-wajib",
     "title": "Capstone Performance Portfolio",
     "section": "Evidence wajib",
-    "text": "Evidence wajib\n\nPerson/character/state map dan performance plan.\nRekaman/transcript, observer feedback, serta decisive adaptation.\nAgreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 15 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "text": "Evidence wajib\n\nPerson/character/state map dan performance plan.\nRekaman/transcript, observer feedback, serta decisive adaptation.\nAgreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
@@ -6851,7 +6887,7 @@
     "href": "portfolio/week-15.html#konteks-performance",
     "title": "Capstone Performance Portfolio",
     "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "text": "Konteks performance\nTanggal dan setting: Pertengahan Semester 1 Kuliah (tanggal persis tidak tercatat), di ruang diskusi kampus / kafe sekitar kampus secara tatap muka dalam sesi evaluasi kolaborasi dan refleksi lintas proyek.\nPersons dan relationship: Dua rekan tim kolaborasi yang tetap berjejaring sejak masa SMA hingga kuliah (rekan yang dulu berperan sebagai Ketua Kelompok P5 dan Koordinator Teknis Medkom), serta satu rekan sebagai Observer (rekan yang dulu berperan di publikasi OSIS).\nObjective dan initial state: Mengevaluasi pola komunikasi dan manajemen proyek yang dibangun sejak masa SMA (Medkom, OSIS, P5, peminjaman alat) hingga proyek mandiri di awal kuliah (eksperimen masak berbasis AI dan konten kreatif), serta menyepakati pembagian peran yang lebih siap di eksekusi awal. Initial state semua pihak terbuka untuk evaluasi jujur mengenai kendala eksekusi hari-H.",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
@@ -6862,7 +6898,7 @@
     "href": "portfolio/week-15.html#evidence",
     "title": "Capstone Performance Portfolio",
     "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "text": "Evidence\nPeta person/state & rencana performa: - Rencana performa: Membuka evaluasi secara objektif berdasarkan fakta kendala eksekusi tanpa menyalahkan individu, mendengarkan pengalaman rekan tim, dan menyepakati perbaikan alur kerja sebelum proyek kuliah berikutnya berjalan. - State awal → akhir: Terbuka namun masih memendam kebiasaan lama terburu-buru membagi tugas via chat → Sepakat memiliki satu ceklis kesiapan alat/bahan dengan penanggung jawab jelas.\nCuplikan percakapan nyata (rekonstruksi dari ingatan; tanpa rekaman audio/video):\n\nRekan Tim (rekonstruksi dari ingatan): “Kadang kita terlalu cepat bagi tugas lewat chat tanpa ngecek alat atau bahan yang beneran ada, ujung-ujungnya pas hari-H baru sadar banyak yang kurang.”\nSaya (rekonstruksi dari ingatan): “Setuju. Makanya mulai sekarang, sebelum eksekusi apa pun—mau itu bikin video, proyek coding, atau bahkan masak bareng pakai resep AI—kita wajib bikin satu ceklis alat dan bahan dulu di awal, dan satu orang pegang kendali penuh buat ngecek kesiapannya.”\n\nFeedback konkret dari Observer: Rekan Observer mencatat bahwa penyampaian saya sudah sangat terstruktur dan langsung menunjuk akar masalah tanpa menyalahkan individu tertentu. Namun, Observer memberi kritik bahwa saya sempat terdengar terlalu cepat mengambil kesimpulan sebelum memberi jeda cukup lama bagi anggota lain untuk menyampaikan unek-uneknya.\nAdaptasi menentukan (decisive adaptation): Menahan diri untuk tidak langsung menawarkan solusi teknis di tengah diskusi, dan mulai lebih banyak mengajukan pertanyaan terbuka agar setiap anggota tim merasa didengar sebelum keputusan bersama dikunci.\nKontribusi individual: Memimpin kerangka evaluasi lintas proyek, merumuskan aturan satu ceklis kesiapan alat/bahan + satu penanggung jawab verifikasi, serta mempraktikkan jeda mendengar di sesi diskusi setelah menerima masukan Observer.",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
@@ -6873,7 +6909,7 @@
     "href": "portfolio/week-15.html#analisis-komunikasi",
     "title": "Capstone Performance Portfolio",
     "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "text": "Analisis komunikasi\n\n\n\n\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nMengintegrasikan pengalaman kerja sama lintas peran sejak SMA hingga kuliah dengan tetap menjaga rasa aman psikologis tanpa menyalahkan individu.\n\n\nObjective & state\nMengubah keluhan berulang soal persiapan hari-H menjadi aturan kerja baru yang disepakati bersama.\n\n\nRepertoire & language\nBerbicara terstruktur pada akar masalah, lalu beralih dari mode pemberi solusi cepat ke pertanyaan terbuka setelah menerima catatan Observer.\n\n\nResponse & adaptation\nMenerima kritik Observer soal terlalu cepat menyimpulkan dengan langsung menahan diri memberi solusi teknis dan memberi jeda dengar lebih panjang.\n\n\nAgreement/action\nDisepakati kewajiban pembuatan satu ceklis alat/bahan di awal proyek dan penunjukan satu penanggung jawab pengecekan kesiapan sebelum eksekusi.\n\n\nRelationship outcome\nHubungan pertemanan dan jejaring kerja sama lintas proyek dari masa SMA hingga kuliah tetap solid dan lebih matang.",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
@@ -6884,7 +6920,7 @@
     "href": "portfolio/week-15.html#penggunaan-ai",
     "title": "Capstone Performance Portfolio",
     "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "text": "Penggunaan AI\n\nAlat, peran, dan kritik terhadap AI: Sepanjang rangkaian proyek—dari perancangan game, trailer, formula sabun P5, hingga resep masak di awal kuliah—Gemini / ChatGPT sangat membantu mempercepat brainstorming awal. Namun, kritik utama terhadap AI adalah kecenderungannya memberi saran yang terlalu idealis, kaku, dan buta terhadap keterbatasan nyata di lapangan (alat, waktu, kondisi kompor/perangkat, serta dinamika emosi manusia).\nKeputusan manusia: Tanpa penyaringan, uji coba skala kecil, dan negosiasi antarmanusia, output AI berisiko meleset saat dipraktikkan. Untuk diskusi evaluasi tatap muka Minggu 15 ini, komunikasi dan refleksi dilakukan oleh manusia.",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
@@ -6895,7 +6931,7 @@
     "href": "portfolio/week-15.html#feedback-dan-tindak-lanjut",
     "title": "Capstone Performance Portfolio",
     "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Catatan Observer bahwa struktur penyampaian sudah baik dan tidak menyalahkan orang, namun terlalu cepat menarik kesimpulan sebelum memberi ruang jeda yang cukup bagi rekan lain untuk mengeluarkan unek-unek.\nAdaptation/replay: Menahan impuls solusi teknis di tengah obrolan dan menggantinya dengan pertanyaan terbuka untuk menggali suara rekan sebelum menutup kesepakatan.\nNext practice (Refleksi keseluruhan): Membiasakan jeda mendengar aktif sebelum menyimpulkan langkah teknis, serta terus memosisikan komunikasi sebagai jembatan antara kepentingan tiap orang dengan realitas sumber daya yang benar-benar ada di lapangan.",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
@@ -6906,7 +6942,7 @@
     "href": "portfolio/week-15.html#self-assessment",
     "title": "Capstone Performance Portfolio",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n4\nMengelola evaluasi lintas peran tanpa menyalahkan individu serta menjaga rasa aman tim.\n\n\nObjective & State\n4\nKeluhan berulang soal persiapan hari-H berhasil diubah menjadi kesepakatan ceklis awal.\n\n\nRepertoire, Language & AI\n3\nKritik terhadap batas keandalan AI kuat dan bahasa terstruktur, namun bukti percakapan masih berupa rekonstruksi ingatan tanpa rekaman audio/video utuh.\n\n\nResponse & Adaptation\n3\nMelakukan decisive adaptation dengan menahan solusi teknis setelah kritik Observer, namun di paruh awal sesi sempat terlalu cepat menarik kesimpulan.\n\n\nAgreement, Action & Relationship\n4\nKesepakatan ceklis alat/bahan beserta penanggung jawab terbentuk dan relasi jangka panjang tetap solid.\n\n\n\nTotal: 18 / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
