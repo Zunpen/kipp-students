@@ -8472,5 +8472,121 @@
       "Beranda",
       "Professional Discovery Interview"
     ]
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html",
+    "href": "portfolio/UAS/paper.html",
+    "title": "DOI Terbuka Belum Tentu Cocok: Modul K-W02 untuk Integritas Akademik, Cek Sitasi, dan Atribusi AI",
+    "section": "",
+    "text": "Indeks UAS · Slide 5 menit · Unduh PDF dua kolom\nKATA KUNCI — Integritas Akademik, Sitasi, Atribusi AI, AI Generatif, TAIDA"
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html#i.-pendahuluan",
+    "href": "portfolio/UAS/paper.html#i.-pendahuluan",
+    "title": "DOI Terbuka Belum Tentu Cocok: Modul K-W02 untuk Integritas Akademik, Cek Sitasi, dan Atribusi AI",
+    "section": "I. PENDAHULUAN",
+    "text": "I. PENDAHULUAN\n\nA. LATAR BELAKANG [Attention]\nBayangkan Anda meminta chatbot memberi tiga referensi lengkap dengan DOI untuk tugas esai. Ketiganya terlihat rapi dan meyakinkan. Ternyata satu DOI mengarah ke artikel lain, dan satu lagi membahas topik yang sama sekali berbeda. Ini bukan kasus langka: dari 636 sitasi buatan ChatGPT, 55% sitasi GPT-3.5 dan 18% sitasi GPT-4 tidak pernah ada [4].\n\n\nB. TUJUAN [Target]\nSetelah sekitar 45 menit mempelajari artefak K-W02, pembaca diharapkan mampu:\n\nmembedakan plagiarisme, fabrikasi, dan falsifikasi dalam tulisan;\nmemeriksa setiap sitasi dengan tiga syarat: ada, akurat, dan cocok dengan klaim;\nmenulis pernyataan penggunaan AI 2–4 kalimat yang menyebut alat, tujuan, dan apa yang dicek sendiri.\n\n\n\nC. MANFAAT\nMahasiswa memperoleh protokol cek sitasi dan templat pernyataan AI yang langsung bisa dipakai sebelum mengumpulkan tugas. Dosen dan asisten memperoleh kriteria yang sama untuk menilai integritas sumber. Pengguna AI memperoleh kebiasaan memperlakukan referensi dari AI sebagai calon sumber, bukan sumber yang sudah benar."
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html#ii.-konteks-masalah-interest",
+    "href": "portfolio/UAS/paper.html#ii.-konteks-masalah-interest",
+    "title": "DOI Terbuka Belum Tentu Cocok: Modul K-W02 untuk Integritas Akademik, Cek Sitasi, dan Atribusi AI",
+    "section": "II. KONTEKS MASALAH [Interest]",
+    "text": "II. KONTEKS MASALAH [Interest]\nAI generatif menambah dua risiko integritas dalam menulis. Pertama, referensi palsu atau keliru. Bahkan di antara sitasi yang benar-benar ada, 43% (GPT-3.5) dan 24% (GPT-4) masih memuat kesalahan substantif pada penulis, judul, tahun, atau halaman [4]. Kedua, penggunaan AI yang tidak dinyatakan. Mahasiswa sering tidak tahu apakah, di mana, dan bagaimana menyatakan bantuan AI.\nMasalah yang lebih halus adalah sitasi yang ada dan akurat, tetapi tidak cocok. DOI-nya terbuka dan penulisnya benar, tetapi isinya tidak mendukung klaim. Misalnya, paper survei tentang persepsi mahasiswa dipakai untuk mendukung klaim kenaikan nilai ujian. Kesalahan seperti ini tidak tertangkap jika pemeriksaan berhenti pada “DOI bisa dibuka”. Akibatnya, tulisan memuat klaim yang tidak bisa ditelusuri, dan mahasiswa bisa melanggar integritas tanpa menyadarinya."
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html#iii.-artefak-dan-hasil-pengujian-desire",
+    "href": "portfolio/UAS/paper.html#iii.-artefak-dan-hasil-pengujian-desire",
+    "title": "DOI Terbuka Belum Tentu Cocok: Modul K-W02 untuk Integritas Akademik, Cek Sitasi, dan Atribusi AI",
+    "section": "III. ARTEFAK DAN HASIL PENGUJIAN [Desire]",
+    "text": "III. ARTEFAK DAN HASIL PENGUJIAN [Desire]\n\nA. RANCANGAN ARTEFAK\nK-W02 (03.01.02) adalah modul pengetahuan berprioritas P0 pada Tema 03 AI for Academic Writing [5]. Draf awal disusun Grasella (Tim 05), lalu saya lengkapi dan sunting. Bagian yang saya tambahkan: batas etis memakai AI, data kesalahan sitasi nyata, tanda bahaya sitasi AI, format sitasi APA dan templat pernyataan AI, miskonsepsi tambahan, tabel cek sitasi pada contoh penerapan, dan Soal 3. Dalam jalur belajar Tema 03, K-W02 berada di tahap Understand, setelah studi kasus C-W01, dan dipakai lagi di tahap Act saat mahasiswa mengecek sitasi tugasnya sendiri.\nModul ini berisi empat bagian inti:\n\nTiga pelanggaran (plagiarisme, fabrikasi, falsifikasi) beserta contoh yang terkait AI, serta tabel batas AI sebagai pendamping atau pengganti;\nTiga syarat sitasi (ada, akurat, cocok), tanda bahaya sitasi buatan AI, dan protokol cek lima langkah: cari judul/DOI, cocokkan metadata, baca abstrak, hapus atau ganti, cari versi open access;\nAtribusi AI sesuai COPE [1], Nature [3], dan APA [2]: AI tidak boleh menjadi penulis, penggunaannya dinyatakan, dan tanggung jawab tetap pada penulis;\nLatihan: tiga soal dengan kunci, tabel cek sitasi, dan contoh pernyataan AI yang kurang tepat dan yang tepat.\n\nPembagian peran Triune dalam modul ini:\n\nKecerdasan individu (II): penulis membuka setiap sumber dan memutuskan apakah sumber itu cocok dengan klaimnya.\nKecerdasan kolektif (CI): rekan dan reviewer memeriksa ulang sitasi. Review Faiq Fadhlul Bahri (Tim 05) sudah ditindaklanjuti.\nAI: membantu mencari ide atau merapikan bahasa, tetapi setiap referensinya diperlakukan sebagai calon sumber yang harus dicek.\n\n\n\nB. HASIL PENGUJIAN\nSatu mahasiswa di luar Tim 06 (U04, anonim, dengan izin dokumentasi) membaca modul, mengerjakan Soal 1–3 tanpa melihat kunci, lalu mengecek tiga simulasi referensi dari AI memakai protokol cek sitasi. TABEL I merangkum hasilnya. Gambar 1 memperlihatkan data yang menjadi dasar kebutuhan modul ini.\n\nTABEL I. Hasil uji pengguna U04\n\n\n\n\n\n\n\nTugas uji\nKeputusan U04\nHasil\n\n\n\n\nSoal 1–3 tanpa kunci\nOverclaim; pilihan (c); syarat cocok gagal\n3/3 tepat\n\n\nRef A: DOI dan isi sesuai\nDipakai\nTepat\n\n\nRef B: DOI ke artikel lain\nDihapus dan diganti\nTepat\n\n\nRef C: artikel nyata, topik lain\nDihapus dan diganti\nTepat\n\n\n\n\n\n\n\n\n\nGambar 1: Persentase sitasi fabrikasi dan sitasi nyata dengan kesalahan substantif pada 636 sitasi buatan ChatGPT, digambar ulang dari angka Walters dan Wilder [4].\n\n\n\nMenurut penguji, bagian yang paling membantu adalah protokol cek sitasi, karena menunjukkan bahwa DOI yang valid belum tentu isinya cocok. Bagian yang masih membingungkan adalah membedakan referensi yang benar-benar relevan dari yang sekadar mirip topik. Masukan itu saya tindak lanjuti dengan tiga pertanyaan pembeda (apa yang diukur, siapa konteksnya, apa jenis temuannya) dan satu contoh kasus tambahan.\n\n\nC. BATASAN DAN ETIKA\nUji pengguna baru melibatkan satu orang, sehingga hasilnya menunjukkan modul dapat dipahami, belum membuktikan efektivitas pada kelompok yang lebih besar. Simulasi referensi dan soal latihan dibuat sebagai ilustrasi. Status artefak masih in-review sampai reviewer memberi persetujuan akhir di PR #41. Aturan dosen dan kampus tetap didahulukan atas pedoman umum dalam modul. Artefak ini tidak memuat data pribadi."
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html#iv.-panduan-memulai-action",
+    "href": "portfolio/UAS/paper.html#iv.-panduan-memulai-action",
+    "title": "DOI Terbuka Belum Tentu Cocok: Modul K-W02 untuk Integritas Akademik, Cek Sitasi, dan Atribusi AI",
+    "section": "IV. PANDUAN MEMULAI [Action]",
+    "text": "IV. PANDUAN MEMULAI [Action]\n\nBuka modul K-W02 di PR #41 repositori Triune atau di jalur belajar Tema 03 pada situs Academic Commons.\nKerjakan Soal 1–3 tanpa melihat kunci, lalu cocokkan jawabanmu.\nAmbil satu tugas menulismu yang memakai bantuan AI. Isi tabel cek sitasi untuk setiap referensi: ada, akurat, cocok, lalu putuskan dipakai, direvisi, atau dihapus.\nTulis pernyataan penggunaan AI 2–4 kalimat memakai templat di modul.\nMinta satu teman memeriksa ulang dua sitasimu, lalu tulis temuan atau usulan perbaikan modul di Issue atau PR Tema 03."
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html#v.-kesimpulan-dan-refleksi-integritas-ai",
+    "href": "portfolio/UAS/paper.html#v.-kesimpulan-dan-refleksi-integritas-ai",
+    "title": "DOI Terbuka Belum Tentu Cocok: Modul K-W02 untuk Integritas Akademik, Cek Sitasi, dan Atribusi AI",
+    "section": "V. KESIMPULAN DAN REFLEKSI INTEGRITAS AI",
+    "text": "V. KESIMPULAN DAN REFLEKSI INTEGRITAS AI\nK-W02 menunjukkan bahwa memakai AI secara berintegritas bukan soal menghindari AI, tetapi soal memeriksa. Tiga syarat sitasi dan protokol lima langkah membantu penguji memilah dengan tepat ketiga simulasi referensi AI, termasuk referensi yang DOI-nya terbuka tetapi isinya tidak cocok.\nUji pengguna U04 mengingatkan saya pada celah yang sama dengan isi modul ini. Saya mengira contoh “DOI salah” sudah cukup, padahal pengguna justru bingung membedakan sumber yang relevan dari yang sekadar mirip topik. Review Faiq juga menemukan istilah keputusan yang tidak konsisten antara teks dan tabel. Keduanya sudah diperbaiki (commit f2e7542). Pelajarannya: tulisan yang terasa jelas bagi penulis tetap perlu diperiksa oleh pembacanya."
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html#pemetaan-taida",
+    "href": "portfolio/UAS/paper.html#pemetaan-taida",
+    "title": "DOI Terbuka Belum Tentu Cocok: Modul K-W02 untuk Integritas Akademik, Cek Sitasi, dan Atribusi AI",
+    "section": "PEMETAAN TAIDA",
+    "text": "PEMETAAN TAIDA\n\nTABEL II. Pemetaan pesan TAIDA\n\n\n\n\n\n\nTahap\nIsi dalam paper ini\n\n\n\n\nTarget\nBedakan tiga pelanggaran, cek sitasi, tulis pernyataan AI (I.B).\n\n\nAttention\n55% sitasi GPT-3.5 dan 18% GPT-4 tidak ada (I.A).\n\n\nInterest\nSitasi bisa ada dan akurat, tetapi tidak cocok (II).\n\n\nDesire\nModul empat bagian, U04 tepat 6/6, beserta batasan (III).\n\n\nAction\nLima langkah 45 menit, lalu Issue atau PR (IV)."
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html#catatan-atribusi-ai",
+    "href": "portfolio/UAS/paper.html#catatan-atribusi-ai",
+    "title": "DOI Terbuka Belum Tentu Cocok: Modul K-W02 untuk Integritas Akademik, Cek Sitasi, dan Atribusi AI",
+    "section": "CATATAN ATRIBUSI AI",
+    "text": "CATATAN ATRIBUSI AI\nDraf paper ini disusun dengan bantuan asisten AI generatif berdasarkan isi artefak K-W02 di PR #41. Angka dari Walters dan Wilder dicocokkan dengan sumber yang dikutip di artefak, dan hasil uji U04 diambil dari catatan uji di artefak. Struktur, isi, dan kesimpulan diperiksa dan disetujui oleh penulis."
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html#referensi",
+    "href": "portfolio/UAS/paper.html#referensi",
+    "title": "DOI Terbuka Belum Tentu Cocok: Modul K-W02 untuk Integritas Akademik, Cek Sitasi, dan Atribusi AI",
+    "section": "REFERENSI",
+    "text": "REFERENSI\n[1] Committee on Publication Ethics, “Authorship and AI tools,” COPE Position Statement, 13 Feb. 2023. [Online]. Tersedia: https://publicationethics.org/cope-position-statements/ai-author\n[2] T. McAdoo, “How to cite ChatGPT,” APA Style Blog, 7 Apr. 2023. [Online]. Tersedia: https://apastyle.apa.org/blog/how-to-cite-chatgpt\n[3] “Tools such as ChatGPT threaten transparent science; here are our ground rules for their use,” Nature, vol. 613, no. 7945, hlm. 612, 2023, doi: 10.1038/d41586-023-00191-1.\n[4] W. H. Walters dan E. I. Wilder, “Fabrication and errors in the bibliographic citations generated by ChatGPT,” Scientific Reports, vol. 13, art. 14045, 2023, doi: 10.1038/s41598-023-41032-5.\n[5] Tim 06, “K-W02 (03.01.02) — Integritas akademik, sitasi, dan atribusi AI,” KIPP Triune Academic Commons, 2026. [Online]. Tersedia: https://github.com/azral1962/kipp-triune-academic-commons/pull/41"
+  },
+  {
+    "objectID": "portfolio/UAS/slides.html#section",
+    "href": "portfolio/UAS/slides.html#section",
+    "title": "Portfolio KIPP-2",
+    "section": "",
+    "text": "Laporan UAS · Pendekatan TAIDA\n\n\nDOI terbuka\nbelum tentu cocok\n\n\nArtefak K-W02: integritas akademik, cek sitasi, dan atribusi AI\n\n\nMuhammad Rizqi Azhar (18225103) · Tim 06 · Tema 03 AI for Academic Writing\n\n\n55%sitasi GPT-3.5 fabrikasi\n3 syaratada · akurat · cocok\n6/6tugas uji U04 tepat\n\n\nTargetBedakan pelanggaran, cek sitasi, tulis pernyataan AIAttentionLebih dari separuh sitasi GPT-3.5 tidak adaInterestDOI terbuka belum tentu mendukung klaimDesireProtokol 5 langkah, U04 tepat 6/6ActionCek sitasi tugasmu dalam 45 menit"
+  },
+  {
+    "objectID": "portfolio/UAS/slides.html#referensi-rapi-sumbernya-tidak-ada",
+    "href": "portfolio/UAS/slides.html#referensi-rapi-sumbernya-tidak-ada",
+    "title": "Portfolio KIPP-2",
+    "section": "Referensi rapi, sumbernya tidak ada",
+    "text": "Referensi rapi, sumbernya tidak ada\nAttention + Target\nChatbot bisa mengarang referensi yang terlihat sangat meyakinkan\n\n\nYang terjadi\n636sitasi ChatGPT diuji55% · 18%fabrikasi GPT-3.5 · GPT-4\n\nLebih dari separuh sitasi GPT-3.5 tidak pernah ada\n\n\n\nYang ada pun keliru\n43%sitasi nyata GPT-3.5 salah24%sitasi nyata GPT-4 salah\n\nPenulis, judul, tahun, atau halaman keliru\nTarget: bedakan pelanggaran, cek sitasi, nyatakan AI\n\n\n\nCelah yang ditutup\n\n\n\n\n\n%%{init: {\"htmlLabels\": false, \"flowchart\": {\"htmlLabels\": false}, \"themeVariables\": {\"fontSize\": \"20px\", \"primaryColor\": \"#ffffff\", \"primaryBorderColor\": \"#3b82e8\", \"primaryTextColor\": \"#0f1b3d\", \"lineColor\": \"#3b82e8\", \"edgeLabelBackground\": \"#ffffff\"}}}%%\nflowchart TD\n  A[\"Kini: salin referensi AI\"] --&gt; B[\"Celah: sumber tak dicek\"]\n  B --&gt; C[\"Target: sitasi terverifikasi\"]\n\n\n\n\n\n\n\n\n\nTarget 45 menit Bedakan tiga pelanggaran, cek sitasi, tulis pernyataan AI.\n\n\n[Attention + Target] Bayangkan kalian meminta chatbot memberi tiga referensi lengkap dengan DOI untuk tugas esai. Hasilnya rapi, formatnya benar, dan terlihat sangat meyakinkan. Masalahnya, Walters dan Wilder menguji enam ratus tiga puluh enam sitasi buatan ChatGPT. Lima puluh lima persen sitasi GPT-3.5 dan delapan belas persen sitasi GPT-4 ternyata tidak pernah ada. Bahkan sitasi yang benar-benar ada pun sering keliru pada penulis, judul, tahun, atau halamannya. Jadi referensi yang terlihat rapi belum tentu bisa dipertanggungjawabkan. Target presentasi ini sederhana dan terukur. Dalam sekitar empat puluh lima menit setelah ini, kalian bisa membedakan plagiarisme, fabrikasi, dan falsifikasi, mengecek setiap sitasi dengan tiga syarat, dan menulis pernyataan penggunaan AI yang spesifik. Mari kita lihat dulu kenapa masalah ini mudah terlewat."
+  },
+  {
+    "objectID": "portfolio/UAS/slides.html#akar-masalah-cek-berhenti-di-doi",
+    "href": "portfolio/UAS/slides.html#akar-masalah-cek-berhenti-di-doi",
+    "title": "Portfolio KIPP-2",
+    "section": "Akar masalah: cek berhenti di DOI",
+    "text": "Akar masalah: cek berhenti di DOI\nInterest\nSitasi bisa ada dan akurat, tetapi tidak mendukung klaim kita\n\n\nTiga pelanggaran\nPlagiarismekarya orang lain tanpa atribusiFabrikasisumber atau data dikarangFalsifikasitemuan dibelokkan\n\nSemuanya bisa terjadi tanpa sengaja lewat AI\n\n\n\nKenapa tidak terlihat\n\nDOI terbuka dianggap sudah cukup\nJudul mirip topik, padahal isinya berbeda\n\nKlaim: \"AI menaikkan nilai UTS 20%\"  # sumber dari AI: DOI terbuka ✓  # penulis dan tahun sesuai ✓Isi: survei persepsi mahasiswa  # tidak mengukur nilai UTS ✗Keputusan: hapus dan ganti sumber\n\n\nDua jalur\n\n\n\n\n\n%%{init: {\"htmlLabels\": false, \"flowchart\": {\"htmlLabels\": false}, \"themeVariables\": {\"fontSize\": \"20px\", \"primaryColor\": \"#ffffff\", \"primaryBorderColor\": \"#3b82e8\", \"primaryTextColor\": \"#0f1b3d\", \"lineColor\": \"#3b82e8\", \"edgeLabelBackground\": \"#ffffff\"}}}%%\nflowchart TD\n  D[\"Referensi dari AI\"] --&gt; E[\"Salin langsung\"]\n  E --&gt; F[\"Klaim tak terbukti\"]\n  D --&gt; G[\"Triune: II + CI + AI\"]\n  G --&gt; H[\"Sitasi terverifikasi\"]\n\n\n\n\n\n\n\n\n\nDilema Bagaimana memakai AI tanpa kehilangan kejujuran sumber?\n\n\n[Interest] Kenapa ini relevan untuk kita? Hampir semua tugas menulis sekarang bersinggungan dengan AI. Ada tiga pelanggaran yang bisa terjadi tanpa sengaja. Plagiarisme, yaitu memakai karya orang lain tanpa atribusi. Fabrikasi, yaitu mencantumkan sumber yang tidak ada. Falsifikasi, yaitu membelokkan temuan, misalnya mengubah “berkaitan” menjadi “menyebabkan”. Masalah yang paling sering terlewat ada di tengah. Kita sering berhenti setelah DOI bisa dibuka. Padahal contoh di slide ini menunjukkan sumber yang DOI-nya terbuka dan penulisnya benar, tetapi isinya hanya survei persepsi, bukan nilai UTS. Jadi sumber itu ada dan akurat, tetapi tidak cocok. Di kanan ada dua jalur. Menyalin langsung berakhir pada klaim yang tidak terbukti. Jalur Triune menggabungkan pemeriksaan individu, review rekan, dan bantuan AI sehingga berakhir pada sitasi yang terverifikasi."
+  },
+  {
+    "objectID": "portfolio/UAS/slides.html#artefak-k-w02-protokol-cek-sitasi",
+    "href": "portfolio/UAS/slides.html#artefak-k-w02-protokol-cek-sitasi",
+    "title": "Portfolio KIPP-2",
+    "section": "Artefak K-W02: protokol cek sitasi",
+    "text": "Artefak K-W02: protokol cek sitasi\nDesire · mekanisme\nModul pengetahuan Tema 03 yang bisa langsung dipakai sebelum mengumpulkan tugas\n\n\nProtokol lima langkah\n01Cari judul/DOI02Cocokkan metadata03Baca abstrak04Hapus/ganti05Cari open access\n\nTiga syarat sitasi: ada, akurat, cocok dengan klaim\nTemplat pernyataan AI: alat, tujuan, apa yang dicek\nJalur Tema 03: C-W01 → K-W01 · K-W02 → praktik\n\nIIpenulis membuka setiap sumberCIreview Faiq (Tim 05) ditindaklanjuti\n\n\nAlur sumber dan AI\n\n\n\n\n\n%%{init: {\"htmlLabels\": false, \"flowchart\": {\"htmlLabels\": false}, \"themeVariables\": {\"fontSize\": \"20px\", \"primaryColor\": \"#ffffff\", \"primaryBorderColor\": \"#3b82e8\", \"primaryTextColor\": \"#0f1b3d\", \"lineColor\": \"#3b82e8\", \"edgeLabelBackground\": \"#ffffff\"}}}%%\nflowchart TD\n  S[\"Sumber atau bantuan AI\"] --&gt; C[\"Cek: ada, akurat, cocok?\"]\n  C --&gt;|lolos| U[\"Pakai dan sitasi\"]\n  C --&gt;|gagal| X[\"Hapus atau ganti\"]\n  U --&gt; D[\"Nyatakan penggunaan AI\"]\n\n\n\n\n\n\n\n\n\nArtefak K-W02 AI memberi calon sumber, penulis yang memverifikasi.\n\n\n[Desire: mekanisme] Inilah artefak yang saya kontribusikan, K-W02 dengan kode 03.01.02. Draf awalnya disusun Grasella dari Tim 05, lalu saya lengkapi dengan batas etis memakai AI, tanda bahaya sitasi AI, tabel cek sitasi, templat pernyataan AI, dan soal ketiga. Intinya ada di protokol lima langkah. Pertama, cari judul atau DOI. Kedua, cocokkan penulis, tahun, dan jurnal. Ketiga, baca abstrak dan pastikan isinya mendukung klaim. Keempat, hapus atau ganti sumber yang gagal. Kelima, kalau terkunci paywall, cari versi open access. Setelah itu, nyatakan penggunaan AI dengan menyebut alatnya, tujuannya, dan apa yang kalian cek sendiri. Diagram di kanan menunjukkan alurnya. Modul ini mengikuti pedoman COPE, Nature, dan APA, dan berada di tahap Understand pada jalur belajar Tema 03."
+  },
+  {
+    "objectID": "portfolio/UAS/slides.html#bukti-dan-batasan",
+    "href": "portfolio/UAS/slides.html#bukti-dan-batasan",
+    "title": "Portfolio KIPP-2",
+    "section": "Bukti dan batasan",
+    "text": "Bukti dan batasan\nDesire · bukti\nHasil uji pengguna di luar Tim 06 dan tindak lanjut review\n\n\nUji pengguna U04\n3/3soal latihan tepat3/3simulasi referensi dipilah tepat4revisi dari review dan uji\n\nMasukan U04: bedakan relevan vs mirip topik\n\n\n\nData pendukung\nSitasi fabrikasi dan sitasi nyata yang keliru pada 636 sitasi ChatGPT (Walters & Wilder, 2023).\n\nBatas: baru satu penguji, status masih in-review\n\n\n\nAlur revisi\n\n\n\n\n\n%%{init: {\"htmlLabels\": false, \"flowchart\": {\"htmlLabels\": false}, \"themeVariables\": {\"fontSize\": \"20px\", \"primaryColor\": \"#ffffff\", \"primaryBorderColor\": \"#3b82e8\", \"primaryTextColor\": \"#0f1b3d\", \"lineColor\": \"#3b82e8\", \"edgeLabelBackground\": \"#ffffff\"}}}%%\nflowchart TD\n  R[\"Review Faiq + uji U04\"] --&gt; P[\"PR #41 direvisi\"]\n  P --&gt; N[\"3 pertanyaan pembeda\"]\n  N --&gt; K[\"Contoh kasus baru\"]\n\n\n\n\n\n\n\n\n\nHasil uji U04 tepat pada keenam tugas, masukannya sudah ditindaklanjuti.\n\n\n[Desire: bukti] Apakah modul ini benar-benar bisa dipahami? Saya mengujinya pada satu mahasiswa di luar Tim 06, yang saya sebut U04, dengan izin dokumentasi anonim. U04 membaca modul, mengerjakan tiga soal tanpa melihat kunci, lalu memilah tiga simulasi referensi dari AI. Hasilnya, ketiga soal terjawab tepat dan ketiga referensi dipilah dengan benar, termasuk referensi yang DOI-nya terbuka tetapi isinya tidak cocok. Masukan U04 justru paling berharga: membedakan sumber yang benar-benar relevan dari yang sekadar mirip topik masih membingungkan. Karena itu saya menambahkan tiga pertanyaan pembeda dan satu contoh kasus baru. Review Faiq dari Tim 05 juga menemukan istilah yang tidak konsisten, dan itu sudah diperbaiki di PR empat puluh satu. Batasannya, penguji baru satu orang dan statusnya masih menunggu persetujuan akhir reviewer."
+  },
+  {
+    "objectID": "portfolio/UAS/slides.html#mulai-dalam-45-menit",
+    "href": "portfolio/UAS/slides.html#mulai-dalam-45-menit",
+    "title": "Portfolio KIPP-2",
+    "section": "Mulai dalam 45 menit",
+    "text": "Mulai dalam 45 menit\nAction\nEmpat langkah untuk memakai K-W02 pada tugas menulismu sendiri\n\n\nLangkah\n01Baca modul02Kerjakan 3 soal03Isi tabel cek sitasi04Tulis pernyataan AI\n\nBaca modul K-W02 dan kerjakan tiga soalnya\nCek setiap sitasi tugasmu: ada, akurat, cocok\nTulis pernyataan AI, minta teman memeriksa\n\nTargetnol sitasi yang tak dicekLatihanteman cek ulang dua sitasi\n\n\nPeta mulai\n\n\n\n\n\n%%{init: {\"htmlLabels\": false, \"flowchart\": {\"htmlLabels\": false}, \"themeVariables\": {\"fontSize\": \"20px\", \"primaryColor\": \"#ffffff\", \"primaryBorderColor\": \"#3b82e8\", \"primaryTextColor\": \"#0f1b3d\", \"lineColor\": \"#3b82e8\", \"edgeLabelBackground\": \"#ffffff\"}}}%%\nflowchart TD\n  A[\"Baca modul K-W02\"] --&gt; B[\"Coba: 3 soal\"]\n  B --&gt; C[\"Verifikasi: tabel cek sitasi\"]\n  C --&gt; D[\"Umpan balik: Issue/PR\"]\n\n\n\n\n\n\n\n\n\nMulai sekarang Buka modul K-W02 di PR #41 →\n\n\n[Action] Sekarang giliran kalian. Pertama, buka modul K-W02 lewat tautan di slide ini, lalu kerjakan tiga soal latihannya tanpa melihat kunci. Kedua, ambil satu tugas menulis kalian yang memakai bantuan AI. Isi tabel cek sitasi untuk setiap referensi dengan tiga pertanyaan: apakah sumbernya ada, apakah datanya akurat, dan apakah isinya cocok dengan klaim kalian. Putuskan apakah sumber itu dipakai, direvisi, atau dihapus. Ketiga, tulis pernyataan penggunaan AI dua sampai empat kalimat memakai templat di modul. Keempat, minta satu teman memeriksa ulang dua sitasi kalian. Kalau menemukan bagian modul yang membingungkan, tuliskan di Issue atau ajukan perbaikan lewat pull request di Tema 03. Dengan begitu, modul ini terus diperiksa bersama. Terima kasih, dan selamat mencoba bersama tim kalian."
+  },
+  {
+    "objectID": "portfolio/UAS/index.html#laporan-artefak-taida",
+    "href": "portfolio/UAS/index.html#laporan-artefak-taida",
+    "title": "Portfolio UAS — KIPP Triune Academic Commons",
+    "section": "Laporan artefak (TAIDA)",
+    "text": "Laporan artefak (TAIDA)\nArtefak yang saya kontribusikan: K-W02 (03.01.02) — Integritas akademik, sitasi, dan atribusi AI, Tema 03 AI for Academic Writing, Tim 06 (PR #41).\n\nPaper TAIDA: DOI Terbuka Belum Tentu Cocok\nSlide 5 menit: DOI Terbuka Belum Tentu Cocok",
+    "crumbs": [
+      "Beranda",
+      "Portfolio UAS — KIPP Triune Academic Commons"
+    ]
   }
 ]

@@ -1,0 +1,150 @@
+---
+title: "DOI Terbuka Belum Tentu Cocok: Modul K-W02 untuk Integritas Akademik, Cek Sitasi, dan Atribusi AI"
+author:
+  - name: "Muhammad Rizqi Azhar (18225103)"
+    affiliation: "Tim 06 · Tema 03 AI for Academic Writing · KIPP Triune Academic Commons · Sekolah Teknik Elektro dan Informatika, Institut Teknologi Bandung"
+date: 2026-12-07
+lang: id
+abstract-title: "INTISARI"
+abstract: "Asisten kecerdasan artifisial (AI) generatif mempercepat penulisan akademik, tetapi juga bisa menghasilkan referensi yang tampak meyakinkan padahal tidak ada atau tidak mendukung klaim. Walters dan Wilder menemukan 55% sitasi buatan GPT-3.5 dan 18% sitasi buatan GPT-4 adalah fabrikasi. Paper ini memperkenalkan artefak K-W02 (03.01.02), yaitu modul pengetahuan yang mengajarkan tiga hal: membedakan plagiarisme, fabrikasi, dan falsifikasi; memeriksa setiap sitasi dengan tiga syarat (*ada, akurat, cocok*) melalui protokol lima langkah; serta menulis pernyataan penggunaan AI yang spesifik sesuai pedoman COPE, Nature, dan APA. Pada uji pengguna di luar tim, penguji menjawab tepat ketiga soal latihan dan memilah tepat tiga simulasi referensi AI. Paper ini disusun dengan pendekatan TAIDA (*Target, Attention, Interest, Desire, Action*) untuk menjelaskan apa yang dibuat dan mengajak pembaca memakai modul ini pada tugas menulis berikutnya dalam sekitar 45 menit."
+keywords: ["Integritas Akademik", "Sitasi", "Atribusi AI", "AI Generatif", "TAIDA"]
+crossref:
+  fig-title: "Gambar"
+format:
+  html: default
+  typst:
+    papersize: a4
+    columns: 2
+    margin:
+      x: 1.6cm
+      y: 2.1cm
+    fontsize: 10pt
+    mainfont: "Times New Roman"
+    template-partials:
+      - typst-template.typ
+---
+
+::: {.content-visible when-format="html"}
+[Indeks UAS](index.qmd) · [Slide 5 menit](slides.qmd) · [Unduh PDF dua kolom](paper.pdf)
+
+**KATA KUNCI** — *Integritas Akademik, Sitasi, Atribusi AI, AI Generatif, TAIDA*
+:::
+
+
+## I. PENDAHULUAN
+
+### A. LATAR BELAKANG [Attention]
+
+Bayangkan Anda meminta chatbot memberi tiga referensi lengkap dengan DOI untuk tugas esai. Ketiganya terlihat rapi dan meyakinkan. Ternyata satu DOI mengarah ke artikel lain, dan satu lagi membahas topik yang sama sekali berbeda. Ini bukan kasus langka: dari 636 sitasi buatan ChatGPT, **55% sitasi GPT-3.5 dan 18% sitasi GPT-4 tidak pernah ada** [4].
+
+### B. TUJUAN [Target]
+
+Setelah sekitar 45 menit mempelajari artefak K-W02, pembaca diharapkan mampu:
+
+1. membedakan plagiarisme, fabrikasi, dan falsifikasi dalam tulisan;
+2. memeriksa setiap sitasi dengan tiga syarat: *ada*, *akurat*, dan *cocok* dengan klaim;
+3. menulis pernyataan penggunaan AI 2–4 kalimat yang menyebut alat, tujuan, dan apa yang dicek sendiri.
+
+### C. MANFAAT
+
+Mahasiswa memperoleh protokol cek sitasi dan templat pernyataan AI yang langsung bisa dipakai sebelum mengumpulkan tugas. Dosen dan asisten memperoleh kriteria yang sama untuk menilai integritas sumber. Pengguna AI memperoleh kebiasaan memperlakukan referensi dari AI sebagai calon sumber, bukan sumber yang sudah benar.
+
+## II. KONTEKS MASALAH [Interest]
+
+AI generatif menambah dua risiko integritas dalam menulis. Pertama, **referensi palsu atau keliru**. Bahkan di antara sitasi yang benar-benar ada, 43% (GPT-3.5) dan 24% (GPT-4) masih memuat kesalahan substantif pada penulis, judul, tahun, atau halaman [4]. Kedua, **penggunaan AI yang tidak dinyatakan**. Mahasiswa sering tidak tahu apakah, di mana, dan bagaimana menyatakan bantuan AI.
+
+Masalah yang lebih halus adalah sitasi yang *ada* dan *akurat*, tetapi *tidak cocok*. DOI-nya terbuka dan penulisnya benar, tetapi isinya tidak mendukung klaim. Misalnya, paper survei tentang persepsi mahasiswa dipakai untuk mendukung klaim kenaikan nilai ujian. Kesalahan seperti ini tidak tertangkap jika pemeriksaan berhenti pada "DOI bisa dibuka". Akibatnya, tulisan memuat klaim yang tidak bisa ditelusuri, dan mahasiswa bisa melanggar integritas tanpa menyadarinya.
+
+## III. ARTEFAK DAN HASIL PENGUJIAN [Desire]
+
+### A. RANCANGAN ARTEFAK
+
+K-W02 (03.01.02) adalah modul pengetahuan berprioritas P0 pada Tema 03 AI for Academic Writing [5]. Draf awal disusun Grasella (Tim 05), lalu saya lengkapi dan sunting. Bagian yang saya tambahkan: batas etis memakai AI, data kesalahan sitasi nyata, tanda bahaya sitasi AI, format sitasi APA dan templat pernyataan AI, miskonsepsi tambahan, tabel cek sitasi pada contoh penerapan, dan Soal 3. Dalam jalur belajar Tema 03, K-W02 berada di tahap *Understand*, setelah studi kasus C-W01, dan dipakai lagi di tahap *Act* saat mahasiswa mengecek sitasi tugasnya sendiri.
+
+Modul ini berisi empat bagian inti:
+
+1. **Tiga pelanggaran** (plagiarisme, fabrikasi, falsifikasi) beserta contoh yang terkait AI, serta tabel batas AI sebagai pendamping atau pengganti;
+2. **Tiga syarat sitasi** (*ada, akurat, cocok*), tanda bahaya sitasi buatan AI, dan protokol cek lima langkah: cari judul/DOI, cocokkan metadata, baca abstrak, hapus atau ganti, cari versi *open access*;
+3. **Atribusi AI** sesuai COPE [1], Nature [3], dan APA [2]: AI tidak boleh menjadi penulis, penggunaannya dinyatakan, dan tanggung jawab tetap pada penulis;
+4. **Latihan**: tiga soal dengan kunci, tabel cek sitasi, dan contoh pernyataan AI yang kurang tepat dan yang tepat.
+
+Pembagian peran Triune dalam modul ini:
+
+- **Kecerdasan individu (II):** penulis membuka setiap sumber dan memutuskan apakah sumber itu cocok dengan klaimnya.
+- **Kecerdasan kolektif (CI):** rekan dan reviewer memeriksa ulang sitasi. Review Faiq Fadhlul Bahri (Tim 05) sudah ditindaklanjuti.
+- **AI:** membantu mencari ide atau merapikan bahasa, tetapi setiap referensinya diperlakukan sebagai calon sumber yang harus dicek.
+
+### B. HASIL PENGUJIAN
+
+Satu mahasiswa di luar Tim 06 (U04, anonim, dengan izin dokumentasi) membaca modul, mengerjakan Soal 1–3 tanpa melihat kunci, lalu mengecek tiga simulasi referensi dari AI memakai protokol cek sitasi. TABEL I merangkum hasilnya. @fig-sitasi memperlihatkan data yang menjadi dasar kebutuhan modul ini.
+
+```{=typst}
+#align(center, text(font: ("Arial",), size: 7.5pt)[TABEL I. HASIL UJI PENGGUNA U04])
+```
+
+| Tugas uji | Keputusan U04 | Hasil |
+|---|---|---|
+| Soal 1–3 tanpa kunci | *Overclaim*; pilihan (c); syarat *cocok* gagal | 3/3 tepat |
+| Ref A: DOI dan isi sesuai | Dipakai | Tepat |
+| Ref B: DOI ke artikel lain | Dihapus dan diganti | Tepat |
+| Ref C: artikel nyata, topik lain | Dihapus dan diganti | Tepat |
+
+: TABEL I. Hasil uji pengguna U04
+
+![Persentase sitasi fabrikasi dan sitasi nyata dengan kesalahan substantif pada 636 sitasi buatan ChatGPT, digambar ulang dari angka Walters dan Wilder [4].](bukti/03_01_02_sitasi_ai.png){#fig-sitasi width=100%}
+
+Menurut penguji, bagian yang paling membantu adalah protokol cek sitasi, karena menunjukkan bahwa DOI yang valid belum tentu isinya cocok. Bagian yang masih membingungkan adalah membedakan referensi yang benar-benar relevan dari yang sekadar mirip topik. Masukan itu saya tindak lanjuti dengan tiga pertanyaan pembeda (apa yang diukur, siapa konteksnya, apa jenis temuannya) dan satu contoh kasus tambahan.
+
+### C. BATASAN DAN ETIKA
+
+Uji pengguna baru melibatkan satu orang, sehingga hasilnya menunjukkan modul dapat dipahami, belum membuktikan efektivitas pada kelompok yang lebih besar. Simulasi referensi dan soal latihan dibuat sebagai ilustrasi. Status artefak masih *in-review* sampai reviewer memberi persetujuan akhir di PR #41. Aturan dosen dan kampus tetap didahulukan atas pedoman umum dalam modul. Artefak ini tidak memuat data pribadi.
+
+## IV. PANDUAN MEMULAI [Action]
+
+1. Buka modul K-W02 di [PR #41 repositori Triune](https://github.com/azral1962/kipp-triune-academic-commons/pull/41) atau di jalur belajar Tema 03 pada situs Academic Commons.
+2. Kerjakan Soal 1–3 tanpa melihat kunci, lalu cocokkan jawabanmu.
+3. Ambil satu tugas menulismu yang memakai bantuan AI. Isi tabel cek sitasi untuk setiap referensi: *ada, akurat, cocok*, lalu putuskan dipakai, direvisi, atau dihapus.
+4. Tulis pernyataan penggunaan AI 2–4 kalimat memakai templat di modul.
+5. Minta satu teman memeriksa ulang dua sitasimu, lalu tulis temuan atau usulan perbaikan modul di Issue atau PR Tema 03.
+
+## V. KESIMPULAN DAN REFLEKSI INTEGRITAS AI
+
+K-W02 menunjukkan bahwa memakai AI secara berintegritas bukan soal menghindari AI, tetapi soal memeriksa. Tiga syarat sitasi dan protokol lima langkah membantu penguji memilah dengan tepat ketiga simulasi referensi AI, termasuk referensi yang DOI-nya terbuka tetapi isinya tidak cocok.
+
+Uji pengguna U04 mengingatkan saya pada celah yang sama dengan isi modul ini. Saya mengira contoh "DOI salah" sudah cukup, padahal pengguna justru bingung membedakan sumber yang relevan dari yang sekadar mirip topik. Review Faiq juga menemukan istilah keputusan yang tidak konsisten antara teks dan tabel. Keduanya sudah diperbaiki ([commit f2e7542](https://github.com/azral1962/kipp-triune-academic-commons/pull/41/commits/f2e754225d81c7bc821ca7e0a5022241a010428e)). Pelajarannya: tulisan yang terasa jelas bagi penulis tetap perlu diperiksa oleh pembacanya.
+
+## PEMETAAN TAIDA
+
+```{=typst}
+#align(center, text(font: ("Arial",), size: 7.5pt)[TABEL II. PEMETAAN PESAN TAIDA])
+```
+
+| Tahap | Isi dalam paper ini |
+|---|---|
+| Target | Bedakan tiga pelanggaran, cek sitasi, tulis pernyataan AI (I.B). |
+| Attention | 55% sitasi GPT-3.5 dan 18% GPT-4 tidak ada (I.A). |
+| Interest | Sitasi bisa ada dan akurat, tetapi tidak cocok (II). |
+| Desire | Modul empat bagian, U04 tepat 6/6, beserta batasan (III). |
+| Action | Lima langkah 45 menit, lalu Issue atau PR (IV). |
+
+: TABEL II. Pemetaan pesan TAIDA
+
+## CATATAN ATRIBUSI AI
+
+Draf paper ini disusun dengan bantuan asisten AI generatif berdasarkan isi artefak K-W02 di PR #41. Angka dari Walters dan Wilder dicocokkan dengan sumber yang dikutip di artefak, dan hasil uji U04 diambil dari catatan uji di artefak. Struktur, isi, dan kesimpulan diperiksa dan disetujui oleh penulis.
+
+## REFERENSI
+
+```{=typst}
+#set par(first-line-indent: 0em, hanging-indent: 1.4em)
+```
+
+[1] Committee on Publication Ethics, "Authorship and AI tools," *COPE Position Statement*, 13 Feb. 2023. [Online]. Tersedia: <https://publicationethics.org/cope-position-statements/ai-author>
+
+[2] T. McAdoo, "How to cite ChatGPT," *APA Style Blog*, 7 Apr. 2023. [Online]. Tersedia: <https://apastyle.apa.org/blog/how-to-cite-chatgpt>
+
+[3] "Tools such as ChatGPT threaten transparent science; here are our ground rules for their use," *Nature*, vol. 613, no. 7945, hlm. 612, 2023, doi: [10.1038/d41586-023-00191-1](https://doi.org/10.1038/d41586-023-00191-1).
+
+[4] W. H. Walters dan E. I. Wilder, "Fabrication and errors in the bibliographic citations generated by ChatGPT," *Scientific Reports*, vol. 13, art. 14045, 2023, doi: [10.1038/s41598-023-41032-5](https://doi.org/10.1038/s41598-023-41032-5).
+
+[5] Tim 06, "K-W02 (03.01.02) — Integritas akademik, sitasi, dan atribusi AI," KIPP Triune Academic Commons, 2026. [Online]. Tersedia: <https://github.com/azral1962/kipp-triune-academic-commons/pull/41>

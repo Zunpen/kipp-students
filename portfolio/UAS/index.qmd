@@ -13,6 +13,13 @@ Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di re
 - [Showcase dan Hasil](03-showcase.qmd)
 - [Refleksi Individual](04-refleksi-individual.qmd)
 
+## Laporan artefak (TAIDA)
+
+Artefak yang saya kontribusikan: **K-W02 (03.01.02) — Integritas akademik, sitasi, dan atribusi AI**, Tema 03 AI for Academic Writing, Tim 06 ([PR #41](https://github.com/azral1962/kipp-triune-academic-commons/pull/41)).
+
+- [Paper TAIDA: DOI Terbuka Belum Tentu Cocok](paper.qmd)
+- [Slide 5 menit: DOI Terbuka Belum Tentu Cocok](slides.qmd)
+
 ## Pemeriksaan submisi
 
 - [ ] ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.
